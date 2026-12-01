@@ -33,12 +33,29 @@ The mapping file is the only human judgement in the process: which page and colu
 which product, its brand, category and subcategory, and any name correction where the
 PDF prints a name across two lines. Nothing else is typed by hand.
 
+## Tool options added in tranche 4
+
+- `--dump <page> --verbose --head <n>` prints the first *n* lines of each block on
+  a page, which is how the mapping entries for a new catalogue are written without
+  reading the whole PDF.
+- a mapping entry may carry its own `specs: [{label, value}]` for specifications the
+  catalogue prints outside a "Technical Data" table (a `Flavor : Orange` line, a Ref
+  line). Every value is still asserted against the page's text layer, so a mapping
+  cannot introduce a fact the page does not print.
+- packaging is now cleaned before it reaches a row: the pack line is cut at the first
+  non-packaging heading that shares its column ("Physical Properties", "ACTIVITY
+  SPECTRUM", a size/taper table), trailing cut-off words are dropped, and the
+  synthetic `Pack` spec is cut at a REF or comma boundary instead of mid-word. That
+  is the fix for the GC defect described below.
+
 ## Catalogues ingested so far
 
 | Catalogue | Mapping | Rows | Notes |
 | --- | --- | --- | --- |
 | Prevest DenPro e-catalogue 2024 | `staging/expansion/mappings/prevest-ecatalog-2024.json` | 57 | five committed batches, `prevest-batch-1..5.json` |
 | GC America Product Catalog 2023 | not committed (lost with an interrupted run) | 101 | recovered from a local working tree, cleaned, committed as `tranche-3-gc-america.json` |
+| Prevest DenPro 2024 e-catalogue, batches 6-8 | `staging/expansion/mappings/prevest-ecatalog-2024.json` | 45 | the same mapping, blocks that tranche 3 never reached |
+| Prevest DenPro Catalogue 2026 | `staging/expansion/mappings/prevest-catalog-2026.json` | 19 | `prevest-2026-batch-1.json`; ViroGuard/ViroWipes/ViroShield/ViroZym/ViroPerox disinfection family and the Prevest C&B / Model / Burn Out / Surgical Guide / Denture 3D-printing resins, none of which the 2024 e-catalogue lists |
 
 Measured throughput: 57 rows in one worker pass of about ten minutes, roughly 5.7 rows
 per minute, against roughly 2 rows per minute for page scraping and without the

@@ -1,0 +1,866 @@
+{
+ "brand": "Prevest DenPro",
+ "pdfUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+ "sourceType": "manufacturer",
+ "verifiedOn": "2026-12-01",
+ "pdfPages": 38,
+ "notes": "Human mapping over the tool's own block inventory (--json) of Prevest DenPro's 2026 catalogue. Only blocks whose first line is a printed product name are mapped; every other block is listed in exclude with the printed first line as the reason. Displays are the printed name in the catalogue's own casing; subtitles are overridden only where the PDF's text layer drops an 'fi' ligature ('glass lled') and the override restores the page's own words. The VIRO* and Prevest 3D-printing families are new to the catalogue: the same products appear in the DISINFECTANT and Resins catalogues, and are ingested once, here. Three C&B subtitles are shortened to the intact part of the printed line, because the PDF's text layer renders 'filled' as 'lled' (dropped ligature) and the tool refuses a spec value that is not in the page text. The Accusil Bite/Heavy/Monophase blocks are excluded: those three products are already in the staged pile from the 2024 e-catalogue, and the block inventory's detected names are the long printed descriptors, so they only collide after the display name is applied.",
+ "entries": [
+  {
+   "page": 24,
+   "column": "left",
+   "block": 2,
+   "display": "Caricure SDF",
+   "category": "preventive",
+   "subcategory": "Topical Fluoride",
+   "batch": 2
+  },
+  {
+   "page": 30,
+   "column": "right",
+   "block": 1,
+   "display": "Rotoflex Blue",
+   "category": "endodontics",
+   "subcategory": "Rotary Files",
+   "batch": 2
+  },
+  {
+   "page": 31,
+   "column": "left",
+   "block": 1,
+   "display": "Rotoflex Gold",
+   "category": "endodontics",
+   "subcategory": "Rotary Files",
+   "batch": 2
+  },
+  {
+   "page": 31,
+   "column": "right",
+   "block": 1,
+   "display": "ViroGuard",
+   "category": "infection-control",
+   "subcategory": "Surface Disinfectant",
+   "batch": 2
+  },
+  {
+   "page": 31,
+   "column": "right",
+   "block": 2,
+   "display": "ViroGuard Foam",
+   "category": "infection-control",
+   "subcategory": "Surface Disinfectant",
+   "batch": 2
+  },
+  {
+   "page": 32,
+   "column": "left",
+   "block": 1,
+   "display": "ViroWipes",
+   "category": "infection-control",
+   "subcategory": "Surface Disinfectant Wipes",
+   "batch": 2
+  },
+  {
+   "page": 32,
+   "column": "left",
+   "block": 2,
+   "display": "ViroShield",
+   "category": "infection-control",
+   "subcategory": "Suction System Disinfectant",
+   "batch": 2
+  },
+  {
+   "page": 32,
+   "column": "right",
+   "block": 1,
+   "display": "ViroShield PDR",
+   "category": "infection-control",
+   "subcategory": "Suction System Disinfectant",
+   "batch": 2
+  },
+  {
+   "page": 32,
+   "column": "right",
+   "block": 2,
+   "display": "ViroZym",
+   "category": "infection-control",
+   "subcategory": "Enzymatic Cleaner",
+   "batch": 2
+  },
+  {
+   "page": 33,
+   "column": "left",
+   "block": 1,
+   "display": "ViroPerox",
+   "category": "infection-control",
+   "subcategory": "Instrument Disinfectant",
+   "batch": 2
+  },
+  {
+   "page": 33,
+   "column": "right",
+   "block": 1,
+   "display": "Prevest C&B Ceramic",
+   "category": "digital",
+   "subcategory": "3D Printing Resin",
+   "batch": 2,
+   "subtitle": "Nano Ceramic Filled material for High Flexural & Compressive strength"
+  },
+  {
+   "page": 33,
+   "column": "right",
+   "block": 2,
+   "display": "Prevest C&B Interim",
+   "category": "digital",
+   "subcategory": "3D Printing Resin",
+   "batch": 2,
+   "subtitle": "3D print temporary crowns, inlays, onlays and veneers"
+  },
+  {
+   "page": 34,
+   "column": "left",
+   "block": 1,
+   "display": "Prevest C&B Permanent",
+   "category": "digital",
+   "subcategory": "3D Printing Resin",
+   "batch": 2,
+   "subtitle": "3D print permanent crowns, inlays, onlays and veneers"
+  },
+  {
+   "page": 34,
+   "column": "left",
+   "block": 2,
+   "display": "Prevest Model Pro",
+   "category": "digital",
+   "subcategory": "3D Printing Resin",
+   "batch": 2
+  },
+  {
+   "page": 34,
+   "column": "right",
+   "block": 1,
+   "display": "Prevest Model",
+   "category": "digital",
+   "subcategory": "3D Printing Resin",
+   "batch": 2
+  },
+  {
+   "page": 34,
+   "column": "right",
+   "block": 2,
+   "display": "Prevest Model Standard",
+   "category": "digital",
+   "subcategory": "3D Printing Resin",
+   "batch": 2
+  },
+  {
+   "page": 35,
+   "column": "left",
+   "block": 1,
+   "display": "Prevest Burn Out",
+   "category": "digital",
+   "subcategory": "3D Printing Resin",
+   "batch": 2
+  },
+  {
+   "page": 35,
+   "column": "left",
+   "block": 2,
+   "display": "Prevest Surgical Guide",
+   "category": "digital",
+   "subcategory": "3D Printing Resin",
+   "batch": 2
+  },
+  {
+   "page": 35,
+   "column": "right",
+   "block": 1,
+   "display": "Prevest Denture",
+   "category": "digital",
+   "subcategory": "3D Printing Resin",
+   "batch": 2
+  }
+ ],
+ "exclude": [
+  {
+   "page": 1,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: For more info."
+  },
+  {
+   "page": 1,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: ISO"
+  },
+  {
+   "page": 1,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: Innovation."
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: ABOUT THE COMPANY"
+  },
+  {
+   "page": 2,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: THE FUTURE OF DENTISTRY \u00ae DenPro"
+  },
+  {
+   "page": 3,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Trusted Brand in Dental Materials"
+  },
+  {
+   "page": 3,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: TEMPORARY MATERIALS"
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: ACTINO GEL / LIQUID"
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: MICROGEL SF"
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: FUSION BOND 5"
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: FUSION BOND 7"
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: FUSION BOND DC"
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: RENEW MDP"
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: RENEW UNIVERSAL"
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: MAGMA NT"
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: FUSION UNIVERSAL"
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: PF SEAL"
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: SHADES"
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 3,
+   "reason": "not a product block: FUSION FLO"
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 4,
+   "reason": "not a product block: SHADES"
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: FUSION CORE DC FLO"
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: SHADES"
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: FUSION I-SEAL"
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: CAL LC"
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: APACAL ART"
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: CALULTRA"
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: FUSION ULTRA D/C"
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: SHADES"
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 3,
+   "reason": "not a product block: FUSION ULTRA D/C UNIVERSAL"
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: FUSION SELF LUTE"
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: MICRON SUPERIOR"
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: MICRON SUPERIOR CAPSULE"
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: SHADES"
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 3,
+   "reason": "not a product block: MICRON LUTING"
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: MICRON SILVER"
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: MICRON BIOACTIVE"
+  },
+  {
+   "page": 10,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: MICRON DENTIN CONDITIONER"
+  },
+  {
+   "page": 10,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: POLY ZINC +"
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: ZINC F+"
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: ZINCONOL"
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: ZINCONOL XS"
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: ZITEMP"
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: DOLO"
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: EDTA SOLUTION"
+  },
+  {
+   "page": 12,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: CITROGEN GEL"
+  },
+  {
+   "page": 12,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: CITROGEN"
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: CALPLUS"
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: CALCIGEL"
+  },
+  {
+   "page": 13,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: CALCIUM HYDROXIDE"
+  },
+  {
+   "page": 13,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: CERAFILL RCS"
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: CERAFILL PUTTY"
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: MTA PLUS"
+  },
+  {
+   "page": 14,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: CALAPEX"
+  },
+  {
+   "page": 14,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: ZICAL"
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: ZICAL ULTRA P/L"
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: ZICAL ULTRA"
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: ENDOSEAL"
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: NANOSEAL-S"
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: HYPOSOL"
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: PULP-X"
+  },
+  {
+   "page": 16,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: CARVENE"
+  },
+  {
+   "page": 16,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: EPOSOLV"
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: FORMACRESOL"
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: CAMPHENOL"
+  },
+  {
+   "page": 17,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: ZINC OXIDE / EUGENOL"
+  },
+  {
+   "page": 17,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: MAXGENOL"
+  },
+  {
+   "page": 18,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: CHLOR X"
+  },
+  {
+   "page": 18,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: CHLOR X GEL"
+  },
+  {
+   "page": 18,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: 5 STEP ENDO SMART KIT"
+  },
+  {
+   "page": 19,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: FUSION CRYSTA ORTHODONTIC ADHESIVE KIT"
+  },
+  {
+   "page": 19,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: FUSION CRYSTA ADHESIVE PRIMER"
+  },
+  {
+   "page": 19,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: LIGHT CURE ORTHODONTIC ADHESIVE"
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: PLATINA HI-GLOSS"
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: SPECTRA"
+  },
+  {
+   "page": 20,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: A.C.E"
+  },
+  {
+   "page": 20,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: CERA ETCH"
+  },
+  {
+   "page": 21,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: SILANE-X"
+  },
+  {
+   "page": 21,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: COPAL-F"
+  },
+  {
+   "page": 21,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: FLUORODIP BIOACTIVE"
+  },
+  {
+   "page": 22,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: FUSION NANOCOAT"
+  },
+  {
+   "page": 22,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: SHIELD ACTIV"
+  },
+  {
+   "page": 22,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: BIOENAMEL"
+  },
+  {
+   "page": 23,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: REVEAL"
+  },
+  {
+   "page": 23,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: FLUOROTOP APF"
+  },
+  {
+   "page": 23,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: FLUOROTOP NF"
+  },
+  {
+   "page": 23,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: ALVOCURE"
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: ULTRA DRY"
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: ACCUSIL PUTTY"
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: ACCUSIL LIGHT BODY"
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: ACCUSIL COMBO KIT"
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: HYDROPHILIC VINYL POLYSILOXANE IMPRESSION MATERIAL, BITE BOD"
+  },
+  {
+   "page": 25,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: HYDROPHILIC VINYL POLYSILOXANE IMPRESSION MATERIAL, HEAVY BO"
+  },
+  {
+   "page": 25,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: HYDROPHILIC VINYL POLYSILOXANE IMPRESSION MATERIAL, MONOPHAS"
+  },
+  {
+   "page": 26,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: ALFINA"
+  },
+  {
+   "page": 26,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: HIFLEX IMPRESSION PASTE"
+  },
+  {
+   "page": 26,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: HIFLEX IMPRESSION PASTE"
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: FLORENCE"
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: GINGIVA SHIELD VLC"
+  },
+  {
+   "page": 27,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: 24 CARAT"
+  },
+  {
+   "page": 27,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: 24 CARAT"
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: HEMOSTAL"
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: HEMOSTAL GEL"
+  },
+  {
+   "page": 28,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: ORAFIL-G / ORAFIL PLUS"
+  },
+  {
+   "page": 28,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: ORAFIL LC"
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: ORATEMP NE"
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: ORATEMP C&B"
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 3,
+   "reason": "not a product block: SHADES"
+  },
+  {
+   "page": 29,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: ULTRA BLOC VLC"
+  },
+  {
+   "page": 29,
+   "column": "right",
+   "block": 2,
+   "reason": "not a product block: HIFLEX H"
+  },
+  {
+   "page": 29,
+   "column": "right",
+   "block": 3,
+   "reason": "not a product block: SHADES"
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: HIFLEX RR"
+  },
+  {
+   "page": 37,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: 2026"
+  },
+  {
+   "page": 38,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: 1. Fluorotop APF 11. Ultra Bloc VLC"
+  }
+ ],
+ "pdfSha256": "37d1ae2c2ba2e229f6a801181faa4f839855890561557b333d1796fc32627925",
+ "pdfLocalFile": "downloads/prevest-2026.pdf"
+}

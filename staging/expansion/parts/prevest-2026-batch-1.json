@@ -1,0 +1,477 @@
+[
+  {
+    "slug": "prevest-denpro-caricure-sdf",
+    "name": "Caricure SDF",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Topical Fluoride",
+    "packaging": "REF 80032 1 x 5ml Bottle Silver Diamine Fluoride, 1 x 5ml Bottle Potassium Iodide (KI), 2 x Mixing Wells REF 80033 1 x 3ml Bottle Silver Diamine Fluoride, 1 x 3ml Bottle Potassium Iodide (KI), 2 x Mixing Wells",
+    "summary": "Caricure SDF — 38% Silver diamine fluoride & Potassium iodide. Listed in Prevest DenPro's own catalogue under topical fluoride.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "38% Silver diamine fluoride & Potassium iodide"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 80032 1 x 5ml Bottle Silver Diamine Fluoride, 1 x 5ml Bottle Potassium Iodide (KI), 2 x Mixing Wells"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 24, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-rotoflex-blue",
+    "name": "Rotoflex Blue",
+    "brand": "Prevest DenPro",
+    "category": "endodontics",
+    "subcategory": "Rotary Files",
+    "packaging": "REF - 41027 ASSORTED 21mm, (30/08 Opener, 15/04, 20/04, 25/04, 20/06, 25/06) REF - 41028 ASSORTED 25mm, (30/08 Opener, 15/04, 20/04, 25/04, 20/06, 25/06) REF - 41029 ASSORTED 31mm, (30/08 Opener, 15/04, 20/04, 25/04, 20/06, 25/06) REF - 41030 21mm, 6 files of (15/04)",
+    "summary": "Rotoflex Blue — NiTi Rotary Files. Listed in Prevest DenPro's own catalogue under rotary files.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "NiTi Rotary Files"
+      },
+      {
+        "label": "Pack",
+        "value": "REF - 41027 ASSORTED 21mm, (30/08 Opener, 15/04, 20/04, 25/04, 20/06, 25/06)"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 30, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-rotoflex-gold",
+    "name": "Rotoflex Gold",
+    "brand": "Prevest DenPro",
+    "category": "endodontics",
+    "subcategory": "Rotary Files",
+    "packaging": "REF - 41001 ASSORTED 21mm, (30/08 Opener, 17/04, 20/04, 25/04, 20/06, 25/06) REF - 41002 ASSORTED 25mm, (30/08 Opener, 17/04, 20/04, 25/04, 20/06, 25/06) REF - 41003 ASSORTED 31mm, (30/08 Opener, 17/04, 20/04, 25/04, 20/06, 25/06) REF - 41004 21mm, 6 files of (17/04)",
+    "summary": "Rotoflex Gold — NiTi Rotary Files. Listed in Prevest DenPro's own catalogue under rotary files.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "NiTi Rotary Files"
+      },
+      {
+        "label": "Pack",
+        "value": "REF - 41001 ASSORTED 21mm, (30/08 Opener, 17/04, 20/04, 25/04, 20/06, 25/06)"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 31, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-viroguard",
+    "name": "ViroGuard",
+    "brand": "Prevest DenPro",
+    "category": "infection-control",
+    "subcategory": "Surface Disinfectant",
+    "packaging": "REF 16012 500 ml Spray Bottle REF 16013 1 Litre Can REF 16014 5 Litre Can",
+    "summary": "ViroGuard — Surface Disinfectant Spray for Medical Devices. Listed in Prevest DenPro's own catalogue under surface disinfectant.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Surface Disinfectant Spray for Medical Devices"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 16012 500 ml Spray Bottle REF 16013 1 Litre Can REF 16014 5 Litre Can"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 31, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-viroguard-foam",
+    "name": "ViroGuard Foam",
+    "brand": "Prevest DenPro",
+    "category": "infection-control",
+    "subcategory": "Surface Disinfectant",
+    "packaging": "REF 16009 500 ml Spray Bottle REF 16010 1 Litre Can REF 16011 5 Litre Can",
+    "summary": "ViroGuard Foam — Surface Disinfectant Foam Spray for Medical Devices. Listed in Prevest DenPro's own catalogue under surface disinfectant.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Surface Disinfectant Foam Spray for Medical Devices"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 16009 500 ml Spray Bottle REF 16010 1 Litre Can REF 16011 5 Litre Can"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 31, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-virowipes",
+    "name": "ViroWipes",
+    "brand": "Prevest DenPro",
+    "category": "infection-control",
+    "subcategory": "Surface Disinfectant Wipes",
+    "packaging": "REF 16015 50 Wipes (10x15) in a Tub REF 16016 50 Wipes (15x20) in a Tub REF 16017 80 Wipes (15x20) in a Tub",
+    "summary": "ViroWipes — Rapid Disinfection Wipes for Medical Devices. Listed in Prevest DenPro's own catalogue under surface disinfectant wipes.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Rapid Disinfection Wipes for Medical Devices"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 16015 50 Wipes (10x15) in a Tub REF 16016 50 Wipes (15x20) in a Tub REF 16017 80 Wipes (15x20) in a Tub"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 32, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-viroshield",
+    "name": "ViroShield",
+    "brand": "Prevest DenPro",
+    "category": "infection-control",
+    "subcategory": "Suction System Disinfectant",
+    "packaging": "REF 16001 1 Litre Dosing Bottle REF 16002 5 Litre Can REF 16020 500ml Bottle",
+    "summary": "ViroShield — Disinfectant for Suction System. Listed in Prevest DenPro's own catalogue under suction system disinfectant.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Disinfectant for Suction System"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 16001 1 Litre Dosing Bottle REF 16002 5 Litre Can REF 16020 500ml Bottle"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 32, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-viroshield-pdr",
+    "name": "ViroShield PDR",
+    "brand": "Prevest DenPro",
+    "category": "infection-control",
+    "subcategory": "Suction System Disinfectant",
+    "packaging": "REF 16019 25g Pouch REF 16003 500g Jar REF 16004 1kg Jar",
+    "summary": "ViroShield PDR — Disinfectant for Suction System. Listed in Prevest DenPro's own catalogue under suction system disinfectant.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Disinfectant for Suction System"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 16019 25g Pouch REF 16003 500g Jar REF 16004 1kg Jar"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 32, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-virozym",
+    "name": "ViroZym",
+    "brand": "Prevest DenPro",
+    "category": "infection-control",
+    "subcategory": "Enzymatic Cleaner",
+    "packaging": "REF 16005 1 Litre Dosing Bottle REF 16006 5 Litre Can REF 16021 500ml Bottle",
+    "summary": "ViroZym — Enzymatic Concentrate for Cleaning and Disinfection of Medical Devices. Listed in Prevest DenPro's own catalogue under enzymatic cleaner.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Enzymatic Concentrate for Cleaning and Disinfection of Medical Devices"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 16005 1 Litre Dosing Bottle REF 16006 5 Litre Can REF 16021 500ml Bottle"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 32, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-viroperox",
+    "name": "ViroPerox",
+    "brand": "Prevest DenPro",
+    "category": "infection-control",
+    "subcategory": "Instrument Disinfectant",
+    "packaging": "REF 16018 25g Pouch REF 16007 500g Jar, REF 16008 1kg Jar",
+    "summary": "ViroPerox — Powder Concentrate for Medical Instrument Disinfection. Listed in Prevest DenPro's own catalogue under instrument disinfectant.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Powder Concentrate for Medical Instrument Disinfection"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 16018 25g Pouch REF 16007 500g Jar, REF 16008 1kg Jar"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 33, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-prevest-c-and-b-ceramic",
+    "name": "Prevest C&B Ceramic",
+    "brand": "Prevest DenPro",
+    "category": "digital",
+    "subcategory": "3D Printing Resin",
+    "packaging": "REF 18017 250g Bottle REF 18013 500g Bottle REF 18014 1000g Bottle",
+    "summary": "Prevest C&B Ceramic — Nano Ceramic Filled material for High Flexural & Compressive strength. Listed in Prevest DenPro's own catalogue under 3d printing resin.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Nano Ceramic Filled material for High Flexural & Compressive strength"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 18017 250g Bottle REF 18013 500g Bottle REF 18014 1000g Bottle"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 33, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-prevest-c-and-b-interim",
+    "name": "Prevest C&B Interim",
+    "brand": "Prevest DenPro",
+    "category": "digital",
+    "subcategory": "3D Printing Resin",
+    "packaging": "REF 18015 250g Bottle REF 18005 500g Bottle REF 18006 1000g Bottle",
+    "summary": "Prevest C&B Interim — 3D print temporary crowns, inlays, onlays and veneers. Listed in Prevest DenPro's own catalogue under 3d printing resin.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "3D print temporary crowns, inlays, onlays and veneers"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 18015 250g Bottle REF 18005 500g Bottle REF 18006 1000g Bottle"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 33, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-prevest-c-and-b-permanent",
+    "name": "Prevest C&B Permanent",
+    "brand": "Prevest DenPro",
+    "category": "digital",
+    "subcategory": "3D Printing Resin",
+    "packaging": "REF 18016 250g Bottle REF 18007 500g Bottle REF 18008 1000g Bottle",
+    "summary": "Prevest C&B Permanent — 3D print permanent crowns, inlays, onlays and veneers. Listed in Prevest DenPro's own catalogue under 3d printing resin.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "3D print permanent crowns, inlays, onlays and veneers"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 18016 250g Bottle REF 18007 500g Bottle REF 18008 1000g Bottle"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 34, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-prevest-model-pro",
+    "name": "Prevest Model Pro",
+    "brand": "Prevest DenPro",
+    "category": "digital",
+    "subcategory": "3D Printing Resin",
+    "packaging": "REF 18022 250g Bottle REF 18023 500g Bottle REF 18024 1000g Bottle",
+    "summary": "Prevest Model Pro — 3D Printing Resin for Fabrication of Thermostable Models. Listed in Prevest DenPro's own catalogue under 3d printing resin.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "3D Printing Resin for Fabrication of Thermostable Models"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 18022 250g Bottle REF 18023 500g Bottle REF 18024 1000g Bottle"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 34, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-prevest-model",
+    "name": "Prevest Model",
+    "brand": "Prevest DenPro",
+    "category": "digital",
+    "subcategory": "3D Printing Resin",
+    "packaging": "REF 18021 250g Bottle REF 18001 500g Bottle REF 18002 1000g Bottle",
+    "summary": "Prevest Model — 3D Print High-Contrast Dental Models. Listed in Prevest DenPro's own catalogue under 3d printing resin.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "3D Print High-Contrast Dental Models"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 18021 250g Bottle REF 18001 500g Bottle REF 18002 1000g Bottle"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 34, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-prevest-model-standard",
+    "name": "Prevest Model Standard",
+    "brand": "Prevest DenPro",
+    "category": "digital",
+    "subcategory": "3D Printing Resin",
+    "packaging": "REF 18039 250g Bottle REF 18037 500g Bottle REF 18038 1000g Bottle",
+    "summary": "Prevest Model Standard — 3D Printing Resin for Fabrication of Models. Listed in Prevest DenPro's own catalogue under 3d printing resin.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "3D Printing Resin for Fabrication of Models"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 18039 250g Bottle REF 18037 500g Bottle REF 18038 1000g Bottle"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 34, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-prevest-burn-out",
+    "name": "Prevest Burn Out",
+    "brand": "Prevest DenPro",
+    "category": "digital",
+    "subcategory": "3D Printing Resin",
+    "packaging": "REF 18019 250g Bottle REF 18011 500g Bottle REF 18012 1000g Bottle",
+    "summary": "Prevest Burn Out — Ash – Free Castable Resin. Listed in Prevest DenPro's own catalogue under 3d printing resin.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Ash – Free Castable Resin"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 18019 250g Bottle REF 18011 500g Bottle REF 18012 1000g Bottle"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 35, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-prevest-surgical-guide",
+    "name": "Prevest Surgical Guide",
+    "brand": "Prevest DenPro",
+    "category": "digital",
+    "subcategory": "3D Printing Resin",
+    "packaging": "REF 18020 250g Bottle REF 18003 500g Bottle REF 18004 1000g Bottle",
+    "summary": "Prevest Surgical Guide — 3D Print precise clear Guides. Listed in Prevest DenPro's own catalogue under 3d printing resin.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "3D Print precise clear Guides"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 18020 250g Bottle REF 18003 500g Bottle REF 18004 1000g Bottle"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 35, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-prevest-denture",
+    "name": "Prevest Denture",
+    "brand": "Prevest DenPro",
+    "category": "digital",
+    "subcategory": "3D Printing Resin",
+    "packaging": "REF 18018 250g Bottle REF 18009 500g Bottle REF 18010 1000g Bottle",
+    "summary": "Prevest Denture — Biocompatible Photopolymer Resin for Denture Bases. Listed in Prevest DenPro's own catalogue under 3d printing resin.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Biocompatible Photopolymer Resin for Denture Bases"
+      },
+      {
+        "label": "Pack",
+        "value": "REF 18018 250g Bottle REF 18009 500g Bottle REF 18010 1000g Bottle"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/09/Prevest-DenPro-Catalog-2026-Updated.pdf, PDF page 35, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  }
+]

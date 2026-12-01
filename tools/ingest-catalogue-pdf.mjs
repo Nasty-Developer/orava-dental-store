@@ -245,6 +245,40 @@ function parseTechnicalData(lines) {
   return specs.filter((s) => s.value && s.label);
 }
 
+/**
+ * Cut text that is not packaging but shares the column with it: the product's
+ * own "Physical Properties" table, a size/taper table header, or a marketing
+ * side note. Left in place they turn the pack line into a fragment.
+ */
+const PACK_STOP = /(Physical Properties|ACTIVITY SPECTRUM|SIZE\/TAPER|Why Choose|Product description|Salient features|INDICATIONS|PRODUCT BENEFITS|TECHNICAL DATA|Flavor\s*:|Shelf Life|Storage)/i;
+function cleanPackaging(s) {
+  let t = norm(s);
+  const stop = t.search(PACK_STOP);
+  if (stop > 20) t = t.slice(0, stop);
+  t = t.replace(/[\s,;:\-]+$/, "").trim();
+  // a final one- or two-letter token is a cut-off word, not a pack fact
+  let words = t.split(" ");
+  while (words.length && /^[A-Za-z]{1,2}$/.test(words[words.length - 1])) words.pop();
+  t = words.join(" ").replace(/[\s,;:\-]+$/, "").trim();
+  return t;
+}
+
+/**
+ * The value for the synthetic "Pack" spec: the pack line, cut at a REF or
+ * comma boundary inside 160 characters so it never ends mid-word or mid-REF.
+ */
+function packSpecValue(packaging) {
+  if (!packaging) return null;
+  if (packaging.length <= 160) return packaging;
+  const head = packaging.slice(0, 160);
+  const refs = [...head.matchAll(/REF\s?-?\s?\d{4,6}/gi)].map((m) => m.index);
+  if (refs.length > 1) return norm(head.slice(0, refs[refs.length - 1]).replace(/[\s,;:\-]+$/, ""));
+  const comma = head.lastIndexOf(",");
+  if (comma > 40) return norm(head.slice(0, comma));
+  const space = head.lastIndexOf(" ");
+  return norm(head.slice(0, space));
+}
+
 /** Pull the PACKAGING block: REF codes and what is in the box. */
 function parsePackaging(lines) {
   const start = lines.findIndex((l) => /^packaging/i.test(l.text));
@@ -257,7 +291,7 @@ function parsePackaging(lines) {
     parts.push(t);
     if (parts.join(" ").length > 260) break;
   }
-  return norm(parts.join(" "));
+  return cleanPackaging(parts.join(" "));
 }
 
 /** The first line of a column is the product name; the second is its descriptor. */
@@ -334,8 +368,13 @@ for (const entry of wanted) {
     continue;
   }
 
-  const specs = parseTechnicalData(lines);
-  const packaging = norm(entry.packaging ?? parsePackaging(lines));
+  // Mapping entries may name specifications the catalogue prints outside a
+  // "Technical Data" table (a "Flavor : Orange" line, a Ref/pack line). Each
+  // value is still asserted against the page's own text layer below, so a
+  // mapping cannot introduce a fact the page does not print.
+  const mappedSpecs = (entry.specs ?? []).map((s) => ({ label: norm(s.label), value: norm(s.value), synthetic: true }));
+  const specs = [...mappedSpecs, ...parseTechnicalData(lines)];
+  const packaging = cleanPackaging(entry.packaging ?? parsePackaging(lines));
   if (entry.specsFromSubtitle !== false) {
     if (!specs.some((s) => s.label.toLowerCase() === "type") && subtitle) {
       specs.unshift({ label: "Type", value: subtitle, synthetic: true });
@@ -343,7 +382,10 @@ for (const entry of wanted) {
   }
   // a product whose page prints no technical-data table still gets the
   // catalogue's own descriptor and pack line, never an invented value
-  if (specs.length < 2 && packaging) specs.push({ label: "Pack", value: packaging.slice(0, 160), synthetic: true });
+  if (specs.length < 2 && packaging) {
+    const packValue = packSpecValue(packaging);
+    if (packValue && packValue.length >= 8) specs.push({ label: "Pack", value: packValue, synthetic: true });
+  }
 
   // every spec string must be in the page text
   const pageText = page.full.toLowerCase();
@@ -385,7 +427,7 @@ for (const entry of wanted) {
     sourceUrl: pdfUrl,
     sourceType: mapping.sourceType ?? "manufacturer",
     verifiedOn: mapping.verifiedOn,
-    verificationNote: `Read from ${brand}'s own catalogue PDF, ${pdfUrl}, PDF page ${entry.page}${printedPage}, ${side} column. Product name and descriptor taken verbatim from the page; the ${specs.length} specification${specs.length === 1 ? "" : "s"} are the catalogue's own technical-data table for that product.`,
+    verificationNote: `Read from ${brand}'s own catalogue PDF, ${pdfUrl}, PDF page ${entry.page}${printedPage}, ${side} column. Product name and descriptor taken verbatim from the page; each of the ${specs.length} specification${specs.length === 1 ? "" : "s"} is a value printed on that page, re-found in its text layer.`,
     imagePermission: "none",
   });
 }
@@ -429,7 +471,7 @@ if (DUMP) {
     if (VERBOSE) for (const l of columnLines.slice(0, 5)) console.log(`    raw ${Math.round(l.y)} ${l.text.slice(0, 90)}`);
     blocks.forEach((b, i) => {
       console.log(`  block ${i + 1}: ${b.lines.length} lines, first="${b.lines[0].text.slice(0, 70)}"`);
-      if (VERBOSE) for (const l of b.lines) console.log(`      ${Math.round(l.y)} ${l.text.slice(0, 110)}`);
+      if (VERBOSE) for (const l of b.lines.slice(0, Number(arg("head", b.lines.length)))) console.log(`      ${Math.round(l.y)} ${l.text.slice(0, 110)}`);
     });
   }
   process.exit(0);
