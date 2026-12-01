@@ -1,0 +1,1046 @@
+{
+ "pdf": "tokuyama-eu-2025.pdf",
+ "pages": 29,
+ "blocks": [
+  {
+   "page": 1,
+   "column": "left",
+   "block": 1,
+   "detectedName": "DENTAL SOLUTIONS",
+   "detectedSubtitle": "from the Japanese",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 1,
+   "detectedName": "THE MOTHER",
+   "detectedSubtitle": "The TOKUYAMA DENTAL",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TSUKUBA TSUKUBA KASHIMA KASHIMA",
+   "detectedSubtitle": "Research & Research & Production",
+   "specs": [],
+   "packaging": "of our products perform to customer satisfaction. 4. Customer service and satisfaction Tokuyama Dental treats our customers like family, and as such, we are determined to offer quick and easy solutions for our customers. Providing superior customer service is our primary mission.",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TOKUYAMA DENTAL",
+   "detectedSubtitle": "Deutschland GmbH – METELEN",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "right",
+   "block": 1,
+   "detectedName": "6 Composite",
+   "detectedSubtitle": "Multiple award-winning",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 1,
+   "detectedName": "COMPOSITE",
+   "detectedSubtitle": "Spherical fillers –",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 1,
+   "detectedName": "1000 Shades of White – all in 1 single syringe!",
+   "detectedSubtitle": "Infinitely colour adjustment from A1 to D4.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 2,
+   "detectedName": "SAMPLE:",
+   "detectedSubtitle": "Controlled size Controlled structure",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 1,
+   "detectedName": "BLOCKER",
+   "detectedSubtitle": "The ideal supplement to OMNICHROMA if the",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 2,
+   "detectedName": "INFO:",
+   "detectedSubtitle": "(1mm)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 3,
+   "detectedName": "OMNICHROMA OMNICHROMA OMNICHROMA + BLOCKER",
+   "detectedSubtitle": "(1mm cured) BLOCKER",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FLOW",
+   "detectedSubtitle": "The logical further development of",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 2,
+   "detectedName": "SAMPLE:",
+   "detectedSubtitle": "OMNICHROMA FLOW Venus Flow One, Kulzer",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 1,
+   "detectedName": "FLOW BLOCKER",
+   "detectedSubtitle": "The tried and tested OMNICHROMA BLOCKER",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 2,
+   "detectedName": "INFO:",
+   "detectedSubtitle": "With Chroma Zone Black Blocker 1 mm",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FLOW BULK",
+   "detectedSubtitle": "Completes the OMNICHROMA family –",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Award-winning!",
+   "detectedSubtitle": "Not just good – multiple awards and distinctions:",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 2,
+   "detectedName": "OMNICHROMA",
+   "detectedSubtitle": "Recognised as the biggest innovation in the dental",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 3,
+   "detectedName": "OMNICHROMA FLOW",
+   "detectedSubtitle": "The flowable version OMNICHROMA FLOW is also a leader",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 4,
+   "detectedName": "ESTELITE SIGMA QUICK",
+   "detectedSubtitle": "A class of its own. Awarded best universal",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ESTELITE ASTERIA",
+   "detectedSubtitle": "An innovative and highly simplified layering",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 2,
+   "detectedName": "SAMPLE:",
+   "detectedSubtitle": "Conventional ESTELITE",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ESTELITE COLOR",
+   "detectedSubtitle": "Expressive tints for individual characterisation",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 2,
+   "detectedName": "INFO:",
+   "detectedSubtitle": "ESTELITE COLOR MCO After light curing, a After light curing, the",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 1,
+   "detectedName": "SIGMA QUICK",
+   "detectedSubtitle": "The classic – our award-winning",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 2,
+   "detectedName": "UNIVERSAL BOND II",
+   "detectedSubtitle": "More at BONDINGS >> UNIVERSAL BOND II",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 1,
+   "detectedName": "POSTERIOR",
+   "detectedSubtitle": "Strong under pressure –",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 2,
+   "detectedName": "0.0 100.0 200.0 300.0 400.0 500.0 INFO:",
+   "detectedSubtitle": "Compressive strength [MPa]",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 3,
+   "detectedName": "ESTELITE POSTERIOR QUICK",
+   "detectedSubtitle": "Tetric EvoCeram",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 4,
+   "detectedName": "BOND FORCE II",
+   "detectedSubtitle": "More at BONDINGS >> BOND FORCE II",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Renewal of a",
+   "detectedSubtitle": "composite restoration",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "right",
+   "block": 1,
+   "detectedName": "7 11 15",
+   "detectedSubtitle": "8 12 16",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "right",
+   "block": 2,
+   "detectedName": "ESTELITE ASTERIA",
+   "detectedSubtitle": "10 14",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 1,
+   "detectedName": "UNIVERSAL FLOW",
+   "detectedSubtitle": "Simply flowable? No, triple flowable",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 1,
+   "detectedName": "BULK FILL FLOW",
+   "detectedSubtitle": "Deep curing at the touch of a button –",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 2,
+   "detectedName": "INFO:",
+   "detectedSubtitle": "ESTELITE BULK FILL FLOW: Conventional composite:",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 3,
+   "detectedName": "BOND FORCE II PEN",
+   "detectedSubtitle": "More at BONDINGS >> BOND FORCE II PEN",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Tooth reshaping",
+   "detectedSubtitle": "with composite",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "right",
+   "block": 1,
+   "detectedName": "4a 4f 4k",
+   "detectedSubtitle": "4b 4g 4l",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 1,
+   "detectedName": "5a 5a 5a",
+   "detectedSubtitle": "5b 5b 5b",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Epicrisis and discussion: The patient",
+   "detectedSubtitle": "case presented represents the reshaping",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "right",
+   "block": 2,
+   "detectedName": "ESTELITE SIGMA QUICK",
+   "detectedSubtitle": "In this case, minimally invasive com -",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 1,
+   "detectedName": "POLISHER & BRUSHES",
+   "detectedSubtitle": "Modelling & Finishing-System",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Brush No.24",
+   "detectedSubtitle": "Brushes for exact composite modelling",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 1,
+   "detectedName": "",
+   "detectedSubtitle": "NEW",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 2,
+   "detectedName": "MEDIUM FINE",
+   "detectedSubtitle": "i i 2-step polishing system for high-shine i i For high-shine polishing on composite",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 3,
+   "detectedName": "TORNADO",
+   "detectedSubtitle": "i i Polishers specifically adapted i i Application without polishing paste",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 4,
+   "detectedName": "POINT",
+   "detectedSubtitle": "DIAMOND-COATED",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 5,
+   "detectedName": "CUP",
+   "detectedSubtitle": "Flexible polishing system in 4 steps",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 1,
+   "detectedName": "NEW",
+   "detectedSubtitle": "Available",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 2,
+   "detectedName": "COARSE",
+   "detectedSubtitle": "Smooting",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 3,
+   "detectedName": "MEDIUM",
+   "detectedSubtitle": "Pre-polishing",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 4,
+   "detectedName": "FINE",
+   "detectedSubtitle": "Polishing",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 1,
+   "detectedName": "The 3D-SR-Monomer –",
+   "detectedSubtitle": "a self-reinforcing adhesive monomer",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "right",
+   "block": 1,
+   "detectedName": "UNIVERSAL BOND II",
+   "detectedSubtitle": "The bedrock of dental restorations –",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "right",
+   "block": 2,
+   "detectedName": "INFO:",
+   "detectedSubtitle": "Visual control",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BOND FORCE II BOND FORCE II PEN",
+   "detectedSubtitle": "PREFERRED",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 2,
+   "detectedName": "SAMPLE:",
+   "detectedSubtitle": "Precise dosing",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 3,
+   "detectedName": "ABRZ",
+   "detectedSubtitle": "(Super Dentin)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 4,
+   "detectedName": "ESTELITE POSTERIOR",
+   "detectedSubtitle": "More at COMPOSITES >> ESTELITE POSTERIOR",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Simply click",
+   "detectedSubtitle": "and dose",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "right",
+   "block": 2,
+   "detectedName": "INFO:",
+   "detectedSubtitle": "15,0 mg",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 18,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Achieving “More Dental",
+   "detectedSubtitle": "Show” with Advanced",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 18,
+   "column": "right",
+   "block": 1,
+   "detectedName": "9",
+   "detectedSubtitle": "The composite layering process was",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Conclusion",
+   "detectedSubtitle": "This case highlights the success-",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "right",
+   "block": 1,
+   "detectedName": "References",
+   "detectedSubtitle": "• Villarroel M, Fahl N Jr, De Sousa AM, These products",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "right",
+   "block": 2,
+   "detectedName": "ESTELITE COLOR",
+   "detectedSubtitle": "Application",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "right",
+   "block": 3,
+   "detectedName": "ESTELITE UNIVERSAL FLOW",
+   "detectedSubtitle": "Medium",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CEMENT",
+   "detectedSubtitle": "BoSE Technology – the key to universal applicability",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ESTECEM II PLUS",
+   "detectedSubtitle": "The adhesive allrounder – attaches indirect",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "right",
+   "block": 2,
+   "detectedName": "UNIVERSAL BOND II",
+   "detectedSubtitle": "More at BONDING >> UNIVERSAL BOND II",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "left",
+   "block": 1,
+   "detectedName": "0 0",
+   "detectedSubtitle": "Tag 1 Tag 1 5.000 5.000 20.000 20.000 Thermozyklen Thermozyklen",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Ohne Konditionierung mit Flusssäure",
+   "detectedSubtitle": "MPa",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "right",
+   "block": 2,
+   "detectedName": "20 TOKUYAMA",
+   "detectedSubtitle": "= = Silanol group 10 GC",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "left",
+   "block": 1,
+   "detectedName": "POSTS",
+   "detectedSubtitle": "Root posts made of quartz fibres form a solid",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TOKUPOST",
+   "detectedSubtitle": "Not just a glass fibre post –",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "right",
+   "block": 2,
+   "detectedName": "INFO:",
+   "detectedSubtitle": "Surface",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "right",
+   "block": 3,
+   "detectedName": "UNIVERSAL BOND II",
+   "detectedSubtitle": "More at BONDINGS >> UNIVERSAL BOND II",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 23,
+   "column": "left",
+   "block": 1,
+   "detectedName": "One system – all possibilities",
+   "detectedSubtitle": "Despite the rapid development of digital impression systems, traditional impression",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 23,
+   "column": "right",
+   "block": 1,
+   "detectedName": "The impression material to be chosen determines the optimal impression",
+   "detectedSubtitle": "technique for the respective application. No matter which restoration or",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ESTESIL H TOP™",
+   "detectedSubtitle": "2",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 2,
+   "detectedName": "INFO:",
+   "detectedSubtitle": "Dual-Arch technique, monophase impression, Putty-wash-technique, double mixing",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ESTESIL H TOP™ FAST",
+   "detectedSubtitle": "2",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Sealing tubules with TOKUYAMA SHIELD FORCE PLUS",
+   "detectedSubtitle": "Applying TOKUYAMA SHIELD FORCE PLUS infiltrates and Firmly formed resin tags in dentinal tubules.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 2,
+   "detectedName": "INFO:",
+   "detectedSubtitle": "Thermal cycle test (10,000 cycles) at 4 °C–60 °C **",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "left",
+   "block": 1,
+   "detectedName": "RELINING MATERIAL",
+   "detectedSubtitle": "Denture relining material for long-lasting",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "right",
+   "block": 1,
+   "detectedName": "REBASE II FAST",
+   "detectedSubtitle": "The classic – tried and tested for years",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TOUGH M",
+   "detectedSubtitle": "Permanent soft relining – long-lasting",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 2,
+   "detectedName": "INFO:",
+   "detectedSubtitle": "High tear strength",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "right",
+   "block": 1,
+   "detectedName": "3",
+   "detectedSubtitle": "PREFERRED",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "right",
+   "block": 2,
+   "detectedName": "INFO:",
+   "detectedSubtitle": "Original shape SOFRELINER SOFRELINER",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "right",
+   "block": 3,
+   "detectedName": "SILICONE REMOVER",
+   "detectedSubtitle": "More at >> www.tokuyama-dental.eu",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TANNHJÓL-MÁNAFOSS ehf.",
+   "detectedSubtitle": "Iceland",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 2,
+   "detectedName": "THE DISTRIBUTION AREA",
+   "detectedSubtitle": "Our dealer network – Selected partners",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 3,
+   "detectedName": "DE | KANIEDENTA GMBH & CO. KG. DK | ZENITH DENTAL APS",
+   "detectedSubtitle": "www.kaniedenta.de www.zenith-dental.dk",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 4,
+   "detectedName": "NO | LIC SCADENTA AS",
+   "detectedSubtitle": "CH/LI | MEDIREL SA www.licscadenta.no",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 5,
+   "detectedName": "EE | MEDSHOP OÜ",
+   "detectedSubtitle": "UK | TRYCARE LTD www.medshop.ee",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 6,
+   "detectedName": "LV | ZRK VLATA SIA",
+   "detectedSubtitle": "NL | HOFMEESTER DENTAL BV www.vlata.lv",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 7,
+   "detectedName": "HU | MORIDENT KFT.",
+   "detectedSubtitle": "BE/LU | DEPROPHAR SPRL www.morident.hu",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 8,
+   "detectedName": "SE | TS DENTAL",
+   "detectedSubtitle": "www.tsdental.se",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TS DENTAL",
+   "detectedSubtitle": "Sweden",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "right",
+   "block": 2,
+   "detectedName": "DEPROPHAR SPRL  ",
+   "detectedSubtitle": "Belgium | Luxembourg DENTAMED (CR) spol. s.r.o. MARRODENT SP. Z O. O.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TOKUYAMA Dental Deutschland GmbH",
+   "detectedSubtitle": "Sales: Fürstengrund 14 | 48629 Metelen",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "right",
+   "block": 1,
+   "detectedName": "linkedin.com/company/ youtube.com/",
+   "detectedSubtitle": "tokuyama-dental-germany @Tokuyama-Germany",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  }
+ ]
+}

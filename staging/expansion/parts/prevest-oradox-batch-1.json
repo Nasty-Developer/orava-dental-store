@@ -1,0 +1,502 @@
+[
+  {
+    "slug": "prevest-denpro-oradox-enamel-care",
+    "name": "Oradox Enamel Care",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Oral Rinse",
+    "packaging": "A target specific oral swish which strengthens the enamel and protects gums",
+    "summary": "Oradox Enamel Care — A target specific oral swish which strengthens the enamel and protects gums. Listed in Prevest DenPro's own catalogue under oral rinse.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A target specific oral swish which strengthens the enamel and protects gums"
+      },
+      {
+        "label": "Flavor",
+        "value": "Lemon"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 3, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-renew",
+    "name": "Oradox Renew",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Oral Rinse",
+    "packaging": "A speciality based oral rinse for healing",
+    "summary": "Oradox Renew — A speciality based oral rinse for healing. Listed in Prevest DenPro's own catalogue under oral rinse.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A speciality based oral rinse for healing"
+      },
+      {
+        "label": "Active ingredient",
+        "value": "Hyaluronic Acid"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 4, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-regenerate",
+    "name": "Oradox Regenerate",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Oral Rinse",
+    "packaging": "Ref : 80021, 1 x 250ml Ref : 80098, 1 x 100ml Ref : 80121, 1 x 12ml",
+    "summary": "Oradox Regenerate — A speciality based oral rinse which promotes oral hygiene. Listed in Prevest DenPro's own catalogue under oral rinse.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A speciality based oral rinse which promotes oral hygiene"
+      },
+      {
+        "label": "Flavor",
+        "value": "Orange"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 5, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-perio-care",
+    "name": "Oradox Perio Care",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Oral Rinse",
+    "packaging": "A speciality based oral rinse",
+    "summary": "Oradox Perio Care — A speciality based oral rinse. Listed in Prevest DenPro's own catalogue under oral rinse.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A speciality based oral rinse"
+      },
+      {
+        "label": "Active ingredient",
+        "value": "Neoeriocitrin"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 6, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-chlor-x",
+    "name": "Oradox Chlor-X",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Oral Rinse",
+    "packaging": "Ref : 80092, 1 x 100ml",
+    "summary": "Oradox Chlor-X — Helps in Prevention of Gingivitis, Plaque. Listed in Prevest DenPro's own catalogue under oral rinse.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Helps in Prevention of Gingivitis, Plaque"
+      },
+      {
+        "label": "Flavor",
+        "value": "Fresh Mint"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 8, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-periotone",
+    "name": "Oradox PerioTone",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Oral Rinse",
+    "packaging": "A specialized mouthwash",
+    "summary": "Oradox PerioTone — A specialized mouthwash. Listed in Prevest DenPro's own catalogue under oral rinse.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A specialized mouthwash"
+      },
+      {
+        "label": "Active ingredient",
+        "value": "Xylitol"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 9, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-effervescent-periotabs",
+    "name": "Oradox Effervescent PerioTabs",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Oral Rinse",
+    "packaging": "An advanced mouthwash",
+    "summary": "Oradox Effervescent PerioTabs — An advanced mouthwash. Listed in Prevest DenPro's own catalogue under oral rinse.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "An advanced mouthwash"
+      },
+      {
+        "label": "Active ingredient",
+        "value": "Chlorhexidine"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 10, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-effervescent-mouthwash-tabs",
+    "name": "Oradox Effervescent Mouthwash Tabs",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Oral Rinse",
+    "packaging": "Ref: 80011: 100 tabs Ref: 80008: 250 tabs",
+    "summary": "Oradox Effervescent Mouthwash Tabs — Effervescent Mouthwash Tabs. Listed in Prevest DenPro's own catalogue under oral rinse.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Effervescent Mouthwash Tabs"
+      },
+      {
+        "label": "Flavor",
+        "value": "Mint and lemon"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 11, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-ortho-aligner-cleansing-tabs",
+    "name": "Oradox Ortho Aligner Cleansing Tabs",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Appliance Cleaner",
+    "packaging": "Effervescent tablets to clean removable orthodontic appliances",
+    "summary": "Oradox Ortho Aligner Cleansing Tabs — Effervescent tablets to clean removable orthodontic appliances. Listed in Prevest DenPro's own catalogue under appliance cleaner.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Effervescent tablets to clean removable orthodontic appliances"
+      },
+      {
+        "label": "Format",
+        "value": "Effervescent tablets"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 12, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-denture-cleansing-tabs",
+    "name": "Oradox Denture Cleansing Tabs",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Appliance Cleaner",
+    "packaging": "Effervescent tablets to clean dentures and removable denture appliances",
+    "summary": "Oradox Denture Cleansing Tabs — Effervescent tablets to clean dentures and removable denture appliances. Listed in Prevest DenPro's own catalogue under appliance cleaner.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Effervescent tablets to clean dentures and removable denture appliances"
+      },
+      {
+        "label": "Format",
+        "value": "Effervescent tablets"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 13, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-kiddy-f-anticavity-effervescent-mouthwash-tablets",
+    "name": "Oradox Kiddy F Anticavity Effervescent Mouthwash Tablets",
+    "brand": "Prevest DenPro",
+    "category": "pedodontics",
+    "subcategory": "Topical Fluoride",
+    "packaging": "Ref: 80036, 1 x 100 tablets",
+    "summary": "Oradox Kiddy F Anticavity Effervescent Mouthwash Tablets — Anticavity Effervescent Mouthwash Tablets. Listed in Prevest DenPro's own catalogue under topical fluoride.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Anticavity Effervescent Mouthwash Tablets"
+      },
+      {
+        "label": "Pack",
+        "value": "Ref: 80036, 1 x 100 tablets"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 14, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-sensitive-toothpaste",
+    "name": "Oradox Sensitive Toothpaste",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Desensitising Toothpaste",
+    "packaging": "Ref : 80105, 100g Ref : 80106, 50g",
+    "summary": "Oradox Sensitive Toothpaste — Sensitive Toothpaste. Listed in Prevest DenPro's own catalogue under desensitising toothpaste.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Sensitive Toothpaste"
+      },
+      {
+        "label": "Flavor",
+        "value": "Fresh Mint"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 15, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-24-carat-whitening-toothpaste",
+    "name": "Oradox 24 Carat Whitening Toothpaste",
+    "brand": "Prevest DenPro",
+    "category": "whitening",
+    "subcategory": "Whitening Toothpaste",
+    "packaging": "24 Carat Whitening Toothpaste",
+    "summary": "Oradox 24 Carat Whitening Toothpaste — 24 Carat Whitening Toothpaste. Listed in Prevest DenPro's own catalogue under whitening toothpaste.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "24 Carat Whitening Toothpaste"
+      },
+      {
+        "label": "Active ingredient",
+        "value": "PAP"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 16, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-implasafe-toothpaste",
+    "name": "Oradox ImplasaFe Toothpaste",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Implant Care",
+    "packaging": "Ref : 80111, 100g",
+    "summary": "Oradox ImplasaFe Toothpaste — ImplasaFe Toothpaste. Listed in Prevest DenPro's own catalogue under implant care.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "ImplasaFe Toothpaste"
+      },
+      {
+        "label": "Pack",
+        "value": "Ref : 80111, 100g"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 17, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-gingicare-gel",
+    "name": "Oradox GingiCare Gel",
+    "brand": "Prevest DenPro",
+    "category": "periodontics",
+    "subcategory": "Gingival Gel",
+    "packaging": "GingiCare Gel (Gingival Gel)",
+    "summary": "Oradox GingiCare Gel — GingiCare Gel (Gingival Gel). Listed in Prevest DenPro's own catalogue under gingival gel.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "GingiCare Gel (Gingival Gel)"
+      },
+      {
+        "label": "Active ingredient",
+        "value": "Hyaluronic Acid"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 18, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-reveal",
+    "name": "Oradox Reveal",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Plaque Disclosing",
+    "packaging": "Ref: 80030, 1 x 30 tablets Ref: 80031, 1 x 60 tablets",
+    "summary": "Oradox Reveal — Easy to use chewable tablets. Listed in Prevest DenPro's own catalogue under plaque disclosing.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Easy to use chewable tablets"
+      },
+      {
+        "label": "Flavor",
+        "value": "Blueberry"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 19, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-refresh",
+    "name": "Oradox Refresh",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Oral Rinse",
+    "packaging": "Ref : 80024, 1 x 50ml",
+    "summary": "Oradox Refresh — Water floss concentrate. Listed in Prevest DenPro's own catalogue under oral rinse.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Water floss concentrate"
+      },
+      {
+        "label": "Pack",
+        "value": "Ref : 80024, 1 x 50ml"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 20, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-oral-serums",
+    "name": "Oradox Oral Serums",
+    "brand": "Prevest DenPro",
+    "category": "preventive",
+    "subcategory": "Oral Rinse",
+    "packaging": "A one drop oral rinse concentrate which revitalizes oral health with power of nature",
+    "summary": "Oradox Oral Serums — A one drop oral rinse concentrate which revitalizes oral health with power of nature. Listed in Prevest DenPro's own catalogue under oral rinse.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A one drop oral rinse concentrate which revitalizes oral health with power of nature"
+      },
+      {
+        "label": "Format",
+        "value": "Oral rinse concentrate"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 21, right column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-whitening-advanced-zero-sensitivity",
+    "name": "Oradox Whitening Advanced Zero Sensitivity",
+    "brand": "Prevest DenPro",
+    "category": "whitening",
+    "subcategory": "Whitening Gel",
+    "packaging": "Tooth whitening gel pen",
+    "summary": "Oradox Whitening Advanced Zero Sensitivity — Tooth whitening gel pen. Listed in Prevest DenPro's own catalogue under whitening gel.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Tooth whitening gel pen"
+      },
+      {
+        "label": "Key ingredients",
+        "value": "Carbamide peroxide whitening system with potassium nitrate desensitizing agent"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 22, right column. Product name and descriptor taken verbatim from the page; each of the 1 specification is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "prevest-denpro-oradox-bioenamel-post-whitening-care",
+    "name": "Oradox BioEnamel Post-Whitening Care",
+    "brand": "Prevest DenPro",
+    "category": "whitening",
+    "subcategory": "Whitening Gel",
+    "packaging": "A specialized gel pen developed for use immediately after teeth whitening procedures",
+    "summary": "Oradox BioEnamel Post-Whitening Care — A specialized gel pen developed for use immediately after teeth whitening procedures. Listed in Prevest DenPro's own catalogue under whitening gel.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A specialized gel pen developed for use immediately after teeth whitening procedures"
+      },
+      {
+        "label": "Format",
+        "value": "Gel pen"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-01",
+    "verificationNote": "Read from Prevest DenPro's own catalogue PDF, https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf, PDF page 23, left column. Product name and descriptor taken verbatim from the page; each of the 2 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  }
+]

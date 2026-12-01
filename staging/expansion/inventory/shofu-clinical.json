@@ -1,0 +1,1186 @@
+{
+ "pdf": "shofu-clinical.pdf",
+ "pages": 48,
+ "blocks": [
+  {
+   "page": 2,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Our",
+   "detectedSubtitle": "Vision",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Your Partner in Clinical Dentistry ...",
+   "detectedSubtitle": "Chemistry Behind Every Smile",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TOOTH PREPARATION",
+   "detectedSubtitle": "04 Technique Kits",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 2,
+   "detectedName": "RESTORATIVES / ADHESIVES",
+   "detectedSubtitle": "06 GlasIonomer Restorative Cements",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 1,
+   "detectedName": "15 BeautiSealant",
+   "detectedSubtitle": "16 Beautifil Flow",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 2,
+   "detectedName": "CEMENTATION – PERMANENT LUTING",
+   "detectedSubtitle": "20 Resin Cements",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 3,
+   "detectedName": "CEMENTATION – TEMPORARY LUTING",
+   "detectedSubtitle": "24 Hy-Bond Temporary Cement (Soft)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 4,
+   "detectedName": "TRAY MATERIALS / TEMPORIZATION",
+   "detectedSubtitle": "25 Tray Resin II",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 1,
+   "detectedName": "RELINING / REBASING",
+   "detectedSubtitle": "26 Tissue Conditioner II",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 2,
+   "detectedName": "REPAIR",
+   "detectedSubtitle": "28 P & R Repair Kit",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 3,
+   "detectedName": "FINISHING & POLISHING",
+   "detectedSubtitle": "29 Abrasive Kits",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 4,
+   "detectedName": "EQUIPMENT / ARTICULATION",
+   "detectedSubtitle": "33 EyeSpecial C-III",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 1,
+   "detectedName": "35 Pro Arch Articulator III",
+   "detectedSubtitle": "35 Pro Arch Articulator lV",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 2,
+   "detectedName": "MISCELLANEOUS",
+   "detectedSubtitle": "38 Quick Resin O",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 3,
+   "detectedName": "39 INDEX",
+   "detectedSubtitle": "Kit",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Tooth Preparation",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 2,
+   "detectedName": "DIRECT COSMETIC RESTORATION KIT",
+   "detectedSubtitle": "A carefully selected assortment of diamond points",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CROWN & BRIDGE PREPARATION KIT",
+   "detectedSubtitle": "Designed to offer speedy, simple and accurate tooth",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 2,
+   "detectedName": "ALL CERAMIC PREPARATION KIT",
+   "detectedSubtitle": "Specially created for simple, efficient and",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Restoration – Direct Restoratives / Adhesives",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 2,
+   "detectedName": "GLASIONOMER CEMENT TYPE 2 VERSION 2 (IMPROVED)",
+   "detectedSubtitle": "A new enhanced anterior restorative cement specially designed for Class III, Class V, Cervical",
+   "specs": [],
+   "packaging": "• Glaslonomer Type 2 Version 2 (Improved) Set [PN 3263] Contains: Powder 15gm, Liquid 8ml / 10gm, Matrix Strips x 20, Cocoa Butter 1g, Mixing Pad & Spatula • Glaslonomer Type 2 Version 2 (Improved) Mini Set [PN 3266] Contains: Powder 6gm & Liquid 3ml",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 1,
+   "detectedName": "GLASIONOMER FX-II (IMPROVED)",
+   "detectedSubtitle": "A general purpose direct restorative developed for ART and Minimal Intervention (MI) dentistry,",
+   "specs": [],
+   "packaging": "• Glaslonomer FX-ll (Improved) 1-1 Set Contains: Powder 15gm & Liquid 8.4ml A2 [PN 3245], A3 [PN 3246], A3.5 [PN 3247], B2 [PN 3248]), Cocoa Butter 1g, Matrix Strips x 20, Mixing Pad & Spatula - Refills: Powder 15gm A2 [PN 3249], A3 [PN 3250], A3.5 [PN 3251], B2 [PN 3252]",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 2,
+   "detectedName": "GLASIONOMER FX II CAPSULES",
+   "detectedSubtitle": "An enhanced general purpose direct restorative now",
+   "specs": [],
+   "packaging": "strength. Chemically adheres to dentin and enamel with • Box of 50 capsules continuous fluoride release and recharge, biocompatible (0.55gm / Capsule) : and radiopaque with low solubility. - Shades – A2 [PN 3270], Vita shaded with fluorescence close to natural teeth for A3 [PN3271], A3.5 [PN3272],",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Restoration – Direct Restoratives / Adhesives",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 2,
+   "detectedName": "HI-DENSE XP (SILVER REINFORCED GLASS IONOMER)",
+   "detectedSubtitle": "Created for permanent restoration of posterior deciduous",
+   "specs": [],
+   "packaging": "• Hi-Dense XP Starter Pack [PN 3120] Contains: Powder 10gm & Liquid 5ml • Hi-Dense XP ECO Pack [PN 3123] Contains: Powder 30gm & Liquid 10ml",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 3,
+   "detectedName": "ZIRCONOMER IMPROVED",
+   "detectedSubtitle": "A unique class of restorative glass ionomer that",
+   "specs": [],
+   "packaging": "• Zirconomer Improved 1-1 Set Contains: Powder 12gm & Liquid 5ml",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 1,
+   "detectedName": "GLASIONOMER FX ULTRA",
+   "detectedSubtitle": "GlasIonomer FX ULTRA is a truly self-adhesive,",
+   "specs": [],
+   "packaging": "• GlasIonomer FX ULTRA Contains: Powder 15gm & Liquid 8ml (10gm)",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 2,
+   "detectedName": "CORESHADE GLASIONOMER BASE CEMENT",
+   "detectedSubtitle": "Specially formulated to provide a dependable, metal-free",
+   "specs": [],
+   "packaging": "• CoreShade Glaslonomer Base Cement (Professional Kit) Contains: Powder 25gm & Liquid 10ml [PN 1115], Mixing Pad & Spatula - Refills: Powder 25gm [PN 1116], Liquid 10ml [PN 1117]",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Restoration – Direct Restoratives / Adhesives",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 2,
+   "detectedName": "GLASIONOMER BASE CEMENT",
+   "detectedSubtitle": "Developed as a dentin substitute, recommended as a supportive and protective base under",
+   "specs": [],
+   "packaging": "• Glaslonomer Base Cement (Introductory Kit) Contains: Powder 15gm & Liquid 5ml [PN 1110], Mixing Pad & Spatula - Refills: Yellow Colour Powder 15gm [PN 1111], White Colour Powder 15gm [PN 1113] & Liquid 5ml [PN 1114]",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "nd",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 2,
+   "detectedName": "BEAUTIFIL II",
+   "detectedSubtitle": "– A new versatile highly aesthetic direct restorative material for anterior and posterior teeth",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 3,
+   "detectedName": "BEAUTIFIL FLOW F02 / F10",
+   "detectedSubtitle": "– A flowable restorative material in 2 distinct viscosities, Low Flow & High Flow",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 4,
+   "detectedName": "BEAUTIFIL FLOW PLUS F03",
+   "detectedSubtitle": "– A medium viscosity, high strength flowable restorative material",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 5,
+   "detectedName": "BEAUTIFIL-BULK",
+   "detectedSubtitle": "– A durable bulk fill posterior restorative material",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 6,
+   "detectedName": "BEAUTIFIL OPAQUER",
+   "detectedSubtitle": "– A flowable opaque material for masking discolorations",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 7,
+   "detectedName": "FL-BOND II",
+   "detectedSubtitle": "– A light cure fluoride releasing, radiopaque, 2 step adhesive system",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 8,
+   "detectedName": "BEAUTIFIL II",
+   "detectedSubtitle": "A versatile universal, direct nano-hybrid aesthetic restorative material designed for direct cosmetic",
+   "specs": [],
+   "packaging": "• BEAUTIFIL II COSMETIC KIT (designed for direct cosmetic restoration) [PN 1777] Contains: 3 BEAUTIFIL II 4.5gm syringes (A2, A3, Inc), BEAUTIFIL FLOW F02 2gm syringe (A2), BEAUTIFIL OPAQUER 2gm (LO), Dura White Stone, Super-Snap Singles, One Gloss Trial Set & Paper Pad (150 sheets)",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Restoration – Direct Restoratives / Adhesives",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 2,
+   "detectedName": "BEAUTIFIL II ENAMEL & GINGIVA",
+   "detectedSubtitle": "Beautifil II Enamel and Gingiva are developed as a",
+   "specs": [],
+   "packaging": "- Box of 2.5gm syringe",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BEAUTIFIL II LS",
+   "detectedSubtitle": "Beautifil II LS direct aesthetic nano-hybrid resin is developed",
+   "specs": [],
+   "packaging": "Available in syringe as well as tips - Box of 4gm Syringe: A1 [Y2270], A2 [Y2271], A3 [Y2272], A3.5 [Y2273], A4 [Y2274], B1 [Y2275], B2 [Y2276], B3 [Y2277], C2 [Y2278], C3 [Y2279], A2O [Y2280], A3O [Y2281], Inc [Y2282] & BW [Y2283] - Box of 0.25gm x 20 Tips: A1 [Y2284], A2 [Y2285], A3 [Y2286], A3.5 [Y2287], A4 [Y2288],",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Restoration – Direct Restoratives / Adhesives",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 2,
+   "detectedName": "BEAUTIFIL-BULK",
+   "detectedSubtitle": "Developed for faster, easier and simpler bulk restorations, Beautifil-Bulk is a visible light cured,",
+   "specs": [],
+   "packaging": "- Box of 2.4gm Beautifil-Bulk Flowable syringe - Box of 4.5gm Beautifil-Bulk Restorative syringe",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 3,
+   "detectedName": "BARRIER SLEEVES",
+   "detectedSubtitle": "Specially designed disposable plastic sleeves to prevent cross",
+   "specs": [],
+   "packaging": "Barrier Sleeves x 200 [PN 2071]",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BEAUTIFIL INJECTABLE",
+   "detectedSubtitle": "Specially created nano-hybrid direct aesthetic restorative with reinforced resin micro-structure",
+   "specs": [],
+   "packaging": "Box of 2.2gm syringe & needle tips x 5",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 2,
+   "detectedName": "BEAUTIFIL OPAQUER",
+   "detectedSubtitle": "A specially designed light-cure fluoride releasing flowable",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 3,
+   "detectedName": "BEAUTISEALANT",
+   "detectedSubtitle": "A fluoride releasing pit & fissure sealant that",
+   "specs": [],
+   "packaging": "deep into the pits and fissures, to prime the tooth • BeautiSealant Set [PN 1798] Contains: surface for an effective and lasting chemical bond. BeautiSealant Paste 1.2gm, An efficient, non-drip, fuss-free syringe design and BeautiSealant Primer 3ml, Needle tips x 5,",
+   "mapped": false
+  },
+  {
+   "page": 18,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Restoration – Direct Restoratives / Adhesives",
+   "specs": [],
+   "packaging": "- Box of 2gm syringe & needle tips x 5 BEAUTIFIL Flow Plus Developed as a high strength, medium viscosity, flowable restorative by balancing the resin-filler complex. Unlike conventional flowable materials, this unique resin exhibit superior mechanical properties and greater intra-oral",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "left",
+   "block": 1,
+   "detectedName": "COAT-IT",
+   "detectedSubtitle": "COAT-IT is a light-cured self-adhesive resin coat designed",
+   "specs": [],
+   "packaging": "COAT-IT Set [PN Y0055] Contains: 6ml (Bottle), Disposable Brush Fine (Pink) 50pcs, V-Dish 25pcs",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Restoration – Direct Restoratives / Adhesives",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 2,
+   "detectedName": "FL-BOND II",
+   "detectedSubtitle": "The 2-step, self-etching, radiopaque, fluoride releasing adhesive system features a unique Primer",
+   "specs": [],
+   "packaging": "• FL-Bond II Complete Set [PN 1306] Contains: FL-Bond II Primer 5ml, FL-Bond II Bonding Agent 5ml, Micro Applicators, Dish with cover and Step card - Refills: FL-Bond II Primer 5ml [PN 1307] FL-Bond II Bonding Agent 5ml [PN 1308]",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 3,
+   "detectedName": "BEAUTIBOND",
+   "detectedSubtitle": "An innovative self-etching HEMA free “All-in-One” adhesive provides a stable and durable bond",
+   "specs": [],
+   "packaging": "• BeautiBond Set [PN 1781] Contains: BeautiBond 6ml, V-Dish x 25 Microtip Fine (Handle x 1, Application Tips x 50)",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "left",
+   "block": 1,
+   "detectedName": "AZ PRIMER",
+   "detectedSubtitle": "A unique innovation specifically created to provide a stable",
+   "specs": [],
+   "packaging": "Bottle of 5ml [PN 3232]",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PORCELAIN PRIMER",
+   "detectedSubtitle": "Contains silane coupling agent to prime feldspathic porcelain",
+   "specs": [],
+   "packaging": "Bottle of 5ml [PN 3234]",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "left",
+   "block": 3,
+   "detectedName": "M.L. PRIMER",
+   "detectedSubtitle": "A single bottle metal bonding primer, which enhances the bonding",
+   "specs": [],
+   "packaging": "Bottle of 5ml [PN 1740]",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Cementation – Permanent Luting",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "left",
+   "block": 2,
+   "detectedName": "RESICEM",
+   "detectedSubtitle": "This radiopaque, dual cure resin cement offers",
+   "specs": [],
+   "packaging": "• ResiCem Basic Set [PN 3220] Contains: 2 syringes ResiCem Paste (Clear) 5ml, Primer A – 3ml, Primer B – 2.5ml, Auto-Mix Tips x 20, Applicator Handle, Applicator Tips x 50, Petit Dish, Petit Dish Cover - Refills: Clear 5ml [PN 3221], Ivory 5ml [PN 3222] ResiCem Primer A – 3ml [PN 3227]",
+   "mapped": false
+  },
+  {
+   "page": 23,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BEAUTICEM SA",
+   "detectedSubtitle": "A self-etch, self-adhesive, dual-cure resin cement",
+   "specs": [],
+   "packaging": "Auto-Mixing Syringe 5ml Set Contains: Mixing Tip x 10, Step Card x 1 Available in: Clear [PN 3213] and Ivory [PN 3214] Hand-Mix Syringe 9ml Set Contains: Mixing Pad x 1, Spatula x 1, Step Card x 1 Available in: Clear [PN 3216], Ivory [PN 3217] and Opaque [PN 3218]",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Cementation – Permanent / Temporary Luting",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 2,
+   "detectedName": "HY-BOND RESIGLASS",
+   "detectedSubtitle": "A newly formulated Resin Modified Glass Ionomer (RMGI)",
+   "specs": [],
+   "packaging": "• Hy-Bond Resiglass Set Contains: Powder 15gm & Liquid 8.6ml [PN 1103], Mixing Pad - Refills: Powder 15gm [PN 1104] & Liquid 8.6ml / 10gm [PN 1105]",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 3,
+   "detectedName": "HY-BOND GLASIONOMER CX",
+   "detectedSubtitle": "An enhanced glass ionomer luting cement for",
+   "specs": [],
+   "packaging": "• Hy-Bond Glaslonomer CX 1-1 Set Contains: Powder 45gm & Liquid 25ml [PN 1190], Mixing Pad, Spatula - Refills: Powder 45gm [PN 1191], Liquid 25ml [PN 1192] • CX-Plus 1-1 Set Contains: Powder 15gm & Liquid 8ml [PN 1187]",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 1,
+   "detectedName": "GLASIONOMER CX-PLUS CAPSULES",
+   "detectedSubtitle": "A time-tested luting cement now available in capsules",
+   "specs": [],
+   "packaging": "• Refill pack x 50 capsules (0.53gm / Capsule) [PN 3277]",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 2,
+   "detectedName": "HY-BOND POLYCARBOXYLATE CEMENT",
+   "detectedSubtitle": "Designed specifically for successful cementation of cast",
+   "specs": [],
+   "packaging": "• Hy-Bond Polycarboxylate Cement 1-1 Set Contains: Powder 125gm & Liquid 70gm, Mixing Pad, Spatula - Refills: Powder 125gm & Liquid 70gm • Hy-Bond Polycarboxylate Cement 1-1 Set Contains: Powder 60gm & 40gm [PN 1160], Mixing Pad, Spatula - Refills: Powder 60gm [PN 1161] & Liquid 40gm / 33ml [PN 1162]",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Cementation – Permanent / Temporary Luting",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "left",
+   "block": 2,
+   "detectedName": "HY-BOND ZINC PHOSPHATE CEMENT",
+   "detectedSubtitle": "Traditional Luting agent for cementation of cast",
+   "specs": [],
+   "packaging": "• Hy-Bond Zinc Phosphate Cement 1-1 Set Contains: Powder 60gm & Liquid 40gm [PN 1170] - Refills: Powder 60gm [PN 1171], Liquid 40gm / 33ml [PN 1172] Powder 125gm, Liquid 100gm",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "left",
+   "block": 3,
+   "detectedName": "HY-BOND TEMPORARY CEMENT (SOFT)",
+   "detectedSubtitle": "A non-eugenol, polycarboxylate based temporary cement",
+   "specs": [],
+   "packaging": "• Hy-Bond Temporary Cement (SOFT) 1-1 Set Contains: Powder 125gm & Liquid 70gm [PN 1173], Mixing Pad, Spatula - Refills: Powder 125gm, Liquid 70gm • Hy-Bond Temporary Cement (SOFT) Set Contains: Powder 60gm & Liquid 35gm / 30ml [PN 1176], Mixing Pad, Spatula",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Tray Materials / Temporization",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 2,
+   "detectedName": "TRAY RESIN II",
+   "detectedSubtitle": "Specifically created for fabrication of individual tray and",
+   "specs": [],
+   "packaging": "Individually packed in: Powder 1kg container, Liquid in 500ml bottle",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 3,
+   "detectedName": "PROVINICE",
+   "detectedSubtitle": "Designed to provide provisional restorations with superior aesthetics, occlusal function and pulp",
+   "specs": [],
+   "packaging": "Individually packed in: Powder 50gm & 250gm Liquid 100ml & 250ml",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 4,
+   "detectedName": "QUICK RESIN A",
+   "detectedSubtitle": "A chemical cure powder-liquid type acrylic resin for",
+   "specs": [],
+   "packaging": "• Available in 3 different shades: • Quick Resin A Powder 50gm 23 (Enamel), 29 (Dentin), 32 (Dark Dentin) • Quick Resin A . B Liquid 50gm",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Relining / Rebasing",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 2,
+   "detectedName": "TISSUE CONDITIONER II",
+   "detectedSubtitle": "A self cure powder-liquid type material for tissue",
+   "specs": [],
+   "packaging": "• Tissue Conditioner ll Set Contains: Powder 120gm & Liquid 100ml, Mixing Spatula, Measuring Cup, Mixing Cup, Dropper - Refills are packed individually - Primer is available separately in 7ml each",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 3,
+   "detectedName": "DENTURE LINER",
+   "detectedSubtitle": "A chemical cure powder – liquid type acrylic hard",
+   "specs": [],
+   "packaging": "• Denture Liner 1-1 Set Contains: Powder 80gm, Liquid 50ml, Adhesive 10ml, Hardener (Accelerator-1gm x 50pkt), Mixing Cup, Measuring Jar, Brush, Spatula, Dropper",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PROVINICE",
+   "detectedSubtitle": "Gum colour range of Provinice, a self cure powder-liquid type",
+   "specs": [],
+   "packaging": "Individually packed in: Powder 50gm & 250gm Liquid 100ml & 250ml",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 2,
+   "detectedName": "QUICK RESIN B",
+   "detectedSubtitle": "A fast setting self-cure acrylic resin material for rebasing denture base, repair of dentures,",
+   "specs": [],
+   "packaging": "• Quick Resin B Powder 100gm • Quick Resin A B Liquid 50gm",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Repair",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 2,
+   "detectedName": "P & R REPAIR KIT",
+   "detectedSubtitle": "New versatile light-cure bonding system that",
+   "specs": [],
+   "packaging": "• P & R Repair Kit [PN 1739] Contains: M.L.Primer (5ml), CRB 1 (6ml), CRB 2 (5ml), Microbrushes x 25 each (pink & yellow), Instructions, Dispo Dish x 5 - Refills: M.L. Primer 5ml [PN 1740] CRB 1 (6ml) [PN 1742] CRB 2 (5ml) [PN 1743] CeraResin Bond Set A 2-step light cure bonding system specifically designed to repair",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Finishing & Polishing",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "left",
+   "block": 2,
+   "detectedName": "ENAMEL ADJUSTMENT KIT CA",
+   "detectedSubtitle": "Designed for cosmetic contouring of natural dentition",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "left",
+   "block": 3,
+   "detectedName": "PORCELAIN ADJUSTMENT KIT HP",
+   "detectedSubtitle": "Specially selected assortment of white stones and porcelain",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 32,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Finishing & Polishing",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 32,
+   "column": "left",
+   "block": 2,
+   "detectedName": "COMPOSITE FINISHING KIT CA / FG",
+   "detectedSubtitle": "These assortments are designed for contouring and",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 32,
+   "column": "left",
+   "block": 3,
+   "detectedName": "COMPOSITE POLISHING KIT CA",
+   "detectedSubtitle": "A comprehensive assortment for finishing and polishing of",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 32,
+   "column": "left",
+   "block": 4,
+   "detectedName": "ONEGLOSS COMPLETE SET",
+   "detectedSubtitle": "OneGloss polishers are made using a high",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 33,
+   "column": "left",
+   "block": 1,
+   "detectedName": "SUPER-SNAP X-TREME TECHNIQUE KIT",
+   "detectedSubtitle": "A comprehensive new technique kit comprising of the",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 33,
+   "column": "left",
+   "block": 2,
+   "detectedName": "SUPER-SNAP X-TREME TECHNIQUE MINI KIT",
+   "detectedSubtitle": "The new trial kit for clinicians to obtain an excellent natural",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Finishing & Polishing",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "left",
+   "block": 2,
+   "detectedName": "AMALGAM POLISHING KIT CA & FG",
+   "detectedSubtitle": "An ideal assortment of abrasives impregnated with",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "left",
+   "block": 3,
+   "detectedName": "ACRYLIC CONTOURING & FINISHING KIT HP",
+   "detectedSubtitle": "Designed for adjustment and polishing of acrylic dentures and",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "left",
+   "block": 4,
+   "detectedName": "NP ALLOY ADJUSTMENT KIT HP",
+   "detectedSubtitle": "A specially selected assortment of abrasive stones and",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Equipment / Articulation",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "left",
+   "block": 2,
+   "detectedName": "UNIQUE FEATURES",
+   "detectedSubtitle": "• NEW 12 megapixels, 1/1.7-inch CMOS Sensor",
+   "specs": [],
+   "packaging": "Shofu EyeSpecial C-III Camera [PN E0001] Shofu Gray Card for EyeSpecial C-III Video Cable for EyeSpecial C-III Hand Strap for EyeSpecial C-III",
+   "mapped": false
+  },
+  {
+   "page": 36,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Equipment / Articulation",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 36,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PRO ARCH ARTICULATOR IG",
+   "detectedSubtitle": "• Most simple arcon-type model of the Pro Arch series",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 36,
+   "column": "left",
+   "block": 3,
+   "detectedName": "PRO ARCH ARTICULATOR IIG",
+   "detectedSubtitle": "• This semi-adjustable articulator is designed for easy and quick",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 37,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PRO ARCH ARTICULATOR IIIEG",
+   "detectedSubtitle": "• Pro Arch IIIEG has an angle adjustment feature for the",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 37,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PRO ARCH ARTICULATOR III",
+   "detectedSubtitle": "• Designed to meet all the requirements of a semi-adjustable",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 37,
+   "column": "left",
+   "block": 3,
+   "detectedName": "PRO ARCH ARTICULATOR IV",
+   "detectedSubtitle": "• Top end semi-adjustable articulator.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 38,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Equipment / Articulation",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 38,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PRO ARCH FACE BOW",
+   "detectedSubtitle": "• Designed to be used with Pro Arch arcon-type IG, IIG, IIIEG,",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 38,
+   "column": "left",
+   "block": 3,
+   "detectedName": "HANDY ARTICULATOR IIA [PN 5041]",
+   "detectedSubtitle": "• Constructed on the basis of mean value of the jaw movement.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 39,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "2 3 4 5 6",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 39,
+   "column": "left",
+   "block": 2,
+   "detectedName": "APPLICABLE UNIT",
+   "detectedSubtitle": "Description lG llG lllEG lll lV",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 40,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Miscellaneous",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 40,
+   "column": "left",
+   "block": 2,
+   "detectedName": "QUICK RESIN O",
+   "detectedSubtitle": "Quick Resin O is a chemical (self) cure powder-",
+   "specs": [],
+   "packaging": "• Quick Resin O Powder (Clear) 100gm • Quick Resin O Liquid (Light Pink) 50gm",
+   "mapped": false
+  },
+  {
+   "page": 40,
+   "column": "left",
+   "block": 3,
+   "detectedName": "SUPER TRAY CLEANER",
+   "detectedSubtitle": "Simple and effective cleaning agent specially designed for cleaning",
+   "specs": [],
+   "packaging": "Jar of 1.2kg",
+   "mapped": false
+  },
+  {
+   "page": 40,
+   "column": "left",
+   "block": 4,
+   "detectedName": "ARTICULATING PAPER",
+   "detectedSubtitle": "This double sided articulating paper is",
+   "specs": [],
+   "packaging": "Packed as 12 sheets booklets, Box of 10 booklets",
+   "mapped": false
+  },
+  {
+   "page": 40,
+   "column": "left",
+   "block": 5,
+   "detectedName": "TOOTH COLOR WAX",
+   "detectedSubtitle": "Developed in tooth colour shades for indirect wax up",
+   "specs": [],
+   "packaging": "Box of 20’s with 3 assorted colours: Opaque, Dentin & Enamel",
+   "mapped": false
+  },
+  {
+   "page": 41,
+   "column": "left",
+   "block": 1,
+   "detectedName": "nd",
+   "detectedSubtitle": "2 Generation Giomer Restoratives",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 41,
+   "column": "right",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Index",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 42,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Index",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 42,
+   "column": "right",
+   "block": 1,
+   "detectedName": "29",
+   "detectedSubtitle": "33",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 43,
+   "column": "left",
+   "block": 1,
+   "detectedName": "P",
+   "detectedSubtitle": "Pro Arch Articulator IG",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 43,
+   "column": "right",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "34",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 44,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Notes",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 46,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BACK TO TABLE OF CONTENTS",
+   "detectedSubtitle": "Notes",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 48,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Find us at",
+   "detectedSubtitle": "SHOFU INC. 11 Kamitakamatsu-cho, Fukuine, Higashiyama-ku, Kyoto 605 - 0983, Japan ( www.shofu.co.jp)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 48,
+   "column": "right",
+   "block": 1,
+   "detectedName": "( www.shofu.com.sg)",
+   "detectedSubtitle": "( www.shofu.com.cn)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  }
+ ]
+}

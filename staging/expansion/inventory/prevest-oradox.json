@@ -1,0 +1,496 @@
+{
+ "pdf": "prevest-oradox.pdf",
+ "pages": 25,
+ "blocks": [
+  {
+   "page": 2,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Prevest DenPro promises be\u0000er oral health with world class innova\u0000ve oral care products. A new",
+   "detectedSubtitle": "product line has been developed with in-house R&D and in consulta\u0000on with dental & medical specialists.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 2,
+   "detectedName": "ORADOX ORAL CONCENTRATES",
+   "detectedSubtitle": "teeth and gum needs. Our products offer perfect oral care solu\u0000ons from preven\u0000on to treatment.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 3,
+   "detectedName": "ORADOX WHITENING GEL",
+   "detectedSubtitle": "oradox ® ORADOX POST WHITENING CARE",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 4,
+   "detectedName": "ORADOX TOOTHPASTE TABLETS",
+   "detectedSubtitle": "Reduces Sur face Stains Reduces Sur face Stains Reduces Sur face Stains Minimize post-whitening Sensitivit Minimize post-whitening Sensitivit Minimize post-whitening Sensitivit y y y",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Sodium Cinnamon",
+   "detectedSubtitle": "Fluoride Oil",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox ENAMEL CARE",
+   "detectedSubtitle": "Product description: Oradox ENAMEL CARE is a target specific oral swish which",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox RENEW",
+   "detectedSubtitle": "Hyaluronic",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox RENEW is a speciality based oral rinse for healing",
+   "detectedSubtitle": "in mouthwash helps promoting oral health by providing",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox REGENERATE",
+   "detectedSubtitle": "Hyaluronic",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox REGENERATE is an advanced mouthwash that",
+   "detectedSubtitle": "has been shown to have anti-inflammatory action, bacterio-",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox PERIO CARE",
+   "detectedSubtitle": "Neoeriocitrin",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox PERIO CARE is a speciality based oral rinse for",
+   "detectedSubtitle": "protection against gingivitis, periodontitis and other gum",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Tetra",
+   "detectedSubtitle": "Potassium",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox WHITENING",
+   "detectedSubtitle": "Product description: Oradox WHITENING is an advanced alcohol free formula for",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox CHLOR-X",
+   "detectedSubtitle": "Chlorhexidine",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox CHLOR-X helps in Prevention of Gingivitis, Plaque",
+   "detectedSubtitle": "reduces plaque formation, thereby promoting oral hygiene &",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox PerioTone",
+   "detectedSubtitle": "Xylitol",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox Effervescent PerioTabs",
+   "detectedSubtitle": "Chlorhexidine",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox- EFFERVESCENT MOUTHWASH TABS",
+   "detectedSubtitle": "Menthol",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox EFFERVESCENT MOUTHWASH TABS are ultra clean",
+   "detectedSubtitle": "Ref: 80011: 100 tabs",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Sodium",
+   "detectedSubtitle": "Bicarbonate",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox ORTHO - ALIGNERS CLEANSING TABS",
+   "detectedSubtitle": "Product description: Oradox ORTHO-ALIGNER CLEANSING TABS are specifically",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Sodium",
+   "detectedSubtitle": "Bicarbonate",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox- DENTURE CLEANSING TABS",
+   "detectedSubtitle": "Product description: Oradox DENTURE CLEANSING TABS are specifically designed",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox Kiddy F",
+   "detectedSubtitle": "Product description :",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox Kiddy F Anticavity Effervescent Mouthwash Tablets",
+   "detectedSubtitle": "is used for the prevention of dental caries (tooth decay due to",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 1,
+   "detectedName": "SMFP",
+   "detectedSubtitle": "Product description :",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 2,
+   "detectedName": "KNO 3",
+   "detectedSubtitle": "Salient features:",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox SENSITIVE TOOTHPASTE is formulated to help protect",
+   "detectedSubtitle": "Ref : 80105, 100g",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PAP",
+   "detectedSubtitle": "Product description :",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox 24 CARAT WHITENING TOOTHPASTE is an advanced",
+   "detectedSubtitle": "+",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox IMPLASAFE TOOTHPASTE",
+   "detectedSubtitle": "Coenzyme",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox IMPLASAFE TOOHPASTE - IMPLANT MAINTENANCE",
+   "detectedSubtitle": "ingredients such as Hyaluronic Acid, CoQ10 and Cetylpyridinium",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 18,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Hyaluronic",
+   "detectedSubtitle": "Acid",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 18,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox GingiCare Gel (Gingival Gel)",
+   "detectedSubtitle": "Product description : Oradox GingiCare gel is a fast effective formula that provides",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox REVEAL",
+   "detectedSubtitle": "Product description:",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox REVEAL is a disclosing agent which highlights dental",
+   "detectedSubtitle": "Red or Pink Stain : Indicates fresh or new plaque.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox REFRESH",
+   "detectedSubtitle": "Tea Tree Oil",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox REFRESH is a water floss concentrate with a unique",
+   "detectedSubtitle": "prevents conditions like gingivitis by reducing oral pathogens.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Tea Tree Oil Vitamin",
+   "detectedSubtitle": "E & C",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox ORAL SERUMS",
+   "detectedSubtitle": "Product description: Oradox ORAL SERUM is a one drop oral rinse concentrate",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox WHITENING",
+   "detectedSubtitle": "Carbamide",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox WHITENING Advanced Zero Sensitivity is a next-generation",
+   "detectedSubtitle": "uniform whitening while maintaining the natural strength and",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 23,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Oradox BioEnamel",
+   "detectedSubtitle": "BioGlass",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ORADOX TOOTHPASTE TABLETS – CHARCOAL & FRESH BREATH",
+   "detectedSubtitle": "Product Description:",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 2,
+   "detectedName": "FRESH BREATH TOOTHPASTE TABLETS:",
+   "detectedSubtitle": "Key Ingredients",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Oradox Toothpaste Tablets are a modern, water-free alternative to",
+   "detectedSubtitle": "45",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 1,
+   "detectedName": "oradox ®",
+   "detectedSubtitle": "Reduces Surface Stains Reduces Surface Stains Reduces Surface Stains",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 2,
+   "detectedName": "DOC : F-C-10-15",
+   "detectedSubtitle": "Issue :01 Rev. :04",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  }
+ ]
+}

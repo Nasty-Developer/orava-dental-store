@@ -1,0 +1,756 @@
+{
+ "pdf": "ds-ortho-2026.pdf",
+ "pages": 40,
+ "blocks": [
+  {
+   "page": 1,
+   "column": "left",
+   "block": 1,
+   "detectedName": "2026",
+   "detectedSubtitle": "Orthodontic",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "SURESMILE SOLUTIONS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PATIENT CARE",
+   "detectedSubtitle": "Retainer Brite Dental Appliance Cleaner ............................. 11",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 3,
+   "detectedName": "ATTACHMENT BONDING",
+   "detectedSubtitle": "Caulk ® 34% Tooth Conditioner..................................................... 15",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IPR",
+   "detectedSubtitle": "SpaceFile IPR .......................................................................................... 22",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "right",
+   "block": 2,
+   "detectedName": "PLASTICS",
+   "detectedSubtitle": "Plastic Selection Chart ....................................................................26",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "right",
+   "block": 3,
+   "detectedName": "TRIMMING",
+   "detectedSubtitle": "Appliance Trimming Kit .....................................................................31",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "right",
+   "block": 4,
+   "detectedName": "THERMOFORMING",
+   "detectedSubtitle": "Drufomat Scan Pressure Machine .......................................... 37",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "SureSmile",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "SURESMILE SOLUTIONS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 1,
+   "detectedName": "1",
+   "detectedSubtitle": "1 Over 1 million patients have been treated with SureSmile ® technology.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "SURESMILE SOLUTIONS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "SURESMILE SOLUTIONS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "SURESMILE SOLUTIONS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "SURESMILE SOLUTIONS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 1,
+   "detectedName": "® ®",
+   "detectedSubtitle": "Primescan 2",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Digital X-ray Solutions",
+   "detectedSubtitle": "Extraoral X-rays can be crucial for arriving at an accurate",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "SURESMILE SOLUTIONS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "SureSmile",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 1,
+   "detectedName": "SureSmile VPro Vibration Device",
+   "detectedSubtitle": "SureSmile VPro is a high frequency vibration device",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 1,
+   "detectedName": "SURESMILE VPRO",
+   "detectedSubtitle": "1",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Patient",
+   "detectedSubtitle": "Care",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PATIENT CARE",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PATIENT CARE",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Retainer Retrievers",
+   "detectedSubtitle": "• Remove appliances cleanly and efficiently",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PATIENT CARE",
+   "detectedSubtitle": "40 ° Angle",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Attachment",
+   "detectedSubtitle": "Bonding",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ATTACHMENT BONDING",
+   "detectedSubtitle": "Apply Etch",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 18,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ATTACHMENT BONDING",
+   "detectedSubtitle": "Apply Adhesive",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Fill Attachment Template",
+   "detectedSubtitle": "Spectra ST*",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ATTACHMENT BONDING",
+   "detectedSubtitle": "®1 shade range",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ATTACHMENT BONDING",
+   "detectedSubtitle": "Fill Attachment Template",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Europe & Australia/NZ",
+   "detectedSubtitle": "Ceram.x Spectra ST - LV Compules",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Fill Attachment Template",
+   "detectedSubtitle": "APAC-Eastern Group-CEE",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ATTACHMENT BONDING",
+   "detectedSubtitle": "APAC-Eastern Group-CEE",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ATTACHMENT BONDING",
+   "detectedSubtitle": "Remove Flash",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "left",
+   "block": 2,
+   "detectedName": "EOC",
+   "detectedSubtitle": "624045X Enhance Finishing Tips, Discs (40)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 23,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Interproximal",
+   "detectedSubtitle": "Reduction",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IPR",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 1,
+   "detectedName": "DOUBLE- SINGLE-SIDED SINGLE-SIDED",
+   "detectedSubtitle": "SIDED LEFT RIGHT",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 2,
+   "detectedName": "APPROXIMATE THICKNESS",
+   "detectedSubtitle": "40035-G 40035-LS-G 40035-RS-G",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 3,
+   "detectedName": "40035-BLK 40035-LS-BLK 40035-RS-BLK",
+   "detectedSubtitle": "0.54 mm 0.41 mm 0.41 mm",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IPR",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 2,
+   "detectedName": "NARROW - 2.5 MM WIDE / 148 MM LONG WIDE - 3.75 MM WIDE / 148 MM LONG",
+   "detectedSubtitle": "Assorted Assorted",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 3,
+   "detectedName": "NARROW - 2.5 MM WIDE / 148 MM LONG WIDE - 3.75 MM WIDE / 148 MM LONG",
+   "detectedSubtitle": "Single Packs Single Packs",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IPR",
+   "detectedSubtitle": "1",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "left",
+   "block": 2,
+   "detectedName": "EXTRA COARSE COARSE MEDIUM FINE",
+   "detectedSubtitle": "Grit",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Assorted Packs Serrated Packs",
+   "detectedSubtitle": "10 Strips 10 Strips",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "right",
+   "block": 2,
+   "detectedName": "QSC-SFY QSC-ASRT -",
+   "detectedSubtitle": "QwikStrip is not a trademark",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "Essix",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Appearance. Strength. Durability.",
+   "detectedSubtitle": "There are plenty of reasons to insist on authentic Essix ® Plastics. But is there a better reason than",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PLASTICS",
+   "detectedSubtitle": "® ®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 2,
+   "detectedName": "COST EFFECTIVE BIO-COMPATIBLE",
+   "detectedSubtitle": "Less expensive per Safe for the patient",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 3,
+   "detectedName": "TREATS A WIDE RANGE",
+   "detectedSubtitle": "OF MALOCCLUSIONS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "right",
+   "block": 1,
+   "detectedName": "® ™",
+   "detectedSubtitle": "ESSIX PLUS Plastic",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "right",
+   "block": 2,
+   "detectedName": "THICKNESS SHAPE ITEM # QTY",
+   "detectedSubtitle": "5\" Square 1APL35S5",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "right",
+   "block": 3,
+   "detectedName": "THICKNESS SHAPE ITEM # QTY",
+   "detectedSubtitle": "5\" Square 1A350",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PLASTICS",
+   "detectedSubtitle": "® ®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 2,
+   "detectedName": "THICKNESS SHAPE ITEM # QTY",
+   "detectedSubtitle": "5\" Square 1C500",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 3,
+   "detectedName": "THICKNESS SHAPE ITEM # QTY",
+   "detectedSubtitle": "5\" Square 70500",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 4,
+   "detectedName": "THICKNESS SHAPE ITEM # QTY",
+   "detectedSubtitle": ".120\"",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PLASTICS",
+   "detectedSubtitle": "® 5",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "left",
+   "block": 2,
+   "detectedName": "THICKNESS SHAPE ITEM # QTY",
+   "detectedSubtitle": ".080\" 5\" Square 12500",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "left",
+   "block": 3,
+   "detectedName": "THICKNESS SHAPE ITEM # QTY",
+   "detectedSubtitle": "5\" Square 10025",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 32,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Trimming",
+   "detectedSubtitle": "Tools",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 33,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TRIMMING TOOLS",
+   "detectedSubtitle": "Appliance Trimming Kit",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TRIMMING TOOLS",
+   "detectedSubtitle": "5 ½\" Mayo Scissors",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Diamond Discs",
+   "detectedSubtitle": "• Laboratory disc for separating and contouring of ceramics",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TRIMMING TOOLS",
+   "detectedSubtitle": "All discs are for straight",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 36,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TRIMMING TOOLS",
+   "detectedSubtitle": "Sports Mouthguard Trimming Bur",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 37,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Micromotor",
+   "detectedSubtitle": "• Use with burs and polishing brushes to finish",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 37,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TRIMMING TOOLS",
+   "detectedSubtitle": "removable plastic",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 38,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Thermoforming",
+   "detectedSubtitle": "Equipment",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 39,
+   "column": "left",
+   "block": 1,
+   "detectedName": "THERMOFORMING",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 40,
+   "column": "left",
+   "block": 1,
+   "detectedName": "We're excited to share how you can put our high quality",
+   "detectedSubtitle": "products and solutions to work for you to expand your",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  }
+ ]
+}

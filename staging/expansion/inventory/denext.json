@@ -1,0 +1,126 @@
+{
+ "pdf": "denext.pdf",
+ "pages": 54,
+ "blocks": [
+  {
+   "page": 18,
+   "column": "left",
+   "block": 1,
+   "detectedName": "6 lights LED",
+   "detectedSubtitle": "Water Proof",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 45,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BRACKETS",
+   "detectedSubtitle": "Metal Bracket Kit Ceramic Backet Kit",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 45,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Ceramic Bracket",
+   "detectedSubtitle": "with Metal Slot",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 45,
+   "column": "right",
+   "block": 2,
+   "detectedName": "Ÿ MBT/ ROTH 022 / 018",
+   "detectedSubtitle": "022 / 018 Ÿ 50 pieces",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 46,
+   "column": "left",
+   "block": 1,
+   "detectedName": "WIRES",
+   "detectedSubtitle": "Ni Ti Wire RCS Wire",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 46,
+   "column": "left",
+   "block": 2,
+   "detectedName": "MISCELLANEOUS",
+   "detectedSubtitle": "Arch Turret Ortho Implant System",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 46,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TMA Wire",
+   "detectedSubtitle": "Ÿ Available in all standard sizes",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 51,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Attributes to enhance your performance",
+   "detectedSubtitle": "Endo Watch Endo Organiser",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 51,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Autoclable Endo box",
+   "detectedSubtitle": "Ceramic Bracket Model",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 52,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Chair LED - Four Light Foot Controller for Chair",
+   "detectedSubtitle": "All in One Utility Tray Contr angle Catridge",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 52,
+   "column": "right",
+   "block": 1,
+   "detectedName": "SPARE PARTS",
+   "detectedSubtitle": "Halogen Chair Light",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 54,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Company name",
+   "detectedSubtitle": "Address",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  }
+ ]
+}

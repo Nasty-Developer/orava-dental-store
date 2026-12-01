@@ -458,6 +458,14 @@ for (const p of pages) {
   }
 }
 
+const TEXT = arg("text");
+if (TEXT) {
+  const p = byPage.get(Number(TEXT));
+  if (!p) die(`page ${TEXT} is outside the PDF`);
+  console.log(p.full);
+  process.exit(0);
+}
+
 const DUMP = arg("dump");
 if (DUMP) {
   const p = byPage.get(Number(DUMP));

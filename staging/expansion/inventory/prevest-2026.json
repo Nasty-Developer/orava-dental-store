@@ -1,0 +1,2274 @@
+{
+ "pdf": "prevest-2026.pdf",
+ "pages": 38,
+ "blocks": [
+  {
+   "page": 1,
+   "column": "left",
+   "block": 1,
+   "detectedName": "For more info.",
+   "detectedSubtitle": "Scan QR Code",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 1,
+   "column": "left",
+   "block": 2,
+   "detectedName": "ISO",
+   "detectedSubtitle": "CERTIFIED",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 1,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Innovation.",
+   "detectedSubtitle": "Excellence.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ABOUT THE COMPANY",
+   "detectedSubtitle": "PrevestDenPro Limited commenced its journey in 1999 with a single manufacturing unit, a small but",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "right",
+   "block": 1,
+   "detectedName": "THE FUTURE OF DENTISTRY ® DenPro",
+   "detectedSubtitle": "ROTOFLEX TM",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Trusted Brand in Dental Materials",
+   "detectedSubtitle": "Why",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TEMPORARY MATERIALS",
+   "detectedSubtitle": "53",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ACTINO GEL / LIQUID",
+   "detectedSubtitle": "Dental Etching Gel / Liquid",
+   "specs": [
+    {
+     "label": "pH <",
+     "value": "1"
+    },
+    {
+     "label": "Consistency",
+     "value": "29mm"
+    },
+    {
+     "label": "Thickness",
+     "value": "28 m m"
+    }
+   ],
+   "packaging": "REF 10006-1 Trial Pack : 1 x 2ml Syringe, 5 x Applicator Tips, 1 x Instruction Manual REF 10006-2 Trial Pack : 1 x 3ml Syringe, 10 x Applicator Tips, 1 x Instruction Manual REF 10006 Intro Pack : 1 x 5ml Syringe, 10 x Applicator Tips, 1 x Instruction Manual REF 10006-5 Economy Pack : 3 x 3ml Syringe, 30 x Applicator Tips,",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 2,
+   "detectedName": "MICROGEL SF",
+   "detectedSubtitle": "Gel For Enamel Etching And Dentin Conditioning",
+   "specs": [
+    {
+     "label": "pH <",
+     "value": "1"
+    },
+    {
+     "label": "Phosphoric Acid",
+     "value": "37 %"
+    }
+   ],
+   "packaging": "REF 10010 Intro Pack : 1 x 5ml Syringe, 10 Applicator Tips, 1 x Instruction Manual REF 10011 Economy Pack : 4 x 5ml Syringe, 40 x Applicator Tips 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 1,
+   "detectedName": "FUSION BOND 5",
+   "detectedSubtitle": "Light Curing Total Etch One Component Bonding Adhesive",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "20 – 30 sec. ISO 29022"
+    },
+    {
+     "label": "Shear Bond Strength",
+     "value": "15 – 20 MPa"
+    }
+   ],
+   "packaging": "REF 10003 Intro Pack : 1 x 5ml Squeeze Bottle, 1 x Instruction Manual REF 10004 Economy Pack : 2 x 5ml Squeeze Bottle, 40 x Micro Brushes, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 2,
+   "detectedName": "FUSION BOND 7",
+   "detectedSubtitle": "Light Curing Self Etching One Component Bonding Adhesive",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "20 – 30 sec. ISO 29022"
+    },
+    {
+     "label": "Shear Bond Strength",
+     "value": "15 – 20 MPa"
+    }
+   ],
+   "packaging": "REF 10001 Intro Pack : 1 x 5ml Squeeze Bottle, 1 x Instruction Manual REF 10002 Economy Pack : 2 x 5ml Squeeze Bottle, 40 x Micro Brushes, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FUSION BOND DC",
+   "detectedSubtitle": "Dual Curing Total Etch Dentine/Enamel Bond",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "20 – 30 sec. ISO 29022"
+    },
+    {
+     "label": "Shear Bond Strength",
+     "value": "15 – 17 MPa"
+    }
+   ],
+   "packaging": "REF 10005 1 x 5ml Bonding Agent, 1 x 5ml Activator, 20 x Micro Brushes, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 2,
+   "detectedName": "RENEW MDP",
+   "detectedSubtitle": "One Component Self Etch Bonding Agent",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "20 – 30 Sec. ISO 29022"
+    },
+    {
+     "label": "Shear Bond Strength",
+     "value": "20 – 30 MPa"
+    }
+   ],
+   "packaging": "REF 10016 Regular Pack : 1 x 5ml Bottle, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 1,
+   "detectedName": "RENEW UNIVERSAL",
+   "detectedSubtitle": "One Component Self Etch Universal Bonding Agent",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "20 – 30 Sec."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 29022"
+    },
+    {
+     "label": "Shear Bond Strength",
+     "value": "20 – 30 MPa"
+    }
+   ],
+   "packaging": "REF 10017 Intro Pack : 1 x 1.2ml Syringe, 5 x Applicator Tips, 1 x Instruction Manual. REF 10018 Regular Pack : 1 x 5ml Bottle, 1 x Instruction Manual. REF 10019 Kit Pack : 2 x 5ml Bottle, 40 x Micro Brushes, 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 1,
+   "detectedName": "MAGMA NT",
+   "detectedSubtitle": "Nano Ceramic Universal Restorative",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "40 Sec. SHADES"
+    },
+    {
+     "label": "Depth of Cure",
+     "value": "1.0 (Opaque Shade),"
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "300 MPa OA1, OA2, OA3, Bleach, Gingival G1, G2, G3, G4"
+    },
+    {
+     "label": "Flexural Strength",
+     "value": "140 – 150 MPa"
+    }
+   ],
+   "packaging": "REF 20002 Master Kit : 7 x 4g Syringes Regular Shade 1 x 5ml Bottle Fusion Bond 7, 1 x 5ml Bottle Fusion Nano Coat, 1 x 2g Syringe Fusion Flo - A2 Shade, 1 x 4g Syringe Platina Hi-Gloss, 20 x Micro Brushes, 10 x Applicator tips, 1 x Instruction Manual, 1 x Shade Card",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 2,
+   "detectedName": "FUSION UNIVERSAL",
+   "detectedSubtitle": "Light Cured Universal Nano Hybrid Composite",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "40 Sec. - A1, A2, A3, A3.5, A4, B1, B2, B3, C1, C2, C3, D1, D2, Opaque,"
+    },
+    {
+     "label": "Depth of Cure",
+     "value": "1.0 (Opaque Shade), 1.5 (Other Shade) ISO 4049 Incisal, OA1, OA2, OA3, Bleach, Gingival G1, G2, G3, G4"
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "300 MPa"
+    },
+    {
+     "label": "Flexural Strength",
+     "value": "140 – 150 MPa"
+    }
+   ],
+   "packaging": "REF 20004 Refills : 1 x Syringe, 4g, 1 x Instruction Manual REF 20005 Intro Kit : 4 x 4g syringes , 1 x 5ml Fusion Bond 5, 1 x 2ml syringe Actino Gel , 10 x Micro Brushes, 10 x Applicator Tips, 1 x Instruction Manual REF 20006 Combo Kit : 7 x 4g Syringes Combo / Intro Kit Accessories : 1 x 5ml Fusion Bond 5, 1 x 2ml",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PF SEAL",
+   "detectedSubtitle": "Light Cured Pit and Fissure Sealant",
+   "specs": [],
+   "packaging": "REF 20012-1 1 x 2g Syringe, 5 x Applicator Tips, 1 x Instruction Manual REF 20012 2 x 2g Syringe, 10 x Applicator Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 2,
+   "detectedName": "SHADES",
+   "detectedSubtitle": "- Clear, Opaque, Translucent and Tinted",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "40 Sec."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 6874"
+    },
+    {
+     "label": "Depth of Cure",
+     "value": "1.5 – 2mm"
+    }
+   ],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 3,
+   "detectedName": "FUSION FLO",
+   "detectedSubtitle": "Light Cured Nano Hybrid Flowable Composite",
+   "specs": [],
+   "packaging": "REF 20008 REF 20008 Intro Pack : 2 x 2g Syringes, 10 x Applicator Tips , 1 x Instruction Manual REF 20009 REF 20009 Combo Kit : 4 x 2g Syringes , 20 x Applicator Tips , 1 x Instruction Manual REF 20008-1 REF 20008-1 Trial Pack : 1 x 2g Syringes, 5 x Applicator Tips , 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 4,
+   "detectedName": "SHADES",
+   "detectedSubtitle": "- A1, A2, A3, A3.5, A4, B1, B2, Oa2, OA3, Incisal, Bleach, Gingival G1,",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "40 Sec."
+    },
+    {
+     "label": "Depth of Cure",
+     "value": "1.0 (Opaque Shade),1.5 (Other Shade) ISO 4049"
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "100 – 120 MPa"
+    },
+    {
+     "label": "Flexural Strength",
+     "value": "100 – 120 MPa"
+    }
+   ],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FUSION CORE DC FLO",
+   "detectedSubtitle": "Flowable, Dual Curing, Nano-tech Core Build-Up Composite",
+   "specs": [],
+   "packaging": "REF 20011 Intro Pack - Auto Mix : 1 x 9g Automix Syringe, 10 x Intra-oral Tips, 10 x Endo Tips, 1 x Instruction Manual REF 20011-1 Combo Kit : 1 x 9g Core Build Up Automix Syringe, 1 x 9g Ultra D/C Automix Syringe, 1 x 3ml Bonding Agent, 1 x 3ml Activator, 10 x Intra Oral Tips,",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 2,
+   "detectedName": "SHADES",
+   "detectedSubtitle": "- A1, A2, A3, A3.5, A4, B1, B2, B3, C1, C2, C3, D1, D2, Opaque,",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 1,
+   "detectedName": "FUSION I-SEAL",
+   "detectedSubtitle": "Light Curing Glass lonomer Composite Cement",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "30 – 40 Sec. ISO 9917-2"
+    },
+    {
+     "label": "Flexural Strength",
+     "value": "100 – 120 MPa"
+    }
+   ],
+   "packaging": "REF 30002-1 Trial Pack : 1 x 2g Syringe, 5 x Applicators Tips, 1 x Instruction Manual REF 30002 Intro Pack : 2 x 2g Syringes, 10 x Applicators Tips, 1 x Instruction Manual REF 30003 Economy Pack : 4 x 2g Syringes, 20 x Applicators Tips, 1 x Instruction Manual REF 30003-1 Intro Pack : 1 x 3g Syringe, 10 x Applicators Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 2,
+   "detectedName": "CAL LC",
+   "detectedSubtitle": "Light Cured Radiopaque Calcium Hydroxide Paste",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "30 – 40 Sec. ISO 9917-2"
+    },
+    {
+     "label": "Flexural Strength >",
+     "value": "80 MPa"
+    }
+   ],
+   "packaging": "REF 30004 Trial Pack : 1 x 2g Syringes, 5 Applicator Tips, 1 x Instruction Manual REF 30005 Intro Pack : 2 x 2g Syringes, 10 Applicator Tips, 1 x Instruction Manual REF 30005-1 Economy Pack : 4 x 2g Syringes, 20 Applicator Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 1,
+   "detectedName": "APACAL ART",
+   "detectedSubtitle": "Photo Cure Pulp Protectant / Liner",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "30 – 40 Sec. ISO 9917-2"
+    },
+    {
+     "label": "Flexural Strength >",
+     "value": "80 MPa"
+    }
+   ],
+   "packaging": "REF 30001-1 Trial Pack : 1 x 2g Syringe, 5 x Applicators Tips, 1 x Instruction Manual REF 30001 Economy Pack : 2 x 2g Syringe, 10 x Applicators Tips, 1 x Instruction Manual REF 30027 Card Pack : 1 x 0.8g Syringe, 5 x Applicators Tips, 1 x Instruction Manual REF 30028 Card Pack : 1 x 0.8g Syringe, 10 x Applicators Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 2,
+   "detectedName": "CALULTRA",
+   "detectedSubtitle": "Calcium Hydroxide Cavity Liners",
+   "specs": [
+    {
+     "label": "Setting Time",
+     "value": "1 Min."
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "10 MPa"
+    }
+   ],
+   "packaging": "REF 40046 Net contents: 24g, Base Paste/Catalyst Paste , 1 x Mixing Pad, 1 x Instructional Manual REF 40059 Net contents: 18g, Automix Cartridge, 20 x Mixing Tips,1 x Instructional Manual REF 40060 Net contents: 18g, Manual Mix Cartridge (Base & Catalyst), 1 x Mixing Spatula,",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 1,
+   "detectedName": "FUSION ULTRA D/C",
+   "detectedSubtitle": "Dual Curing, Resin Based Luting Cement",
+   "specs": [],
+   "packaging": "REF 30006 Intro Pack - Auto Mix : 1 x 9g Automix Syringe, 10 x Automix Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 2,
+   "detectedName": "SHADES",
+   "detectedSubtitle": "- Translucent, A2",
+   "specs": [
+    {
+     "label": "Working Time",
+     "value": "60 Sec"
+    },
+    {
+     "label": "Setting Time",
+     "value": "3 – 4 Min ISO 4049"
+    },
+    {
+     "label": "Flexural Strength",
+     "value": "90 MPa"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "25 m m"
+    }
+   ],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 3,
+   "detectedName": "FUSION ULTRA D/C UNIVERSAL",
+   "detectedSubtitle": "Dual Curing Self Adhesive Universal Resin Cement",
+   "specs": [
+    {
+     "label": "Working Time",
+     "value": "60 Sec"
+    },
+    {
+     "label": "Setting Time",
+     "value": "3 – 4 Min ISO 4049"
+    },
+    {
+     "label": "Flexural Strength",
+     "value": "90 MPa"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "25 m m"
+    }
+   ],
+   "packaging": "REF 30007 1 x 9 g Automix Syringe, 10 x Mixing Tips, 10 x Intraoral Delivery Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FUSION SELF LUTE",
+   "detectedSubtitle": "Self Curing / Chemical Curing Resin Based Luting Cement",
+   "specs": [
+    {
+     "label": "Working Time",
+     "value": "2 – 2.30 min."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 4049"
+    },
+    {
+     "label": "Setting Time",
+     "value": "3 – 4 min."
+    },
+    {
+     "label": "Film Thickness",
+     "value": "35 mm"
+    }
+   ],
+   "packaging": "REF 30008 Intro Pack : 1 x 9g Automix Syringe, 10 x Automix Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 2,
+   "detectedName": "MICRON SUPERIOR",
+   "detectedSubtitle": "Aesthetic Fine Particle Glass lonomer Restorative Material",
+   "specs": [
+    {
+     "label": "Ratio (Powder / Liquid)",
+     "value": "1 : 1 SHADES"
+    },
+    {
+     "label": "Mixing Time",
+     "value": "35 – 40 Sec. ISO 9917-1 A1, A2, A3"
+    },
+    {
+     "label": "Setting Time",
+     "value": "1.30 – 2 min."
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "145 – 160 MPa"
+    }
+   ],
+   "packaging": "REF 30010 Powder - Liquid Kit : 1 x 15g Powder Jar, 1 x 10ml Liquid Bottle, 1 x Mixing Pad, 1 x Spoon, 1 x Instruction Manual. REF 30010-2 Micron Superior GIC Universal Liquid : 1 x 10ml Liquid Bottle, 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 1,
+   "detectedName": "MICRON SUPERIOR CAPSULE",
+   "detectedSubtitle": "Aesthetic Fine Particle Glass Ionomer Restorative Material In Capsules",
+   "specs": [],
+   "packaging": "REF 30010-3 10 x Single Shade Capsules, 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 2,
+   "detectedName": "SHADES",
+   "detectedSubtitle": "A2, A3",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "10 Sec."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 9917-1"
+    },
+    {
+     "label": "Setting Time",
+     "value": "2 - 2.20 min."
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "130 - 140 MPa"
+    }
+   ],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 3,
+   "detectedName": "MICRON LUTING",
+   "detectedSubtitle": "Translucent Fine Particle Glass Ionomer Luting Cement",
+   "specs": [
+    {
+     "label": "Ratio (Powder / Liquid)",
+     "value": "1 : 2"
+    },
+    {
+     "label": "Mixing Time",
+     "value": "45 – 60 Sec."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 9917-1"
+    },
+    {
+     "label": "Setting Time",
+     "value": "2 Min 30 Sec."
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "100 – 120 MPa"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "20 m m"
+    }
+   ],
+   "packaging": "REF 30011 Powder - Liquid Kit : 1 x 15g Powder Jar, 1 x 10ml Liquid Bottle, 1 x Mixing Pad, 1 x Spoon, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 1,
+   "detectedName": "MICRON SILVER",
+   "detectedSubtitle": "Radiopaque Silver Alloy-Glass Ionomer Cement, Restorative",
+   "specs": [
+    {
+     "label": "Ratio (Powder / Liquid)",
+     "value": "2 : 3"
+    },
+    {
+     "label": "Mixing Time",
+     "value": "35 – 40 Sec."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 9917-1"
+    },
+    {
+     "label": "Working Time",
+     "value": "1.30 – 2.00 min."
+    },
+    {
+     "label": "Setting Time",
+     "value": "4 – 5 min."
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "150 MPa"
+    }
+   ],
+   "packaging": "REF 30009 Powder - Liquid Kit : 1 x 15g Powder Jar, 1 x 10ml Liquid Bottle, 1 x Mixing Pad, 1 x Spoon, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 2,
+   "detectedName": "MICRON BIOACTIVE",
+   "detectedSubtitle": "Radiopaque Hydroxyapatite Modified-Glass Ionomer Cement, Restorative",
+   "specs": [
+    {
+     "label": "Ratio (Powder / Liquid)",
+     "value": "2 : 3"
+    },
+    {
+     "label": "Mixing Time",
+     "value": "35 – 40 Sec."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 9917-1"
+    },
+    {
+     "label": "Setting Time",
+     "value": "1.30 – 2.00 min."
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "150 MPa"
+    }
+   ],
+   "packaging": "REF 30009-1 Powder - Liquid Kit : 1 x 15g Powder Jar, 1 x 10ml Liquid Bottle, 1 x Mixing Pad, 1 x Spoon, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "right",
+   "block": 1,
+   "detectedName": "MICRON DENTIN CONDITIONER",
+   "detectedSubtitle": "Polyacrylic Acid Cavity Conditioner",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "1.5 – 2"
+    }
+   ],
+   "packaging": "REF 30010-1 Packaging : 1 x 10ml Liquid Bottle, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "right",
+   "block": 2,
+   "detectedName": "POLY ZINC +",
+   "detectedSubtitle": "Zinc Polycarboxylate Cement",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "45-60 Sec."
+    },
+    {
+     "label": "Setting Time",
+     "value": "2 - 2:15 min. (Luting)"
+    }
+   ],
+   "packaging": "REF 30012 Intro Pack : 1 x 30g Powder Jar, 1 x 15ml Liquid Bottle,1 x Spoon, 1 x Mixing Pad, 1 x Instruction Manual REF 30013 Economy Pack : 1 x 120g Powder Jar, 1 x 90ml Liquid Bottle, 1 x Spoon, 1 x Mixing Pad, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ZINC F+",
+   "detectedSubtitle": "Zinc Phosphate Cement",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "45-60 Sec."
+    },
+    {
+     "label": "Setting Time",
+     "value": "3 .15 min (Luting)"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "22 m m"
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "100 - 120 MPa"
+    }
+   ],
+   "packaging": "REF 30014 Intro Powder - Liquid Kit : 30g Powder Jar, 15ml Liquid Bottle, 1 x Spoon, 1 x Instruction Manual. REF 30014-1 Economy Powder - Liquid Kit : 120g Powder Jar, 90ml Liquid Bottle, 1 x Spoon, 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 2,
+   "detectedName": "ZINCONOL",
+   "detectedSubtitle": "Polymer Reinforced ZOE Cement",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "45-60 Sec."
+    },
+    {
+     "label": "Working Time",
+     "value": "2 min-30 sec."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 3107"
+    },
+    {
+     "label": "Setting Time",
+     "value": "4-6 Min."
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "35 MPa"
+    }
+   ],
+   "packaging": "REF 30015 Powder - Liquid Kit : 1 x 15g Powder Jar, 1 x 10ml Liquid Bottle, 1 x Mixing Pad, 1 x Spoon, 1 x Dispensing Dropper, 1 x Instruction Manual REF 30015-1 Powder - Liquid Kit : 1 x 75g Powder Jar, 1 x 40ml Liquid Bottle, 1 x Mixing Pad, 1 x Spoon, 1 x Dispensing Dropper , 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ZINCONOL XS",
+   "detectedSubtitle": "Polymer Reinforced ZOE Cement",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "45-60 Sec."
+    },
+    {
+     "label": "Working Time",
+     "value": "2 min-30 sec."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 3107"
+    },
+    {
+     "label": "Setting Time",
+     "value": "4-6 Min."
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "60 MPa"
+    }
+   ],
+   "packaging": "REF 30022 Powder - Liquid Kit : 1 x 38g Powder Jar, 1 x 14ml Liquid Bottle, 1 x Mixing Pad, 1 x Spoon, 1 x Dispensing Dropper , 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 2,
+   "detectedName": "ZITEMP",
+   "detectedSubtitle": "ZOE Cement Quick Set",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "45-60 Sec."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 3107"
+    },
+    {
+     "label": "Setting Time",
+     "value": "5 - 7 Min."
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "20 - 30 MPa"
+    }
+   ],
+   "packaging": "REF 30016 Powder - Liquid Kit : 1 x 15g Powder Jar, 1 x 10ml Liquid Bottle, 1 x Mixing Pad, 1 x Spoon, 1 x Dispensing Dropper , 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 1,
+   "detectedName": "DOLO",
+   "detectedSubtitle": "EDTA Gel For Root Canals",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "3 - 4"
+    },
+    {
+     "label": "Consistency",
+     "value": "30 mm"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "58 m m"
+    }
+   ],
+   "packaging": "REF 40002 Trial Pack : 1 x 2g Syringe, 5 x Applicator Tips, 1 x Instruction Manual REF 40002-1 Intro Pack : 1 x 3g Syringe, 10 x Applicator Tips, 1 x Instruction Manual REF 40003 Economy Pack : 4 x 2g Syringes, 20 x Applicator Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 2,
+   "detectedName": "EDTA SOLUTION",
+   "detectedSubtitle": "17% EDTA Solution",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "7.25"
+    }
+   ],
+   "packaging": "REF 40004 1 x 15 ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual REF 40004-1 1 x 100 ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CITROGEN GEL",
+   "detectedSubtitle": "(20% Citric Acid Gel) Dentine Conditioner and Chelating Agent",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "1.5 - 2"
+    }
+   ],
+   "packaging": "REF 40045 1 x 10ml Syringe, 5 x Applicator Tips, 1 x Instructional Manual REF 40045-1 1 x 30ml Syringe, 10 x Applicator Tips, 2 x 5ml Empty Syringe, 1 x Instructional Manual",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "right",
+   "block": 2,
+   "detectedName": "CITROGEN",
+   "detectedSubtitle": "(20% Citric Acid Liquid) Dentine Conditioner and Chelating Agent",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "1.75"
+    }
+   ],
+   "packaging": "REF 40047 1 x 50ml Bottle, 1 x Dropper, 1 x Instruction Manual REF 40048 1 x 100ml Bottle, 1 x Dropper, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CALPLUS",
+   "detectedSubtitle": "Calcium Hydroxide Paste With Iodoform",
+   "specs": [
+    {
+     "label": "Consistency",
+     "value": "28 mm"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "68 m m"
+    }
+   ],
+   "packaging": "REF 40005 Trial Pack : 1 x 2g Syringe, 5 x Applicator Tips, 1 x Instructional Manual REF 40005-1 Intro Pack : 1 x 3g Syringe, 10 x Applicator Tips, 1 x Instructional Manual REF 40006 Economy Pack : 4 x 2g Syringes, 20 x Applicator Tips, 1 x Instructional Manual",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 2,
+   "detectedName": "CALCIGEL",
+   "detectedSubtitle": "All Purpose Calcium Hydroxide Paste",
+   "specs": [
+    {
+     "label": "Consistency",
+     "value": "40 mm"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "20 m m"
+    },
+    {
+     "label": "Setting Time",
+     "value": "35 Min."
+    },
+    {
+     "label": "pH",
+     "value": "11.97"
+    }
+   ],
+   "packaging": "REF 40007 Trial Pack : 1 x 2g Syringe, 5 x Applicator Tips, 1 x Instruction Manual REF 40007-1 Intro Pack : 1 x 3g Syringe, 10 x Applicator Tips, 1 x Instruction Manual REF 40007-2 Trial Pack : 1 x 2.2g Syringe, 20 x Applicator Tips, 1 x Instruction Manual REF 40008 Economy Pack : 4 x 2g Syringes, 20 x Applicator Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CALCIUM HYDROXIDE",
+   "detectedSubtitle": "Powder, Extra Fine",
+   "specs": [
+    {
+     "label": "Mesh",
+     "value": "200# ISO 6876"
+    },
+    {
+     "label": "Resing",
+     "value": "99.9%"
+    }
+   ],
+   "packaging": "REF 40029 1x 10g Plastic Jar",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "right",
+   "block": 2,
+   "detectedName": "CERAFILL RCS",
+   "detectedSubtitle": "Bioceramic Root Canal Filling and Sealing Material",
+   "specs": [],
+   "packaging": "REF 40061 Trial Pack: Trial Pack : 1 x0.5g Premixed Syringe, 03 x Capillary Tips 1 x Instruction Manual. REF 40037 Trial Pack: 1 x1.2g Premixed Syringe, 10 x Capillary Tips 1 x Instruction Manual. REF 40037-1 Regular Pack: 1x 2g Premixed Syringe, 10 x Capillary Tips,",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CERAFILL PUTTY",
+   "detectedSubtitle": "Bioceramic material for permanent root repair",
+   "specs": [],
+   "packaging": "REF 40069 1 x 0.5g Premixed Syringe, 1x Instruction Manual, 1 x Instruction Manual REF 40049 1 x 1.2g Premixed Syringe, 7 x Applicator Tips, 1 x Instruction Manual REF 40049-1 1 x 2g Premixed Syringe, 10 x Applicator Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 2,
+   "detectedName": "MTA PLUS",
+   "detectedSubtitle": "Vital Pulp Therapy & Root Treatment Material",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "45 – 60 sec."
+    },
+    {
+     "label": "Working Time",
+     "value": "25 Min."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 6876"
+    },
+    {
+     "label": "Setting Time",
+     "value": "55 Min 30 Sec."
+    },
+    {
+     "label": "Film Thickness",
+     "value": "45 m m"
+    },
+    {
+     "label": "Solubility <",
+     "value": "2"
+    }
+   ],
+   "packaging": "REF 40024 Trial Pack : 1 x 1g powder Jar, 1 x 2cc Gel Bottle, 1 x Measuring spoon, 1 x Instruction Manual REF 40025 Intro Pack : 1 x 2g powder Jar, 1 x 2cc Gel Bottle, 1 x Measuring spoon, 1 x Instruction Manual REF 40032 Economy Pack : 1 x 6g powder Jar, 1 x 9cc Gel Bottle, 1 x Measuring spoon, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CALAPEX",
+   "detectedSubtitle": "Non-eugenol, Calcium Hydroxide Based Polymeric Root Canal Sealant",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "30 Sec."
+    },
+    {
+     "label": "Working Time",
+     "value": "30 Min."
+    },
+    {
+     "label": "Setting Time",
+     "value": "45 - 60 Min. ISO 6876"
+    },
+    {
+     "label": "Flow",
+     "value": "17 mm"
+    },
+    {
+     "label": "Solubility >",
+     "value": "2%"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "45 m m"
+    }
+   ],
+   "packaging": "REF 40041 1 x 20g Automix Cartridge, 20 x Mixing Tips, 1 x Instruction Manual. REF 40041-1 Net Content 20g, 1 x Base Paste, 1 x Catalyst Paste, 1 x Mixing Pad, 1 x Instruction Manual. REF 40041-2 1 x 20g Manual Mix Cartridge, Base & Catalyst, 1 x Mixing Spatula,",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "right",
+   "block": 2,
+   "detectedName": "ZICAL",
+   "detectedSubtitle": "ZOE Root Canal Sealer",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "30 Sec."
+    },
+    {
+     "label": "Working Time",
+     "value": "30 Min."
+    },
+    {
+     "label": "Setting Time",
+     "value": "45 - 60 Min. ISO 6876"
+    },
+    {
+     "label": "Flow",
+     "value": "17 mm"
+    },
+    {
+     "label": "Solubility >",
+     "value": "2%"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "45 m m"
+    }
+   ],
+   "packaging": "REF 40009 Powder Liquid Kit : 1 x 15g Powder Jar, 1 x 10ml Liquid Bottle, 1x Spoon, 1 x Mixing Pad, 1 x Dispensing Dropper, 1 x Instruction Manual REF 40010 Automix Mix Kit : 1 x 15g Cartridge (Base / Catalyst), 20 x Auto Mix Tips, 1 x Instruction Manual REF 40011 Manual Mix Kit : 1 x 15g Cartridge (Base / Catalyst), 1 x Mixing",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ZICAL ULTRA P/L",
+   "detectedSubtitle": "ZOE Root Canal Sealer",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "30 Sec."
+    },
+    {
+     "label": "Working Time",
+     "value": "30 Min."
+    },
+    {
+     "label": "Setting Time",
+     "value": "45 - 60 Min. ISO 6876"
+    },
+    {
+     "label": "Flow",
+     "value": "17 mm"
+    },
+    {
+     "label": "Solubility >",
+     "value": "2%"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "45 m m"
+    }
+   ],
+   "packaging": "REF 40044 Powder Liquid Kit : 1 x 15g Powder Jar, 1 x 10ml Liquid Bottle, 1 x Spoon, 1 x Mixing Pad, 1 x Dispensing Dropper, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 2,
+   "detectedName": "ZICAL ULTRA",
+   "detectedSubtitle": "ZOE Root Canal Sealer(Automix / Manual Mix Cartridge)",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "30 Sec."
+    },
+    {
+     "label": "Working Time",
+     "value": "30 Min."
+    },
+    {
+     "label": "Setting Time",
+     "value": "45 - 60 Min. ISO 6876"
+    },
+    {
+     "label": "Flow",
+     "value": "17 mm"
+    },
+    {
+     "label": "Solubility >",
+     "value": "2%"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "45 m m"
+    }
+   ],
+   "packaging": "REF 40043 Auto Mix Pack: 1 x 15g Automix Cartridge, 20 x Automix Tips, 1 x Instructional Manual REF 40042 Manual Mix Pack: 1 x 15g Cartridge, Base & Catalyst Paste, 1 x Mixing Spatula, 1 x Mixing Pad, 1 x Instructional Manual",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ENDOSEAL",
+   "detectedSubtitle": "Root Canal Obturation Cement",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "45 - 60 Sec."
+    },
+    {
+     "label": "Working Time",
+     "value": "25 Min."
+    },
+    {
+     "label": "Setting Time",
+     "value": "55 Min - 30 Sec. ISO 6876"
+    },
+    {
+     "label": "Flow",
+     "value": "48 m m"
+    },
+    {
+     "label": "Solubility >",
+     "value": "2%"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "20 - 25 mm"
+    }
+   ],
+   "packaging": "REF 40031 Powder Liquid Kit : 1 x 15g Powder Jar, 1 x 10ml Liquid Bottle, 1 x Spoon, 1 x Mixing Pad, 1 x Dispensing Dropper, 1 x Instruction Manual REF 40031-1 Powder Liquid Kit : 1 x 20g Powder Jar, 1 x 10ml Liquid Bottle, 1 x Spoon, 1 x Mixing Pad, 1 x Dispensing Dropper, 1 x Instruction",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 2,
+   "detectedName": "NANOSEAL-S",
+   "detectedSubtitle": "VPS Root Canal Sealer",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "45 – 60 sec."
+    },
+    {
+     "label": "Working Time <",
+     "value": "10 Min."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 6876"
+    },
+    {
+     "label": "Setting Time",
+     "value": "10 - 15 Min."
+    },
+    {
+     "label": "Film Thickness",
+     "value": "65 mm"
+    },
+    {
+     "label": "Solubility <",
+     "value": "2%"
+    }
+   ],
+   "packaging": "REF 40001-1 Manual Mix : 1 x 10g Cartridge (Base / Catalyst), 1 x Mixing Spatula, 1 x Mixing Pad, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 1,
+   "detectedName": "HYPOSOL",
+   "detectedSubtitle": "3%, 5% Sodium Hypochlorite Solution",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "12.10"
+    }
+   ],
+   "packaging": "REF 40019 1 x 500ml Plastic Bottle, 3% REF 40020 1 x 500ml Plastic Bottle, 5%",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PULP-X",
+   "detectedSubtitle": "Pulp Devitalizer",
+   "specs": [],
+   "packaging": "REF 40021 Jar Pack : 1 x 6g Plastic Jar, 1 x Instructional Manual REF 40022 1 x 3g Syringe, 10 x Applicator Tips, 1 x Instructional Manual REF 40022-1 2 x 3g Syringe, 10 x Applicator Tips, 1 x Instructional Manual",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CARVENE",
+   "detectedSubtitle": "Gutta Percha Solvent",
+   "specs": [],
+   "packaging": "REF 40030 1 x 10ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "right",
+   "block": 2,
+   "detectedName": "EPOSOLV",
+   "detectedSubtitle": "Solvent For Resin & Phenolic Compounds",
+   "specs": [
+    {
+     "label": "Standard applied",
+     "value": "ISO 17730"
+    },
+    {
+     "label": "Total Flouride Content",
+     "value": "13 %"
+    }
+   ],
+   "packaging": "REF 40035 1 x 15ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FORMACRESOL",
+   "detectedSubtitle": "Tricresol Formaldehyde Solution",
+   "specs": [],
+   "packaging": "REF 40014 1 x 15ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 2,
+   "detectedName": "CAMPHENOL",
+   "detectedSubtitle": "Camphorated Para Chlorophenol Solution",
+   "specs": [],
+   "packaging": "REF 40015 1 x 15ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ZINC OXIDE / EUGENOL",
+   "detectedSubtitle": "Zinc Oxide Powder / Eugenol",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "60 sec."
+    },
+    {
+     "label": "Setting Time",
+     "value": "4 - 6 Min. ISO 3107"
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "20 MPa"
+    }
+   ],
+   "packaging": "Zinc Oxide REF 40028 1 x Jar, 110g, 1 x Instruction Manual Eugenol REF 40016 1 x 15ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual REF 40017 1 x 30ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual REF 40018 1 x 110ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "right",
+   "block": 2,
+   "detectedName": "MAXGENOL",
+   "detectedSubtitle": "Liquid for temporary cementation with zinc oxide",
+   "specs": [],
+   "packaging": "REF 40038 1x 15ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual REF 40039 1x 30ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual REF 40040 1x 110ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 18,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CHLOR X",
+   "detectedSubtitle": "2% Chlorhexidine Solution",
+   "specs": [
+    {
+     "label": "Consistence",
+     "value": "2% Chlorhexidine"
+    }
+   ],
+   "packaging": "REF 40026 1 x 100ml Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual REF 40026-1 1 x 500ml Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 18,
+   "column": "left",
+   "block": 2,
+   "detectedName": "CHLOR X GEL",
+   "detectedSubtitle": "2% Chlorhexidine Solution",
+   "specs": [
+    {
+     "label": "Consistence",
+     "value": "2% Chlorhexidine Gel"
+    }
+   ],
+   "packaging": "REF 40026-2 1 x 2g Syringe Chlor-X Gel, 5 x Applicator Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 18,
+   "column": "right",
+   "block": 1,
+   "detectedName": "5 STEP ENDO SMART KIT",
+   "detectedSubtitle": "5-Steps Systematic Endodontic Treatment Kit For Predictable & Efficient Endodontics.",
+   "specs": [],
+   "packaging": "REF 40036 1 x 2g Syringe Calcigel, 5 x Applicator Tips (Ref : 40007), 1 x 2g Syringe Calplus, 5 x Applicator Tips (Ref : 40005), 1 x 2g Syringe Dolo, 5 x Applicator Tips (Ref : 40002), 1 x 3g Syringe Pulp-X, 5 x Applicator Tips (Ref : 40022), 1 x 3g Syringe Orafil-LC (Ref : 11002-",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FUSION CRYSTA ORTHODONTIC ADHESIVE KIT",
+   "detectedSubtitle": "Light Cure Orthodontic Kit",
+   "specs": [
+    {
+     "label": "Flexural Strength",
+     "value": "60 - 90 MPa ISO 4049, 29022"
+    }
+   ],
+   "packaging": "REF 10022 Trial Pack : 1x 4g Syringes, 1 x Instruction Manual REF 10023 Intro Pack : 2 x 4g Syringes, 1 x Instruction Manual REF 10024 MDP Orthodontic Kit : 1 x 4g Syringe Fusion Crysta Adhesive, 1x 5ml Bottle Fusion Crysta Adhesive Primer, 1 x 5ml Syringe Actino",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "left",
+   "block": 2,
+   "detectedName": "FUSION CRYSTA ADHESIVE PRIMER",
+   "detectedSubtitle": "Light Cured Self Etch Orthodontic Primer",
+   "specs": [
+    {
+     "label": "Standard applied",
+     "value": "ISO 29022"
+    },
+    {
+     "label": "Bond Strength",
+     "value": "20 Mpa"
+    }
+   ],
+   "packaging": "REF 10021 Regular Pack : 1 x 5ml Bottle, 5 x Mixing Wells, 10 x Micro Brushes 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "right",
+   "block": 1,
+   "detectedName": "LIGHT CURE ORTHODONTIC ADHESIVE",
+   "detectedSubtitle": "Fusion Crysta Adhesive bonds metal and ceramic brackets to tooth surfaces providing adequate working time for accurate brackets",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "40 sec"
+    },
+    {
+     "label": "Flexural Strength",
+     "value": "120 MPa"
+    },
+    {
+     "label": "Film Thickness >",
+     "value": "50 m m"
+    }
+   ],
+   "packaging": "REF 10022 1 x 4g Syringe, 1 x Instruction Manual. REF 10023 2 x 4g Syringe, 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PLATINA HI-GLOSS",
+   "detectedSubtitle": "Composite Polishing Paste",
+   "specs": [
+    {
+     "label": "Consistency",
+     "value": "29 mm."
+    },
+    {
+     "label": "Film Thickness",
+     "value": "60 m m"
+    }
+   ],
+   "packaging": "REF 50001 1 x 4g Syringe, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 2,
+   "detectedName": "SPECTRA",
+   "detectedSubtitle": "Prophylaxis Paste",
+   "specs": [
+    {
+     "label": "Consistency",
+     "value": "20 mm."
+    },
+    {
+     "label": "Film Thickness",
+     "value": "110 m m"
+    },
+    {
+     "label": "Sodium Flouride Conc",
+     "value": "1%"
+    }
+   ],
+   "packaging": "REF 50005 REF 50005 1 x 200g Plastic Jar, (Fresh Mint) 1 x 200g Plastic Jar, (Fresh Mint), 1 x Instruction Manual REF 50005-1 REF 50005-1 1 x 340g Plastic Jar, (Fresh Mint) 1 x 340g Plastic Jar, (Fresh Mint), 1 x Instruction Manual REF 50006 REF 50006 1 x 75g Plastic Jar, (Fresh Mint) 1 x 75g Plastic Jar, (Fresh Mint), 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "right",
+   "block": 1,
+   "detectedName": "A.C.E",
+   "detectedSubtitle": "Ceramic Repair Kit",
+   "specs": [
+    {
+     "label": "Curing Time",
+     "value": "30-40 Sec. IHS"
+    },
+    {
+     "label": "pH",
+     "value": "2-3"
+    }
+   ],
+   "packaging": "REF 50002 1 x 1.2ml Syringe CeraEtch + 5 Applicator Tips (Ref : 10012), 1 x 1.2ml Syringe Silane-X + 5 Applicator Tips (Ref : 10014), 1 x 1.2ml Syringe Fusion Flo, Opaque + 5 Applicator Tips (Ref : 20008-2), 1 x 1.2ml Syringe Renew Universal + 5 x Applicator Tips (Ref : 10017), 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "right",
+   "block": 2,
+   "detectedName": "CERA ETCH",
+   "detectedSubtitle": "Porcelain Etching Gel (5% Buffered Hydrofluoric Acid)",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "2-3"
+    }
+   ],
+   "packaging": "REF 10012 1 x 1.2ml Syringe, 5 x Applicator Tips, 1 x Instruction Manual REF 10013 1 x 10ml Plastic Bottle, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "left",
+   "block": 1,
+   "detectedName": "SILANE-X",
+   "detectedSubtitle": "Silane Coupling Agent",
+   "specs": [],
+   "packaging": "REF 10014 1 x 1.2ml Syringe, 5 x Applicator Tips, 1 x Instruction Manual REF 10015 1 x 10ml Plastic Bottle, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "right",
+   "block": 1,
+   "detectedName": "COPAL-F",
+   "detectedSubtitle": "Copal Cavity Varnish with Flouride",
+   "specs": [
+    {
+     "label": "Standard applied",
+     "value": "ISO 17730"
+    },
+    {
+     "label": "Total Flouride Content",
+     "value": "13 %"
+    }
+   ],
+   "packaging": "REF 40027 1 x 15ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "right",
+   "block": 2,
+   "detectedName": "FLUORODIP BIOACTIVE",
+   "detectedSubtitle": "Varnish For Desensitizing and Re-mineralization",
+   "specs": [
+    {
+     "label": "Standard applied",
+     "value": "ISO 17730"
+    },
+    {
+     "label": "Total Flouride Content",
+     "value": "13 %"
+    }
+   ],
+   "packaging": "REF 80001 1 x 10ml Dropper Bottle, (Spearmint Flavour), 1 x Instruction Manual REF 80001-2 10 x 0.5 ml Monodose Vials, 10 x Applicator Brushes, 10 x Mixing Wells, 1 x Instruction Manual (Spearmint Flavour) REF 80001-3 10 x 0.5 ml Monodose Vials, 10 x Applicator Brushes, 10 x Mixing Wells,",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FUSION NANOCOAT",
+   "detectedSubtitle": "Light Cured Protective Varnish",
+   "specs": [],
+   "packaging": "REF 20013 1 x 5ml Squeeze Bottle, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "left",
+   "block": 2,
+   "detectedName": "SHIELD ACTIV",
+   "detectedSubtitle": "Dentin Desensitizer",
+   "specs": [],
+   "packaging": "REF 80003 1 x 5ml Squeeze Bottle, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "right",
+   "block": 1,
+   "detectedName": "BIOENAMEL",
+   "detectedSubtitle": "Remineralizing & Desensitizing Gel Fortified with Bioglass",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "5 - 6"
+    },
+    {
+     "label": "Consistency",
+     "value": "35 - 40 mm R"
+    }
+   ],
+   "packaging": "REF 90012 1 x 2ml Dispensing Pen, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 23,
+   "column": "left",
+   "block": 1,
+   "detectedName": "REVEAL",
+   "detectedSubtitle": "Caries Indicator",
+   "specs": [],
+   "packaging": "REF 80002 1 x 5ml Plastic Dropper Bottle, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 23,
+   "column": "left",
+   "block": 2,
+   "detectedName": "FLUOROTOP APF",
+   "detectedSubtitle": "Topical Fluoride Acidulated Phosphate Fluoride 1.23% Fluoride Ion",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "3.85"
+    }
+   ],
+   "packaging": "REF 80005 Net content: 500 gm REF 80004 Net content: 200 gm",
+   "mapped": false
+  },
+  {
+   "page": 23,
+   "column": "right",
+   "block": 1,
+   "detectedName": "FLUOROTOP NF",
+   "detectedSubtitle": "Topical Fluoride Gel 1.23% Fluoride, Neutral PH",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "7.55"
+    }
+   ],
+   "packaging": "REF 80007 Net content: 500 gm REF 80006 Net content: 200 gm",
+   "mapped": false
+  },
+  {
+   "page": 23,
+   "column": "right",
+   "block": 2,
+   "detectedName": "ALVOCURE",
+   "detectedSubtitle": "Pengha Iodoform Paste",
+   "specs": [],
+   "packaging": "REF 40023 Jar Pack : 1 x 12g Jar , 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ULTRA DRY",
+   "detectedSubtitle": "Drying Agent",
+   "specs": [],
+   "packaging": "REF 40033 Intro Pack : 1 x 1.2ml Syringes + 5 Applicator Tips, 1 x Instruction Manual REF 40034 Economy Pack : 1 x 10ml in a Plastic Bottle, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 2,
+   "detectedName": "CARICURE SDF",
+   "detectedSubtitle": "38% Silver diamine fluoride & Potassium iodide",
+   "specs": [],
+   "packaging": "REF 80032 1 x 5ml Bottle Silver Diamine Fluoride, 1 x 5ml Bottle Potassium Iodide (KI), 2 x Mixing Wells REF 80033 1 x 3ml Bottle Silver Diamine Fluoride, 1 x 3ml Bottle Potassium Iodide (KI), 2 x Mixing Wells",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ACCUSIL PUTTY",
+   "detectedSubtitle": "Hydrophilic Vinyl Polysiloxane Impression Material, Putty",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "30 Sec."
+    },
+    {
+     "label": "Working Time",
+     "value": "2 - 2:30 min From Start of the mix"
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 4823"
+    },
+    {
+     "label": "Setting Time (in mouth)",
+     "value": "2 - 2.30 min."
+    },
+    {
+     "label": "Final Setting time",
+     "value": "5 min."
+    },
+    {
+     "label": "Shore Hardness",
+     "value": "65 Min. After 6 min."
+    }
+   ],
+   "packaging": "REF 70003 Plastic Jar, 150ml Base Paste, 150ml Catalyst Paste, 2 Measuring Spoons, 1 X Instruction Manual (Regular Set) REF 70004 Plastic Jar 300ml Base Paste, 300ml Catalyst Paste, 2 Measuring Spoons, 1 x Instruction Manual (Regular Set) REF 70028 Plastic Jar, 150ml Base Paste, 150ml Catalyst Paste, 2 Measuring Spoons,",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 2,
+   "detectedName": "ACCUSIL LIGHT BODY",
+   "detectedSubtitle": "Hydrophilic Vinyl Polysiloxane Impression Material, Light Body",
+   "specs": [
+    {
+     "label": "Setting Time",
+     "value": "4:30 min."
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 4823"
+    },
+    {
+     "label": "Shore Hardness",
+     "value": "65 Min. After 6 min."
+    }
+   ],
+   "packaging": "REF 70005-1 1 x 50ml Base/Catalyst Paste, 5x Mixing Tips- Yellow, 1 x Instruction Manual (Regular Set). REF 70005 2 x 50ml Base/Catalyst Paste, 10 x Mixing Tips- Yellow, 1 x Instruction Manual (Regular Set). REF 70030 1 x 50ml Base/Catalyst Paste, 5x Mixing Tips- Yellow, 1 x Instruction Manual (Fast Set).",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ACCUSIL COMBO KIT",
+   "detectedSubtitle": "Hydrophilic Vinyl Polysiloxane Impression Kit (Putty & Light Body)",
+   "specs": [
+    {
+     "label": "Mixing Time",
+     "value": "30 Sec."
+    },
+    {
+     "label": "Setting Time (in mouth)",
+     "value": "2 - 2.30 min. (Putty + Light Body) ISO 4823"
+    },
+    {
+     "label": "Shore Hardness",
+     "value": "65 Min. After 6 min."
+    }
+   ],
+   "packaging": "REF 70004-1 Accusil Combo Kit Putty + Light Body (Soft)Hydrophilic Vinyl Polysiloxane impression Material 1 x 150ml Jar, Base Paste Putty, 1 x 150ml Jar, Catalyst Paste Putty, 2 x Spoon, 1 x 50ml Base/ Catalyst Paste Light Body, 5 x Mixing Tips, 1 xInstrcution Manual",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 2,
+   "detectedName": "HYDROPHILIC VINYL POLYSILOXANE IMPRESSION MATERIAL, BITE BODY",
+   "detectedSubtitle": "Accusil Bite Registration is a vinylpolysiloxane (addition silicone), also known as A-Silicones especially made for bite registration work for crown",
+   "specs": [],
+   "packaging": "REF 70014 2 X 50ml Base /Catalyst Cartridge, 10 x Mixing Tips, 1 x Instruction Manual REF 70014-1 1 X 50ml Base /Catalyst Cartridge, 5 x Mixing Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "right",
+   "block": 1,
+   "detectedName": "HYDROPHILIC VINYL POLYSILOXANE IMPRESSION MATERIAL, HEAVY BODY",
+   "detectedSubtitle": "Accusil Heavy Body is a heavy body polyvinyl siloxane impression material especially for the heavy wash impression, and Double arch Impression",
+   "specs": [],
+   "packaging": "REF 70015 (REGULAR SET) : 2 X 50ml Base /Catalyst Paste, 10 x Mixing Tips, 1 x Instruction Manual REF 70015-1 (REGULAR SET) : 1 X 50ml Base /Catalyst Paste, 5 x Mixing Tips, 1 x Instruction Manual REF 70015-2 (FAST SET) : 1 X 50ml Base /Catalyst Paste, 5 x Mixing Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "right",
+   "block": 2,
+   "detectedName": "HYDROPHILIC VINYL POLYSILOXANE IMPRESSION MATERIAL, MONOPHASE",
+   "detectedSubtitle": "Accusil Monophase is a medium body vinyl polyvinyl siloxane impression material for one-step, impression techniques",
+   "specs": [],
+   "packaging": "REF 70006 Regular Set : 2 x 50ml Base/Catalyst Paste, 10 x Mixing Tips, 1 x Instruction Manual REF 70006-1 Regular Set : 1 x 50ml Base/Catalyst Paste, 5 x Mixing Tips, 1 x Instruction Manual REF 70006-2 Fast Set : 1 x 50ml Base/Catalyst Paste, 5 x Mixing Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ALFINA",
+   "detectedSubtitle": "Alginate Impression Material",
+   "specs": [
+    {
+     "label": "Setting Time",
+     "value": "2.30 Min"
+    }
+   ],
+   "packaging": "REF 70009 Alfina Regular Set/Fast Set 450g Aluminum foil bag REF 70010 Alfina Chromatic Regular Set/Fast Set 450g Aluminum foil bag",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "left",
+   "block": 2,
+   "detectedName": "HIFLEX IMPRESSION PASTE",
+   "detectedSubtitle": "Zinc Oxide - Eugenol Based Impression Paste",
+   "specs": [],
+   "packaging": "REF 70017 1 x 140g Base Paste, 1 x 70g Catalyst Paste, 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "right",
+   "block": 1,
+   "detectedName": "HIFLEX IMPRESSION PASTE",
+   "detectedSubtitle": "Eugenol Free Impression Paste",
+   "specs": [
+    {
+     "label": "Setting Time",
+     "value": "3 - 4 min"
+    }
+   ],
+   "packaging": "REF 70018 1 x 140g Base Paste, 1 x 70g Catalyst Paste, 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FLORENCE",
+   "detectedSubtitle": "In-Office Whitening System",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "7 - 8"
+    }
+   ],
+   "packaging": "REF 90001 One Patient Kit : 2 x 0.3g Powder Pots, 2 x 3ml Liquid Bottles, 1 x 1.2ml Gingiva Shield VLC, (Gingival barrier Syringes) 2 x Micro Brushes, 2 x Applicator Tips, 1 x Instruction Manual REF 90002 Two Patient Kit : 4 x 0.3g Powder Pots, 4 x 3ml Liquid Bottles,",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 2,
+   "detectedName": "GINGIVA SHIELD VLC",
+   "detectedSubtitle": "Light Curing Gingiva Resin Barrier, Blue",
+   "specs": [
+    {
+     "label": "Depth of Cure",
+     "value": "2 mm"
+    },
+    {
+     "label": "Flexural",
+     "value": "55 - 60 MPa"
+    },
+    {
+     "label": "Consistency",
+     "value": "30 – 35 mm"
+    },
+    {
+     "label": "Curing Time",
+     "value": "40 Sec."
+    }
+   ],
+   "packaging": "REF 90010 Intro Pack : 2 x 1.2ml Syringe, 2 x Applicator Tips, 1 x Instruction Manual REF 90010-1 1 x 1.2ml Syringe, 2 x Applicator Tips, 1 x Instruction Manual REF 90011 Kit Pack : 4 x 1.2ml Syringe, 4 x Applicator Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "right",
+   "block": 1,
+   "detectedName": "24 CARAT",
+   "detectedSubtitle": "Advanced Zero Sensitivity Tooth Whitening System",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "7 - 8"
+    },
+    {
+     "label": "Consistency",
+     "value": "25 - 30mm"
+    }
+   ],
+   "packaging": "REF 90003-1 Intro Pack : 1 x 2ml Dispensing Pen (16%), 1 x Instruction Manual REF 90003-2 Intro Pack : 2 x 2ml Dispensing Pen (16%), 1 x Instruction Manual REF 90004-1 Intro Pack : 1 x 2ml Dispensing Pen (22%), 1 x Instruction Manual REF 90004-2 Intro Pack : 2 x 2ml Dispensing Pen (22%), 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "right",
+   "block": 2,
+   "detectedName": "24 CARAT",
+   "detectedSubtitle": "Advanced Zero Sensitivity Tooth Whitening System",
+   "specs": [
+    {
+     "label": "pH",
+     "value": "7 - 8"
+    },
+    {
+     "label": "Consistency",
+     "value": "26 mm"
+    },
+    {
+     "label": "Film Thickness",
+     "value": "45 m m"
+    }
+   ],
+   "packaging": "REF 90003 Intro Pack : 1 x 5ml Syringe (16%), 1 x Applicator Tips, 1 x Instruction Manual REF 90004 Intro Pack : 1 x 5ml Syringe (22%), 1 x Applicator Tips, 1 x Instruction Manual REF 90005 Intro Pack : 1 x 5ml Syringe (35%), 1 x Applicator Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 1,
+   "detectedName": "HEMOSTAL",
+   "detectedSubtitle": "Gingival Retraction Solution",
+   "specs": [],
+   "packaging": "REF 60001 1 x 15ml Glass Bottle, 1 x Dispensing Dropper, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 2,
+   "detectedName": "HEMOSTAL GEL",
+   "detectedSubtitle": "Gingival Retraction Gel",
+   "specs": [],
+   "packaging": "REF 60002 Syringe Pack : 1 x 3g Syringe, 10 x Applicator Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ORAFIL-G / ORAFIL PLUS",
+   "detectedSubtitle": "Temporary Filling Material",
+   "specs": [
+    {
+     "label": "Flow",
+     "value": "16 mm"
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO 3107"
+    },
+    {
+     "label": "Setting Time",
+     "value": "6 Min 30 Sec."
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "7 - 8 MPa."
+    }
+   ],
+   "packaging": "REF 11001 Jar Pack : 1 x 40g Jar - (Orafil-G), 1 x Instruction Manual REF 11002 Jar Pack : 1 x 40g Jar - (Orafil-Plus), 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "right",
+   "block": 2,
+   "detectedName": "ORAFIL LC",
+   "detectedSubtitle": "Light Cured, Temporary Filling Material",
+   "specs": [
+    {
+     "label": "Depth of Cure",
+     "value": "4-5 mm"
+    },
+    {
+     "label": "Curing Time",
+     "value": "20-40 Sec. (depending upon layer thickness)"
+    }
+   ],
+   "packaging": "REF 11002-1 1 x 3g Syringe, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ORATEMP NE",
+   "detectedSubtitle": "Non-eugenol Temporary Luting Cement",
+   "specs": [],
+   "packaging": "REF 11003 Manual Mix Pack : 1 x 15g Cartridge - (Base & Catalyst),1 x Spatula, 1 x Mixing Pad, 1 x Instruction Manual. REF 11004 Auto Mix Pack : 1 x 15g Automix Cartridge - (Base & Catalyst), 20 x Automix Tips, 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 2,
+   "detectedName": "ORATEMP C&B",
+   "detectedSubtitle": "Temporary Crown and Bridge Material",
+   "specs": [],
+   "packaging": "REF 11005 1 x 67g Cartridge (Base + Catalyst Paste),16 x Applicator Tips, 1 x Instruction Manual.",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 3,
+   "detectedName": "SHADES",
+   "detectedSubtitle": "A1, A2 & A3",
+   "specs": [
+    {
+     "label": "Ratio (Base / Catalyst)",
+     "value": "1 : 1"
+    },
+    {
+     "label": "Working time",
+     "value": "1min-1min 20sec"
+    },
+    {
+     "label": "Standard applied",
+     "value": "ISO -10477"
+    },
+    {
+     "label": "Setting Time",
+     "value": "2min-2min 30sec"
+    },
+    {
+     "label": "Compressive Strength",
+     "value": "300 MPa"
+    },
+    {
+     "label": "Flexural Strength",
+     "value": "100 MPa."
+    }
+   ],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ULTRA BLOC VLC",
+   "detectedSubtitle": "Light Curing Block-out Resin",
+   "specs": [],
+   "packaging": "REF 90009 Kit Pack : 4 x 1.2ml Syringe, 4 x Applicator Tips, 1 x Instruction Manual",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "right",
+   "block": 2,
+   "detectedName": "HIFLEX H",
+   "detectedSubtitle": "Ultra High Impact Heat Cured Denture Base",
+   "specs": [],
+   "packaging": "REF 15004 Intro Pack : 1 x 225g Powder Jar, 1 x 150ml Liquid Bottle, 1 x Instruction Manual REF 15005 1Kg Powder in Plastic Jar REF 15006 1L Liquid in Plastic Bottle Bulk packing of liquid and powder also available.",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "right",
+   "block": 3,
+   "detectedName": "SHADES",
+   "detectedSubtitle": "Pink, veined, clear.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 1,
+   "detectedName": "HIFLEX RR",
+   "detectedSubtitle": "Denture Repair & Relining Material (Self Cure)",
+   "specs": [],
+   "packaging": "REF 15001 Intro Pack : 1 x 225g Powder Jar, 1 x 150ml Liquid Bottle, 1 x Instruction Manual REF 15002 1Kg Powder in Plastic Jar REF 15003 1L Liquid in Plastic Bottle",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ROTOFLEX BLUE",
+   "detectedSubtitle": "NiTi Rotary Files",
+   "specs": [],
+   "packaging": "REF - 41027 ASSORTED 21mm, (30/08 Opener, 15/04, 20/04, 25/04, 20/06, 25/06) REF - 41028 ASSORTED 25mm, (30/08 Opener, 15/04, 20/04, 25/04, 20/06, 25/06) REF - 41029 ASSORTED 31mm, (30/08 Opener, 15/04, 20/04, 25/04, 20/06, 25/06) REF - 41030 21mm, 6 files of (15/04)",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ROTOFLEX GOLD",
+   "detectedSubtitle": "NiTi Rotary Files",
+   "specs": [],
+   "packaging": "REF - 41001 ASSORTED 21mm, (30/08 Opener, 17/04, 20/04, 25/04, 20/06, 25/06) REF - 41002 ASSORTED 25mm, (30/08 Opener, 17/04, 20/04, 25/04, 20/06, 25/06) REF - 41003 ASSORTED 31mm, (30/08 Opener, 17/04, 20/04, 25/04, 20/06, 25/06) REF - 41004 21mm, 6 files of (17/04)",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "right",
+   "block": 1,
+   "detectedName": "VIROGUARD",
+   "detectedSubtitle": "Surface Disinfectant Spray for Medical Devices",
+   "specs": [],
+   "packaging": "REF 16012 500 ml Spray Bottle REF 16013 1 Litre Can REF 16014 5 Litre Can Physical Properties Appearance Transparent Homogeneous Liquid Density 0.9 -1.01g/cm³ at 20°C pH 9.0 - 10 at 20°C Odour Mild (alcohol) Storage 5°C - 35°C Stability 3 Years",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "right",
+   "block": 2,
+   "detectedName": "VIROGUARD FOAM",
+   "detectedSubtitle": "Surface Disinfectant Foam Spray for Medical Devices",
+   "specs": [],
+   "packaging": "REF 16009 500 ml Spray Bottle REF 16010 1 Litre Can REF 16011 5 Litre Can Physical Properties Appearance Transparent Homogeneous Liquid Density 0.9 - 1.01g/cm³ at 20°C pH 9.3 - 10.3 at 20°C Odour Neutral Storage 5°C - 35°C Stability 3 Years",
+   "mapped": false
+  },
+  {
+   "page": 32,
+   "column": "left",
+   "block": 1,
+   "detectedName": "VIROWIPES",
+   "detectedSubtitle": "Rapid Disinfection Wipes for Medical Devices",
+   "specs": [],
+   "packaging": "REF 16015 50 Wipes (10x15) in a Tub REF 16016 50 Wipes (15x20) in a Tub REF 16017 80 Wipes (15x20) in a Tub Physical Properties Appearance Wipes pH 9.0 - 10.0 at 20°C Odour Neutral Storage 5°C - 35°C Stability 3 Years",
+   "mapped": false
+  },
+  {
+   "page": 32,
+   "column": "left",
+   "block": 2,
+   "detectedName": "VIROSHIELD",
+   "detectedSubtitle": "Disinfectant for Suction System",
+   "specs": [],
+   "packaging": "REF 16001 1 Litre Dosing Bottle REF 16002 5 Litre Can REF 16020 500ml Bottle Physical Properties Appearance Pale Yellow Color Solution Density 0.9 - 1.01g/cm³ at 20°C pH (2%w/v) 9.3 - 10.3 at 20°C Odour Mild Aromatic (Lemon) Storage 5°C - 35°C Stability 3 Years",
+   "mapped": false
+  },
+  {
+   "page": 32,
+   "column": "right",
+   "block": 1,
+   "detectedName": "VIROSHIELD PDR",
+   "detectedSubtitle": "Disinfectant for Suction System",
+   "specs": [],
+   "packaging": "REF 16019 25g Pouch REF 16003 500g Jar REF 16004 1kg Jar Physical Properties Appearance White Granular Powder Solubility Very Soluble pH (2%w/v) 9.0 - 10.0 at 20°C Odour Mild Aromatic Storage 5°C - 35°C Stability 3 Years",
+   "mapped": false
+  },
+  {
+   "page": 32,
+   "column": "right",
+   "block": 2,
+   "detectedName": "VIROZYM",
+   "detectedSubtitle": "Enzymatic Concentrate for Cleaning and Disinfection of Medical Devices",
+   "specs": [],
+   "packaging": "REF 16005 1 Litre Dosing Bottle REF 16006 5 Litre Can REF 16021 500ml Bottle Physical Properties Appearance Pale Yellow Color Solution Density 0.9 - 1.01g/cm³ at 20°C pH (1% w/w) 9.0 - 10.0 at 20°C Odour Mild Aromatic (Lemon) Storage 5°C - 35°C Stability 3 Years",
+   "mapped": false
+  },
+  {
+   "page": 33,
+   "column": "left",
+   "block": 1,
+   "detectedName": "VIROPEROX",
+   "detectedSubtitle": "Powder Concentrate for Medical Instrument Disinfection",
+   "specs": [],
+   "packaging": "REF 16018 25g Pouch REF 16007 500g Jar, REF 16008 1kg Jar Physical Properties Appearance White Granular Powder Solubility Very Soluble pH (2%w/v) 9.0 - 10.0 at 20°C Odour Mild Aromatic Storage 5°C - 35°C Stability 3 Years",
+   "mapped": false
+  },
+  {
+   "page": 33,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PREVEST C&B, CERAMIC",
+   "detectedSubtitle": "Nano Ceramic Filled material for High Flexural & Compressive strength",
+   "specs": [],
+   "packaging": "REF 18017 250g Bottle REF 18013 500g Bottle REF 18014 1000g Bottle",
+   "mapped": false
+  },
+  {
+   "page": 33,
+   "column": "right",
+   "block": 2,
+   "detectedName": "PREVEST C&B, INTERIM",
+   "detectedSubtitle": "Tooth colored dental glass lled hybrid material for 3D print temporary crowns, inlays, onlays and veneers",
+   "specs": [],
+   "packaging": "REF 18015 250g Bottle REF 18005 500g Bottle REF 18006 1000g Bottle",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PREVEST C&B, PERMANENT",
+   "detectedSubtitle": "Tooth colored dental glass lled hybrid material for 3D print permanent crowns, inlays, onlays and veneers",
+   "specs": [],
+   "packaging": "REF 18016 250g Bottle REF 18007 500g Bottle REF 18008 1000g Bottle",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PREVEST MODEL PRO",
+   "detectedSubtitle": "3D Printing Resin for Fabrication of Thermostable Models",
+   "specs": [],
+   "packaging": "REF 18022 250g Bottle REF 18023 500g Bottle REF 18024 1000g Bottle",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PREVEST MODEL",
+   "detectedSubtitle": "3D Print High-Contrast Dental Models",
+   "specs": [],
+   "packaging": "REF 18021 250g Bottle REF 18001 500g Bottle REF 18002 1000g Bottle",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "right",
+   "block": 2,
+   "detectedName": "PREVEST MODEL STANDARD",
+   "detectedSubtitle": "3D Printing Resin for Fabrication of Models",
+   "specs": [],
+   "packaging": "REF 18039 250g Bottle REF 18037 500g Bottle REF 18038 1000g Bottle",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PREVEST BURN OUT",
+   "detectedSubtitle": "Ash – Free Castable Resin",
+   "specs": [],
+   "packaging": "REF 18019 250g Bottle REF 18011 500g Bottle REF 18012 1000g Bottle",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PREVEST SURGICAL GUIDE",
+   "detectedSubtitle": "3D Print precise clear Guides",
+   "specs": [],
+   "packaging": "REF 18020 250g Bottle REF 18003 500g Bottle REF 18004 1000g Bottle",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PREVEST DENTURE",
+   "detectedSubtitle": "Biocompatible Photopolymer Resin for Denture Bases",
+   "specs": [],
+   "packaging": "REF 18018 250g Bottle REF 18009 500g Bottle REF 18010 1000g Bottle",
+   "mapped": false
+  },
+  {
+   "page": 37,
+   "column": "left",
+   "block": 1,
+   "detectedName": "2026",
+   "detectedSubtitle": "Incorporation of UAE",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 38,
+   "column": "left",
+   "block": 1,
+   "detectedName": "1. Fluorotop APF 11. Ultra Bloc VLC",
+   "detectedSubtitle": "2. Fluorotop NF 12. Endodontic Files",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  }
+ ]
+}

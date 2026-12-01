@@ -1,0 +1,326 @@
+{
+ "pdf": "prevest-disinfectant.pdf",
+ "pages": 12,
+ "blocks": [
+  {
+   "page": 1,
+   "column": "left",
+   "block": 1,
+   "detectedName": "HYGIENE & DISINFECTION PRODUCTS",
+   "detectedSubtitle": "Reliable Disinfection",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 1,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ViroSafe",
+   "detectedSubtitle": "Aldehyde",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 1,
+   "detectedName": "T he dynamic, forward looking, professional team of Prevest DenPro Limited,",
+   "detectedSubtitle": "Research & Development department",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "right",
+   "block": 1,
+   "detectedName": "has successfully developed a",
+   "detectedSubtitle": "solutions for dental and medical",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ViroGuard",
+   "detectedSubtitle": "Surface Disinfectant Spray for",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ACTIVITY SPECTRUM STANDARD STRAINS",
+   "detectedSubtitle": "BACTERICIDAL EN 13727 Pseudomonas aeruginosa",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "right",
+   "block": 2,
+   "detectedName": "FREE",
+   "detectedSubtitle": "Physical Properties",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ViroGuard",
+   "detectedSubtitle": "Surface Disinfectant Foam Spray for",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ViroSafe",
+   "detectedSubtitle": "Foam",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 2,
+   "detectedName": "ACTIVITY SPECTRUM STANDARD STRAINS",
+   "detectedSubtitle": "BACTERICIDAL* EN 13727 Pseudomonas aeruginosa",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 3,
+   "detectedName": "FREE",
+   "detectedSubtitle": "Physical Properties",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ViroWipes",
+   "detectedSubtitle": "Rapid Disinfection Wipes for Medical Devices",
+   "specs": [],
+   "packaging": "REF 160 15 50 Wipes (10x15) in a Tub :",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ACTIVITY SPECTRUM STANDARD STRAINS",
+   "detectedSubtitle": "BACTERICIDAL* EN 16615 Pseudomonas aeruginosa",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 2,
+   "detectedName": "FREE",
+   "detectedSubtitle": "\u0000\u0000",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ViroShield",
+   "detectedSubtitle": "Disinfectant for Suction System",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ACTIVITY SPECTRUM STANDARD STRAINS",
+   "detectedSubtitle": "BACTERICIDAL EN 13727 Pseudomonas aeruginosa",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 2,
+   "detectedName": "FREE",
+   "detectedSubtitle": "Physical Properties",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ViroShield PDR",
+   "detectedSubtitle": "Disinfectant for Suction System",
+   "specs": [],
+   "packaging": "REF 16019: 25g Pouch,",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ACTIVITY SPECTRUM STANDARD STRAINS",
+   "detectedSubtitle": "BACTERICIDAL EN 13727 Pseudomonas aeruginosa",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 2,
+   "detectedName": "FREE",
+   "detectedSubtitle": "Physical Properties",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ViroZym",
+   "detectedSubtitle": "Enzymatic Concentrate for Cleaning and",
+   "specs": [],
+   "packaging": "REF 16021: 500ml Dosing Bottle",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ViroSafe",
+   "detectedSubtitle": "Gentle on the surfaces, ViroZym",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 2,
+   "detectedName": "ACTIVITY SPECTRUM STANDARD STRAINS",
+   "detectedSubtitle": "BACTERICIDAL* EN 13727 Pseudomonas aeruginosa",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 3,
+   "detectedName": "FREE",
+   "detectedSubtitle": "Physical Properties",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ViroPerox",
+   "detectedSubtitle": "Powder Concentrate for",
+   "specs": [],
+   "packaging": "REF 16018: 25g Pouch,",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ACTIVITY SPECTRUM STANDARD STRAINS",
+   "detectedSubtitle": "BACTERICIDAL EN 13727 Pseudomonas aeruginosa",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 2,
+   "detectedName": "FREE",
+   "detectedSubtitle": "Physical Properties",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ViroSafe",
+   "detectedSubtitle": "Why",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ViroSafe",
+   "detectedSubtitle": "1. Protecting Vulnerable Patients",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PREVEST",
+   "detectedSubtitle": "you choose safety,",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 1,
+   "detectedName": "HYGIENE & DISINFECTION PRODUCTS",
+   "detectedSubtitle": "Reliable Disinfection",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "right",
+   "block": 1,
+   "detectedName": "DOC : F-C-10-05",
+   "detectedSubtitle": "Issue : 01 Rev : 04",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  }
+ ]
+}

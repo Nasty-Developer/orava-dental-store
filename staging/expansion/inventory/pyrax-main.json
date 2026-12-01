@@ -1,0 +1,66 @@
+{
+ "pdf": "pyrax-main.pdf",
+ "pages": 28,
+ "blocks": [
+  {
+   "page": 14,
+   "column": "left",
+   "block": 1,
+   "detectedName": "R",
+   "detectedSubtitle": "R",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 1,
+   "detectedName": "P-DEVIT PULP DEVITALIZING PASTE",
+   "detectedSubtitle": "Product Details:- P-Devit is a powerful pulp devitalizer which contains",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 2,
+   "detectedName": "HAEMOSTOP - HAEMOSTATIC LIQUID",
+   "detectedSubtitle": "Product Detail :- Haemostop is 25% Buffered Aluminum Chloride Liquid.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ALVO DOUGH (ALVEOLES PASTE) - 12 GMS",
+   "detectedSubtitle": "Product Details :- Alvodough is used as an anesthetic and antiseptic",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "right",
+   "block": 2,
+   "detectedName": "IODOFORM POWDER",
+   "detectedSubtitle": "Product Detail :- Iodoform powder used as dressing for treatment of",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 1,
+   "detectedName": "R",
+   "detectedSubtitle": "P YR A X",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  }
+ ]
+}

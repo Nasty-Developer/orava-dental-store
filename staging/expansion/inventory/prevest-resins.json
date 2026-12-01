@@ -1,0 +1,306 @@
+{
+ "pdf": "prevest-resins.pdf",
+ "pages": 13,
+ "blocks": [
+  {
+   "page": 1,
+   "column": "left",
+   "block": 1,
+   "detectedName": "RESINS",
+   "detectedSubtitle": "Exceptional",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 1,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "DenPro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 1,
+   "column": "right",
+   "block": 2,
+   "detectedName": "DOC : F-C-10-14",
+   "detectedSubtitle": "Issue : 01 Rev. 05",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Welcome to Prevest3D, your gateway to the exci\u0000ng world of 3D prin\u0000ng dental resins.",
+   "detectedSubtitle": "We are passionate about revolu\u0000onizing the dental industry by harnessing the power of",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "DenPro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "left",
+   "block": 2,
+   "detectedName": "CLEARED",
+   "detectedSubtitle": "strength",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Chemistry Technical Data",
+   "detectedSubtitle": "Methacrylates, Photo-initator, ISO 4049",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "DenPro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 2,
+   "detectedName": "CLEARED",
+   "detectedSubtitle": "temporary crowns, inlays, onlays and veneers",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Chemistry Technical Data",
+   "detectedSubtitle": "Methacrylates, Photo-initator, ISO 4049",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "DenPro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 2,
+   "detectedName": "CLEARED",
+   "detectedSubtitle": "of permanent crowns, inlays, onlays and veneers",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Chemistry Technical Data",
+   "detectedSubtitle": "Methacrylates, Photo-initator, ISO 4049",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "DenPro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 1,
+   "detectedName": "base and dies with easy fitting and easy",
+   "detectedSubtitle": "Chemistry Technical Data",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "DenPro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 1,
+   "detectedName": "and orthodontic models where high",
+   "detectedSubtitle": "ASTM D790-15 (Method-B)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "DenPro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 1,
+   "detectedName": "is a light-curing material for the 3D printing of",
+   "detectedSubtitle": "Ref : 18039 : 1 x 250g Bottle",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "DenPro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Chemistry Technical Data",
+   "detectedSubtitle": "ASTM D790-15 (Method-B)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "DenPro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Chemistry Technical Data",
+   "detectedSubtitle": "ASTM D790-15 (Method-B)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "DenPro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 1,
+   "detectedName": "properties which can produce long-lasting, wear-resistant,",
+   "detectedSubtitle": "Ref : 18018 : 1 x 250g Bottle",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "DenPro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 2,
+   "detectedName": "OMNI 9K",
+   "detectedSubtitle": "USB / Wifi / LAN",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "right",
+   "block": 1,
+   "detectedName": "LED UV",
+   "detectedSubtitle": "Technology",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PREVEST DENPRO LIMITED",
+   "detectedSubtitle": "Unit ll, Export Promotion Industrial Park (EPIP),",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "DenPro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  }
+ ]
+}

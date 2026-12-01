@@ -1,0 +1,246 @@
+{
+ "pdf": "pyrax-2022.pdf",
+ "pages": 28,
+ "blocks": [
+  {
+   "page": 3,
+   "column": "left",
+   "block": 1,
+   "detectedName": "( SET OF 12)",
+   "detectedSubtitle": "Upper Left Molar-90 Upper Premolar-(7)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "right",
+   "block": 1,
+   "detectedName": "R",
+   "detectedSubtitle": "Lower Root-(74N)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ROOT ELEVATOR KIT",
+   "detectedSubtitle": "(Set of 10)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 1,
+   "detectedName": "R",
+   "detectedSubtitle": "Cryer Right",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PERIO SCALERS KIT",
+   "detectedSubtitle": "(Set of 8)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PDRCS1",
+   "detectedSubtitle": "ROUND CONDENSOR",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PDBBSL",
+   "detectedSubtitle": "BALL BURNISHER SMALL",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 1,
+   "detectedName": "(CONSERVATIVE KIT)",
+   "detectedSubtitle": "3",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 1,
+   "detectedName": "R",
+   "detectedSubtitle": "10",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "right",
+   "block": 1,
+   "detectedName": "COMPOSITE FILLING",
+   "detectedSubtitle": "(Set of 6 with Blue Coating) (Set of 6 with Blue Coating)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PDADMP PDUNPI",
+   "detectedSubtitle": "ADAM PLIER UNIVERSAL PLIER",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PDMLC1 PDHWC1",
+   "detectedSubtitle": "MICRO LIGATURE WIRE HARD WIRE",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 3,
+   "detectedName": "PDDEC1",
+   "detectedSubtitle": "DISTAL END CUTTER",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PDWC01",
+   "detectedSubtitle": "WIRE CUTTER",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 1,
+   "detectedName": "DE LA ROSA WIRE",
+   "detectedSubtitle": "RIBBON TWEED",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 1,
+   "detectedName": "RIBBON TWEED",
+   "detectedSubtitle": "ARCH-LONG PLIER",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PDNH5S",
+   "detectedSubtitle": "PDNH5C",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PDNH6C",
+   "detectedSubtitle": "NEEDLE HOLDER CURVED",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "right",
+   "block": 1,
+   "detectedName": "BUCCAL TUBE",
+   "detectedSubtitle": "AUSTIN RETRACTOR",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 1,
+   "detectedName": "LUXATO (SET OF 7)",
+   "detectedSubtitle": "3mm 2mm 5mm 3mm 5mm",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 1,
+   "detectedName": "R",
+   "detectedSubtitle": "3mm 3mm",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMPRESSION TRAYS PERFORATED",
+   "detectedSubtitle": "(Set of 10)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMPRESSION TRAYS",
+   "detectedSubtitle": "(Set of 8)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 1,
+   "detectedName": "nd",
+   "detectedSubtitle": "Add: 2 Floor, Shri Ram Plaza, Near Ram Nagar Chungi, Labour Chawk, Ram Nagar Roorkee - 247667",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  }
+ ]
+}

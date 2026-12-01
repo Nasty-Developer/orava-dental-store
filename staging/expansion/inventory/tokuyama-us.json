@@ -1,0 +1,596 @@
+{
+ "pdf": "tokuyama-us.pdf",
+ "pages": 39,
+ "blocks": [
+  {
+   "page": 2,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Innovation",
+   "detectedSubtitle": "Tokuyama is not looking to invent, we are looking to innovate. Innovation is the process",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Contents",
+   "detectedSubtitle": "u Tokuyama’s Award Winning Products",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "right",
+   "block": 1,
+   "detectedName": "2 – 3",
+   "detectedSubtitle": "4 – 13",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Tokuyama has won over 20 awards from",
+   "detectedSubtitle": "Dental Advisor, Reality, CRA and more in the",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Tokuyama has won over 20 awards from",
+   "detectedSubtitle": "Dental Advisor, Reality, CRA and more in the",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 1,
+   "detectedName": "e f e r",
+   "detectedSubtitle": "0 8 P r r e d P",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Our wide range of composites offer the ideal",
+   "detectedSubtitle": "solution for every Dental Professional, and",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "delivers",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 1,
+   "detectedName": "is exceptionally versatile with creamy, non-stick handling, and extreme resistance to slump for accurate anatomical creation.",
+   "detectedSubtitle": "Available in 20 shades, one miracle match composite can invisibly blend within several shades, eliminating the need to stock",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "Estelite Sigma Quick",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 1,
+   "detectedName": "13110 Estelite Sigma Quick Syringe (A1) 3.8g",
+   "detectedSubtitle": "13111 Estelite Sigma Quick Syringe (A2) 3.8g",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 1,
+   "detectedName": "A1 A2 A3 A3.5 A4 A5",
+   "detectedSubtitle": "A3.5 A4 A5 B1 B1 B2 B1 B2 B3 B2 B3 B4 B3 B4 B4",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "Estelite Flow Quick & Estelite",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 1,
+   "detectedName": "12111 Estelite Flow Quick Syringe (A1) 3.6g+Tips",
+   "detectedSubtitle": "12112 Estelite Flow Quick Syringe (A2) 3.6g+Tips",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 1,
+   "detectedName": "A1 A2 A3 A3.5 A4",
+   "detectedSubtitle": "Cervical",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 2,
+   "detectedName": "CE OA1 OA2 OA3 BW OPA2",
+   "detectedSubtitle": "Incisal",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "Estelite Omega",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 1,
+   "detectedName": "EA1 EA2 EA3 DA1 DA2 DA3",
+   "detectedSubtitle": "Specifically designed for polychromatic",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 2,
+   "detectedName": "EB1 MILKY BL1 BL2 TRANS",
+   "detectedSubtitle": "Optimal aesthetics, by customizing hue,",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 1,
+   "detectedName": "® ®",
+   "detectedSubtitle": "Estelite Omega Syringe Estelite Omega Syringe",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "Estelite Omega Syringe",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "right",
+   "block": 2,
+   "detectedName": "(DVD & CD)",
+   "detectedSubtitle": "• Clinical Cases (DVD)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Estelite Omega Syringe Deluxe Kit",
+   "detectedSubtitle": "(11 syringes) 4g x 1 each: (EA1, EA2, EA3, EB1,",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "Estelite Color Kit",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 1,
+   "detectedName": "With two light-cured, self-etching dental",
+   "detectedSubtitle": "adhesives to choose from, we offer every",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "offers a single-",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 18,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Bond Force Standard-Kit Bond Force",
+   "detectedSubtitle": "• 50 unit doses (0.1mL x 50) • 5mL bottle",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 18,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Bond Force",
+   "detectedSubtitle": "Single Component, Self-Etching, Light-Cured",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Outstanding bond strength",
+   "detectedSubtitle": "Thin film thickness (8μm)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "One-Up Bond F Plus",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Visual confirmation of each step with built-in",
+   "detectedSubtitle": "color coding",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Mixing A & B",
+   "detectedSubtitle": "Apply and rub",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 23,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Dentinal sensitivity is a common pain",
+   "detectedSubtitle": "experienced by many patients.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Shield Force",
+   "detectedSubtitle": "Desensitizer",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 2,
+   "detectedName": "SHIELD FORCE",
+   "detectedSubtitle": "effective solution for treatment of dentinal hypersensitivity. Quick",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "Plus",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Sealed with resin tags and layers",
+   "detectedSubtitle": "Block 2",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Rebase II and Sofreliner Tough",
+   "detectedSubtitle": "several trustworthy options for chairside",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "offer",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Rebase II",
+   "detectedSubtitle": "Chairside and Laboratory Hard Denture Reline Material",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Rebase II Liquid",
+   "detectedSubtitle": "• 50mL bottle",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Easy polishing Rebase II Kit",
+   "detectedSubtitle": "20506 80g Powder, 50mL Liquid bottle, 15mL Adhesive",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Sofreliner Tough",
+   "detectedSubtitle": "Chairside and Laboratory Soft Denture Reline Material",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 2,
+   "detectedName": "SOFRELINER TOUGH",
+   "detectedSubtitle": "relining dentures on patients that require relief on upper or lower,",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 3,
+   "detectedName": "SOFRELINER TOUGH",
+   "detectedSubtitle": "and up to 18-month relief of irritated tissue. For use with first-time",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 4,
+   "detectedName": "SOFRELINER TOUGH",
+   "detectedSubtitle": "of 43, with up to 24-month relief for patients experiencing pressure",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Sofreliner Tough ® Soft",
+   "detectedSubtitle": "Spreading of paste time (minutes) 2:00",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Sofreliner Tough ® Medium",
+   "detectedSubtitle": "2:00",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 33,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Tokuyama offers a solution for all cementation",
+   "detectedSubtitle": "of precious and non-precious metals, ceramics,",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 33,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "Bistite II DC",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Bistite II DC",
+   "detectedSubtitle": "Self-Etching, Dual-Cured Adhesive Resin Cement",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "right",
+   "block": 1,
+   "detectedName": ",",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Outstanding bond strength",
+   "detectedSubtitle": "Low film thickness (10μm)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Clear Ivory Dentin",
+   "detectedSubtitle": "Compressive strength 348 MPa",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 37,
+   "column": "left",
+   "block": 1,
+   "detectedName": "These Primers and Agents are designed to",
+   "detectedSubtitle": "offer a solution to a full spectrum of needs",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 37,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "Ceramic Primer",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 38,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Primers & Agents",
+   "detectedSubtitle": "Silicone Remover",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 38,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "Tokuso Rebase",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  }
+ ]
+}

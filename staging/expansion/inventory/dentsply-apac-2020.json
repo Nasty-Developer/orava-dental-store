@@ -1,0 +1,3476 @@
+{
+ "pdf": "dentsply-apac-2020.pdf",
+ "pages": 147,
+ "blocks": [
+  {
+   "page": 1,
+   "column": "left",
+   "block": 1,
+   "detectedName": "For the Dental Practice",
+   "detectedSubtitle": "Product Catalogue",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 1,
+   "detectedName": "2 WELCOME",
+   "detectedSubtitle": "Table of contents",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 2,
+   "detectedName": "DENTSPLY SIRONA SA?",
+   "detectedSubtitle": "8",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "right",
+   "block": 1,
+   "detectedName": "DENTSPLYSIRONA SA, IN FOUR EASY STEPS 12",
+   "detectedSubtitle": "1. Contac",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 2,
+   "column": "right",
+   "block": 2,
+   "detectedName": "CONSUMABLES AND EQUIPMENT FROM MY PLACE A",
+   "detectedSubtitle": "Restoratives",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "left",
+   "block": 1,
+   "detectedName": "4 ABOUT DENTSPLY SIRONA",
+   "detectedSubtitle": "As The Dental Solutions Company™, Dentsply Sirona provides dental professionals a comprehensive end-to-",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 3,
+   "column": "right",
+   "block": 1,
+   "detectedName": "FOR BETTER, SAFER, FASTER DENTAL CARE",
+   "detectedSubtitle": "The Dental Solutions Company™",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CLOSER TO OUR CUSTOMERS IN MENA",
+   "detectedSubtitle": "New Operational Hub",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 1,
+   "detectedName": "MENA INTRODUCTION 7",
+   "detectedSubtitle": "Our people",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 1,
+   "detectedName": "DEVELOPING OUR CUSTOMERS FOR THE FUTURE",
+   "detectedSubtitle": "Clinical Education",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CLINICAL EDUCATION 9",
+   "detectedSubtitle": "Commitment",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 1,
+   "detectedName": "10",
+   "detectedSubtitle": "ORDERING INFORMATION",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 2,
+   "detectedName": "WE’RE HERE FOR YOU",
+   "detectedSubtitle": "Dentsply Sirona",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 1,
+   "detectedName": "11",
+   "detectedSubtitle": "ORDERING INFORMATION",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 1,
+   "detectedName": "12 TREATMENT CENTRES",
+   "detectedSubtitle": "Transforming the Modern",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES 13",
+   "detectedSubtitle": "Preventive",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 2,
+   "detectedName": "CAD/CAM",
+   "detectedSubtitle": "Chairside",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 1,
+   "detectedName": "14 TREATMENT CENTRES",
+   "detectedSubtitle": "Contents",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Solutions for better,",
+   "detectedSubtitle": "safer, faster dental care",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES",
+   "detectedSubtitle": "Teneo",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 9,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES 17",
+   "detectedSubtitle": "Why settle for less?",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 1,
+   "detectedName": "18 TREATMENT CENTRES",
+   "detectedSubtitle": "Teneo - Package structure",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 10,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES 19",
+   "detectedSubtitle": "Individual options",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES",
+   "detectedSubtitle": "Sinius",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES 21",
+   "detectedSubtitle": "Benefits at a glance:",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 1,
+   "detectedName": "22 TREATMENT CENTRES",
+   "detectedSubtitle": "This image shows the Sinius 3 Add your option packages or individual options below",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 12,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES 23",
+   "detectedSubtitle": "Implant",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES",
+   "detectedSubtitle": "The Intego Family",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 13,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES",
+   "detectedSubtitle": "Intego",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 1,
+   "detectedName": "26 TREATMENT CENTRES",
+   "detectedSubtitle": "Intego - Package structure",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 14,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES",
+   "detectedSubtitle": "Intego Pro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 1,
+   "detectedName": "28 TREATMENT CENTRES",
+   "detectedSubtitle": "Intego Pro - Package structure",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES",
+   "detectedSubtitle": "Intego Ambidextrous",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 1,
+   "detectedName": "30 TREATMENT CENTRES",
+   "detectedSubtitle": "Patient chair",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 16,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Scan and connect",
+   "detectedSubtitle": "digitally. Or treat it",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES / ACCESSORIES – OPERATING LIGHT",
+   "detectedSubtitle": "LEDview Plus",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "right",
+   "block": 1,
+   "detectedName": "TREATMENT CENTRES / ACCESSORIES – WORKING STOOL",
+   "detectedSubtitle": "Paul Working stool Paul without",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "right",
+   "block": 2,
+   "detectedName": "TREATMENT CENTRES / ACCESSORIES – WORKING STOOL",
+   "detectedSubtitle": "Hugo Variations of Hugo",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 17,
+   "column": "right",
+   "block": 3,
+   "detectedName": "TREATMENT CENTRES / ACCESSORIES – WORKING STOOL",
+   "detectedSubtitle": "Carl Variations of Carl",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 18,
+   "column": "left",
+   "block": 1,
+   "detectedName": "34 IMAGING IMAGING 35",
+   "detectedSubtitle": "To date we have delivered more than 100,000",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "left",
+   "block": 1,
+   "detectedName": "36 IMAGING",
+   "detectedSubtitle": "Contents Contents Contents Contents Contents",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 19,
+   "column": "right",
+   "block": 1,
+   "detectedName": "EXTRAORAL IMAGING / EXTRAORAL IMAGING / EXTRAORAL IMAGING / EXTRAORAL IMAGING / EXTRAORAL IMAGING / 2D/3D HYBRID X-RAY UNIT/CEPH 2D/3D HYBRID X-RAY UNIT/CEPH 2D/3D HYBRID X-RAY UNIT/CEPH 2D/3D HYBRID X-RAY UNIT/CEPH 2D/3D HYBRID X-RAY UNIT/CEPH",
+   "detectedSubtitle": "Orthophos XG 3D Orthophos XG 3D Orthophos XG 3D Orthophos XG 3D Orthophos XG 3D",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 1,
+   "detectedName": "EXTRAORAL IMAGING / 2D IMAGING SYSTEM",
+   "detectedSubtitle": "Orthophos E",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 21,
+   "column": "left",
+   "block": 1,
+   "detectedName": "EXTRAORAL IMAGING / 2D/3D IMAGING SYSTEM",
+   "detectedSubtitle": "Orthophos S",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 22,
+   "column": "left",
+   "block": 1,
+   "detectedName": "EXTRAORAL IMAGING / 2D/3D IMAGING SYSTEM",
+   "detectedSubtitle": "Orthophos SL",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 23,
+   "column": "left",
+   "block": 1,
+   "detectedName": "44 IMAGING",
+   "detectedSubtitle": "Orthophos E",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 23,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMAGING 45",
+   "detectedSubtitle": "Orthophos SL",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 1,
+   "detectedName": "46 IMAGING",
+   "detectedSubtitle": "Axeos. Experience",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMAGING 47",
+   "detectedSubtitle": "6728930 Axeos",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 1,
+   "detectedName": "EXTRAORAL IMAGING / X-RAY UNIT ACCESSORIES",
+   "detectedSubtitle": "Accessories for X-Ray Units",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INTRAORAL IMAGING /",
+   "detectedSubtitle": "Xios Sensors",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 26,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INTRAORAL SENSOR",
+   "detectedSubtitle": "“I use the Xios XG Supreme because of its mobility;",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "left",
+   "block": 1,
+   "detectedName": "52 IMAGING",
+   "detectedSubtitle": "Solutions for better,",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INTRAORAL IMAGING / INTRAORAL SENSOR",
+   "detectedSubtitle": "Xios AE",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 27,
+   "column": "right",
+   "block": 2,
+   "detectedName": "NEW",
+   "detectedSubtitle": "Dentsply Sirona‘s new Advanced Exposure technology offers you the extra security you",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 28,
+   "column": "left",
+   "block": 1,
+   "detectedName": "54 IMAGING IMAGING 55",
+   "detectedSubtitle": "Sensor sizes USB 3 – Secure data transfer",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INTRAORAL IMAGING / INTRAORAL X-RAY UNIT",
+   "detectedSubtitle": "Heliodent Plus",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 29,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMAGING 57",
+   "detectedSubtitle": "Available in 4",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMAGING SOFTWARE / IMAGING PROCESSING SOFTWARE",
+   "detectedSubtitle": "Sidexis 4",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 30,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMAGING 59",
+   "detectedSubtitle": "Sidexis 4 Compare function Sidexis 4 Lightbox function",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMAGING SOFTWARE / INTEGRATED IMPLANTOLOGY",
+   "detectedSubtitle": "SICAT Implant",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "left",
+   "block": 2,
+   "detectedName": "NEW:",
+   "detectedSubtitle": "To allow greater",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMAGING SOFTWARE / SLEEP APNEA TREATMENT",
+   "detectedSubtitle": "SICAT Air",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "right",
+   "block": 2,
+   "detectedName": "IMAGING SOFTWARE / TMJD TREATMENT",
+   "detectedSubtitle": "SICAT Function",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 31,
+   "column": "right",
+   "block": 3,
+   "detectedName": "6455674 SICAT JMT+",
+   "detectedSubtitle": "JMT+ (JMT = Jaw Motion Tracker)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 32,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMAGING SOFTWARE / INTEGRATED IMPLANTOLOGY",
+   "detectedSubtitle": "SICAT Endo",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 32,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMAGING 63",
+   "detectedSubtitle": "SICAT Endo includes the SICAT",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 33,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMAGING CONSUMABLES / RADIOGRAPHY HOLDERS - DISPOSABLE",
+   "detectedSubtitle": "Uni-Grip®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 33,
+   "column": "left",
+   "block": 2,
+   "detectedName": "IMAGING CONSUMABLES / RADIOGRAPHY HOLDERS - DISPOSABLE",
+   "detectedSubtitle": "Uni-GripAR®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 33,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMAGING CONSUMABLES / RADIOGRAPHY HOLDERS - AUTOCLAVABLE",
+   "detectedSubtitle": "XCP-DS Fit® Universal Digital",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMAGING CONSUMABLES / RADIOGRAPHY HOLDERS - AUTOCLAVABLE",
+   "detectedSubtitle": "XCP® Extension Cone",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 34,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMAGING CONSUMABLES / RADIOGRAPHY HOLDERS - AUTOCLAVABLE",
+   "detectedSubtitle": "XCP-ORA® One Ring & Arm",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMAGING CONSUMABLES / RADIOGRAPHY HOLDERS - AUTOCLAVABLE",
+   "detectedSubtitle": "Snap-A-Ray® DS Universal",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "left",
+   "block": 2,
+   "detectedName": "IMAGING CONSUMABLES / RADIOGRAPHY HOLDERS - AUTOCLAVABLE",
+   "detectedSubtitle": "Snap-A-Ray® Xtra Film &",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMAGING CONSUMABLES / RADIOGRAPHY HOLDERS - AUTOCLAVABLE",
+   "detectedSubtitle": "Eezee-Grip® Universal Digital",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "right",
+   "block": 2,
+   "detectedName": "IMAGING CONSUMABLES / RADIOGRAPHY HOLDERS - AUTOCLAVABLE",
+   "detectedSubtitle": "Rinn® Flip-Ray® PA – Periapical",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 35,
+   "column": "right",
+   "block": 3,
+   "detectedName": "IMAGING CONSUMABLES / RADIOGRAPHY HOLDERS - AUTOCLAVABLE",
+   "detectedSubtitle": "Rinn® Flip-Ray® BW - Bitewing",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 36,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMAGING CONSUMABLES / RADIOGRAPHY HOLDERS - AUTOCLAVABLE",
+   "detectedSubtitle": "EndoRay® II Film Holder",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 36,
+   "column": "left",
+   "block": 2,
+   "detectedName": "IMAGING CONSUMABLES / DISPOSABLES FOR DIGITAL SENSORS",
+   "detectedSubtitle": "Rinn® Universal Disposable",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 36,
+   "column": "left",
+   "block": 3,
+   "detectedName": "IMAGING CONSUMABLES / DISPOSABLES FOR FILM/PSP",
+   "detectedSubtitle": "Disposable XCP® Biteblock",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 37,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMAGING CONSUMABLES / RADIATION PROTECTION",
+   "detectedSubtitle": "Rinn® Universal Collimator",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 37,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Xios AE",
+   "detectedSubtitle": "Xios AE",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 37,
+   "column": "right",
+   "block": 2,
+   "detectedName": "NEW",
+   "detectedSubtitle": "Xios AE",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 38,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMPLANTS 75",
+   "detectedSubtitle": "Implant",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 39,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMPLANTS / IMPLANT SYSTEMS",
+   "detectedSubtitle": "Astra Tech Implant System® EV",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 39,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INNOVATION",
+   "detectedSubtitle": "3.0 3.6 4.2",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 40,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMPLANTS / GUIDED SURGERY",
+   "detectedSubtitle": "Xive®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 40,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMPLANTS 79",
+   "detectedSubtitle": "Surgical flexibility with Xive®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 41,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMPLANTS / IMPLANT SYSTEMS",
+   "detectedSubtitle": "Ankylos®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 41,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMPLANTS 81",
+   "detectedSubtitle": "Progressive thread",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 42,
+   "column": "left",
+   "block": 1,
+   "detectedName": "82 INSTRUMENTS/TABLE TOP",
+   "detectedSubtitle": "Regardless of whether",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 42,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INSTRUMENTS/TABLE TOP 83",
+   "detectedSubtitle": "you cover the entire",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 43,
+   "column": "left",
+   "block": 1,
+   "detectedName": "84 INSTRUMENTS/TABLE TOP",
+   "detectedSubtitle": "Contents",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 43,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INSTRUMENTS/TABLE TOP 85",
+   "detectedSubtitle": "Turbines",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 43,
+   "column": "right",
+   "block": 2,
+   "detectedName": "INSTRUMENTS / PREMIUM CLASS TURBINES",
+   "detectedSubtitle": "T1 Turbines",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 44,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / COMFORT CLASS TURBINES",
+   "detectedSubtitle": "T2 Turbines",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 44,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / ECONOMY CLASS TURBINES",
+   "detectedSubtitle": "T3 Turbines - Fixed",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 45,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / ECONOMY CLASS TURBINES",
+   "detectedSubtitle": "T3 Turbines - Quick Coupling",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 45,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / BASIC CLASS TURBINES",
+   "detectedSubtitle": "T4 Turbines",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 45,
+   "column": "right",
+   "block": 2,
+   "detectedName": "INSTRUMENTS / TURBINE ACCESSORIES",
+   "detectedSubtitle": "Turbine Accessories",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 46,
+   "column": "left",
+   "block": 1,
+   "detectedName": "90 INSTRUMENTS/TABLE TOP",
+   "detectedSubtitle": "Straight and contra-angle",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 46,
+   "column": "left",
+   "block": 2,
+   "detectedName": "INSTRUMENTS / STRAIGHT AND CONTRA-ANGLE HANDPIECES",
+   "detectedSubtitle": "T1 Classic",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 46,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / STRAIGHT AND CONTRA-ANGLE HANDPIECES",
+   "detectedSubtitle": "T1 Line",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 47,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / STRAIGHT AND CONTRA-ANGLE HANDPIECES",
+   "detectedSubtitle": "T2 Line",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 47,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / STRAIGHT AND CONTRA-ANGLE HANDPIECES",
+   "detectedSubtitle": "T3 Line",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 48,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / STRAIGHT AND CONTRA-ANGLE HANDPIECES",
+   "detectedSubtitle": "T4 Line",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 48,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / STRAIGHT AND CONTRA-ANGLE HANDPIECES",
+   "detectedSubtitle": "Implant 20:1",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 49,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / ENDO MOTOR AND CONTRA-ANGLE HANDPIECE",
+   "detectedSubtitle": "Endo 6:1",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 49,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / ENDO MOTOR AND CONTRA-ANGLE HANDPIECE",
+   "detectedSubtitle": "SiroNiTi Apex/SiroNiTi Air Plus Apex",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 50,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INSTRUMENTS /",
+   "detectedSubtitle": "SiroSonic L and SiroSonic TL",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 50,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ULTRASONIC SCALER AND TIPS",
+   "detectedSubtitle": "perform sensitive",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 51,
+   "column": "left",
+   "block": 1,
+   "detectedName": "100 INSTRUMENTS/TABLE TOP",
+   "detectedSubtitle": "Matching tips for Scaling:",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 51,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INSTRUMENTS/TABLE TOP 101",
+   "detectedSubtitle": "Matching tips for Filling Therapy:",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 52,
+   "column": "left",
+   "block": 1,
+   "detectedName": "102 INSTRUMENTS/TABLE TOP",
+   "detectedSubtitle": "Motors",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 52,
+   "column": "left",
+   "block": 2,
+   "detectedName": "INSTRUMENTS / MOTORS AND SYRINGES",
+   "detectedSubtitle": "SL and SL ISO Motor",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 52,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / MOTORS AND SYRINGES",
+   "detectedSubtitle": "BL/BL E and BL ISO C/E",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 53,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INSTRUMENTS / MOTORS AND SYRINGES",
+   "detectedSubtitle": "Sprayvit",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 53,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Instrument reprocessing is of utmost",
+   "detectedSubtitle": "Solutions for better,",
+   "specs": [],
+   "packaging": "DAC Universal cleaning, lubrication and disinfection or sterilisation Dentsply and Sirona have joined forces to become the world’s largest provider of professional dental solutions. Our trusted brands have empow- ered dental professionals to provide better, safer and faster care in all fields",
+   "mapped": false
+  },
+  {
+   "page": 54,
+   "column": "left",
+   "block": 1,
+   "detectedName": "LASER / DIODE LASER",
+   "detectedSubtitle": "Laser",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 54,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INSTRUMENTS/TABLE TOP 107",
+   "detectedSubtitle": "Other properties",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 55,
+   "column": "left",
+   "block": 1,
+   "detectedName": "LASER / DIODE LASER",
+   "detectedSubtitle": "SiroLaser Advance Plus",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 55,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INSTRUMENTS/TABLE TOP 109",
+   "detectedSubtitle": "Solutions for better,",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 56,
+   "column": "left",
+   "block": 1,
+   "detectedName": "110",
+   "detectedSubtitle": "CONTROL SYSTEMS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 56,
+   "column": "right",
+   "block": 1,
+   "detectedName": "111",
+   "detectedSubtitle": "CONTROL SYSTEMS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 57,
+   "column": "left",
+   "block": 1,
+   "detectedName": "112",
+   "detectedSubtitle": "CONTROL SYSTEMS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 57,
+   "column": "left",
+   "block": 2,
+   "detectedName": "HYGIENE / COMBINATION AUTOCLAVES",
+   "detectedSubtitle": "DAC Universal S",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 57,
+   "column": "right",
+   "block": 1,
+   "detectedName": "113",
+   "detectedSubtitle": "CONTROL SYSTEMS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 58,
+   "column": "left",
+   "block": 1,
+   "detectedName": "114",
+   "detectedSubtitle": "CONTROL SYSTEMS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 58,
+   "column": "left",
+   "block": 2,
+   "detectedName": "HYGIENE / CLASS B AUTOCLAVES",
+   "detectedSubtitle": "DAC Premium",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 58,
+   "column": "right",
+   "block": 1,
+   "detectedName": "115",
+   "detectedSubtitle": "CONTROL SYSTEMS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 58,
+   "column": "right",
+   "block": 2,
+   "detectedName": "HYGIENE / CLASS B AUTOCLAVES",
+   "detectedSubtitle": "DAC Professional",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 59,
+   "column": "left",
+   "block": 1,
+   "detectedName": "116",
+   "detectedSubtitle": "CONTROL SYSTEMS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 59,
+   "column": "left",
+   "block": 2,
+   "detectedName": "HYGIENE / WATER TREATMENT SYSTEMS",
+   "detectedSubtitle": "NitraDem Direct Connect",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 59,
+   "column": "right",
+   "block": 1,
+   "detectedName": "117",
+   "detectedSubtitle": "CONTROL SYSTEMS",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 59,
+   "column": "right",
+   "block": 2,
+   "detectedName": "HYGIENE / SEALING DEVICES",
+   "detectedSubtitle": "SiroSeal Premium",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 60,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INFECTION",
+   "detectedSubtitle": "118",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 60,
+   "column": "left",
+   "block": 2,
+   "detectedName": "HYGIENE / PRINTER",
+   "detectedSubtitle": "MELAprint 44",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 60,
+   "column": "right",
+   "block": 1,
+   "detectedName": "DAC Universal",
+   "detectedSubtitle": "Hazards turned harmless.",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 61,
+   "column": "left",
+   "block": 1,
+   "detectedName": "120 PREVENTIVE",
+   "detectedSubtitle": "Preventive Dental Care Matters",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 61,
+   "column": "right",
+   "block": 1,
+   "detectedName": "3. Scaling",
+   "detectedSubtitle": "Cavitron® 300",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 62,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INFECTION CONTROL / AIR/WATER SYRINGE PRODUCTS",
+   "detectedSubtitle": "Contents",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 63,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INFECTION CONTROL / AIR/WATER SYRINGE PRODUCTS",
+   "detectedSubtitle": "FASTips®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 63,
+   "column": "left",
+   "block": 2,
+   "detectedName": "INFECTION CONTROL / FACE MASKS",
+   "detectedSubtitle": "Com-Fit®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 63,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INFECTION CONTROL / BARRIER PROTECTION",
+   "detectedSubtitle": "Disposa-Shield®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 64,
+   "column": "left",
+   "block": 1,
+   "detectedName": "INFECTION CONTROL / STERILISATION POUCHES",
+   "detectedSubtitle": "Assure Plus®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 64,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INFECTION CONTROL / EVACUATION SYSTEM",
+   "detectedSubtitle": "Purevac® HVE",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 65,
+   "column": "left",
+   "block": 1,
+   "detectedName": "SCALING / ULTRASONIC SCALING EQUIPMENT",
+   "detectedSubtitle": "Cavitron® Table-Top Systems",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 65,
+   "column": "right",
+   "block": 1,
+   "detectedName": "SCALING / ULTRASONIC SCALER SYSTEM",
+   "detectedSubtitle": "Cavitron® 300",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 66,
+   "column": "left",
+   "block": 1,
+   "detectedName": "SCALING / ULTRASONIC SCALER AND AIR POLISHING SYSTEM",
+   "detectedSubtitle": "Cavitron® Jet Plus™ with Tap-",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 66,
+   "column": "right",
+   "block": 1,
+   "detectedName": "SCALING / ULTRASONIC SCALER SYSTEM",
+   "detectedSubtitle": "Cavitron® Plus™ with",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 67,
+   "column": "left",
+   "block": 1,
+   "detectedName": "SCALING / ULTRASONIC SCALER SYSTEM",
+   "detectedSubtitle": "Cavitron® Select™ SPS™",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 67,
+   "column": "right",
+   "block": 1,
+   "detectedName": "SCALING / AIR POLISHING SYSTEM",
+   "detectedSubtitle": "Cavitron® Prophy-Jet®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 67,
+   "column": "right",
+   "block": 2,
+   "detectedName": "SCALING / DISPENSING SYSTEM",
+   "detectedSubtitle": "Cavitron® DualSelect®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 68,
+   "column": "left",
+   "block": 1,
+   "detectedName": "SCALING / DETACHABLE STERILISABLE HANDPIECES",
+   "detectedSubtitle": "Cavitron® Steri-Mate® 360°",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 68,
+   "column": "left",
+   "block": 2,
+   "detectedName": "SCALING / DETACHABLE STERILISABLE HANDPIECES",
+   "detectedSubtitle": "Cavitron® Steri-Mate®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 68,
+   "column": "left",
+   "block": 3,
+   "detectedName": "SCALING / DETACHABLE STERILISABLE HANDPIECES",
+   "detectedSubtitle": "Cavitron® Jet-Mate®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 68,
+   "column": "right",
+   "block": 1,
+   "detectedName": "SCALING / ULTRASONIC SCALING INSERTS",
+   "detectedSubtitle": "Cavitron® Ultrasonic Inserts",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 69,
+   "column": "left",
+   "block": 1,
+   "detectedName": "SCALING / ULTRASONIC SCALING INSERTS",
+   "detectedSubtitle": "Cavitron® Ultrasonic Inserts",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 69,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Say Hello",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 70,
+   "column": "left",
+   "block": 1,
+   "detectedName": "POLISHING / PROPHYLAXIS PASTES",
+   "detectedSubtitle": "Nupro® Prophylaxis Pastes",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 70,
+   "column": "right",
+   "block": 1,
+   "detectedName": "POLISHING / POLISHING ACCESSORIES",
+   "detectedSubtitle": "Disposable Prophy",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 70,
+   "column": "right",
+   "block": 2,
+   "detectedName": "TREATMENTS / FLUORIDES AND DESENSITIZERS",
+   "detectedSubtitle": "Nupro® Fluorides Oral",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 71,
+   "column": "left",
+   "block": 1,
+   "detectedName": "TREATMENTS / SEALANT",
+   "detectedSubtitle": "Delton®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 71,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Promoting better, safer, faster",
+   "detectedSubtitle": "*Data on file. dental procedures",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 72,
+   "column": "left",
+   "block": 1,
+   "detectedName": "142 ENDODONTICS ENDODONTICS 143",
+   "detectedSubtitle": "The Complete Endodontic",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 73,
+   "column": "left",
+   "block": 1,
+   "detectedName": "DIAGNOSIS AND TREATMENT PLANNING /",
+   "detectedSubtitle": "Contents",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 73,
+   "column": "right",
+   "block": 1,
+   "detectedName": "APEX LOCATOR",
+   "detectedSubtitle": "Accessories",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 74,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING /",
+   "detectedSubtitle": "Start-X®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 74,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ULTRASONIC TIPS",
+   "detectedSubtitle": "Start-X® Tip Satalec/EMS Trial Kits",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 75,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING /",
+   "detectedSubtitle": "Access Burs",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 75,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ACCESS BURS",
+   "detectedSubtitle": "Cavity Burs (Carbide)",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 76,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING",
+   "detectedSubtitle": "Access Burs",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 76,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / ACCESS BURS",
+   "detectedSubtitle": "Midwest® Burs and Handpieces",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 76,
+   "column": "right",
+   "block": 2,
+   "detectedName": "CAVITY ACCESS AND SHAPING",
+   "detectedSubtitle": "Instruments",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 77,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / MANUAL FILES",
+   "detectedSubtitle": "ReadySteel®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 77,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ReadySteel® K-Files – 18mm",
+   "detectedSubtitle": "Sold in a sterile blister of 6 files",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 78,
+   "column": "left",
+   "block": 1,
+   "detectedName": "154 ENDODONTICS",
+   "detectedSubtitle": "Hedstroem Files offer effective cutting efficiency. Greater",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 78,
+   "column": "right",
+   "block": 1,
+   "detectedName": "C+ Files facilitate penetration in calcified",
+   "detectedSubtitle": "canals vs K-Files: Thanks to their specific file",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 79,
+   "column": "left",
+   "block": 1,
+   "detectedName": "156 ENDODONTICS",
+   "detectedSubtitle": "ReadySteel® K-Reamer Files – 28mm ReadySteel® K-Reamer Files – 31mm",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 79,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ReadySteel® K-Flexofiles – 25mm",
+   "detectedSubtitle": "Sold in a sterile blister of 6 files",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 80,
+   "column": "left",
+   "block": 1,
+   "detectedName": "158 ENDODONTICS",
+   "detectedSubtitle": "ReadySteel® Gold Medium Flexofiles – 21mm",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 80,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ReadySteel® Senseus Flexoreamer Files – 31mm",
+   "detectedSubtitle": "Sold in a sterile blister of 6 files",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 81,
+   "column": "left",
+   "block": 1,
+   "detectedName": "160 ENDODONTICS",
+   "detectedSubtitle": "ReadySteel® Senseus Hedstorem Files – 25mm",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 81,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / ROOT CANAL CONDITIONER",
+   "detectedSubtitle": "Glyde™",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 82,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / MANUAL FILES",
+   "detectedSubtitle": "M-Access®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 82,
+   "column": "right",
+   "block": 1,
+   "detectedName": "M-Access® K-Files – 31mm",
+   "detectedSubtitle": "Sold in packs of 6 M-Access® Hedstorem Files – 21mm",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 83,
+   "column": "left",
+   "block": 1,
+   "detectedName": "164 ENDODONTICS",
+   "detectedSubtitle": "M-Access® K-Reamer Files – 21mm M-Access® K-Reamer Files – 25mm",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 83,
+   "column": "left",
+   "block": 2,
+   "detectedName": "BNCMAFL618015 015 BNCMAFL631015 015",
+   "detectedSubtitle": "BNCMAFL618020 020 BNCMAFL631020 020",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 83,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / GLIDE PATH",
+   "detectedSubtitle": "ProGlider®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 83,
+   "column": "right",
+   "block": 2,
+   "detectedName": "CAVITY ACCESS AND SHAPING / GLIDE PATH",
+   "detectedSubtitle": "PathFile®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 84,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / GLIDE PATH",
+   "detectedSubtitle": "TruNatomy™ Glider",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 84,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / GLIDE PATH",
+   "detectedSubtitle": "WaveOne® Gold Glider",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 85,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / SHAPING – HANDFILES",
+   "detectedSubtitle": "ProTaper®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 85,
+   "column": "left",
+   "block": 2,
+   "detectedName": "CAVITY ACCESS AND SHAPING / SHAPING – HANDFILES",
+   "detectedSubtitle": "Spiro® Colorinox",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 85,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / SHAPING – ROTARY",
+   "detectedSubtitle": "TruNatomy™",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 86,
+   "column": "left",
+   "block": 1,
+   "detectedName": "e time that can be used for s. thermal treatment process.",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 86,
+   "column": "right",
+   "block": 1,
+   "detectedName": "®",
+   "detectedSubtitle": "ProTaper Next :",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 87,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / SHAPING – ROTARY",
+   "detectedSubtitle": "ProTaper Gold®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 87,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / SHAPING – ROTARY",
+   "detectedSubtitle": "ProFile®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 88,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / SHAPING – ROTARY",
+   "detectedSubtitle": "WaveOne® Gold",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 88,
+   "column": "right",
+   "block": 1,
+   "detectedName": "‘I want files I can count on, and",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 89,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / RETREATMENT – ROTARY CAVITY ACCESS AND SHAPING /",
+   "detectedSubtitle": "ProTaper® X-Smart IQ®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 89,
+   "column": "right",
+   "block": 1,
+   "detectedName": "MOTORS",
+   "detectedSubtitle": "X-Smart IQ® ProTaper Gold® Starter Kit",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 90,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / MOTORS",
+   "detectedSubtitle": "X-Smart® Plus",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 90,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAVITY ACCESS AND SHAPING / ACCESSORIES",
+   "detectedSubtitle": "Accessories",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 91,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IRRIGATION AND OBTURATION / IRRIGATION",
+   "detectedSubtitle": "Endoactivator®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 91,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IRRIGATION AND OBTURATION / ENDODONTIC IRRIGATION NEEDLES",
+   "detectedSubtitle": "ProRinse®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 91,
+   "column": "right",
+   "block": 2,
+   "detectedName": "IRRIGATION AND OBTURATION / ENDODONTIC IRRIGATION NEEDLES",
+   "detectedSubtitle": "Irrigation Needle",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 91,
+   "column": "right",
+   "block": 3,
+   "detectedName": "BNSTNIRD2230G",
+   "detectedSubtitle": "Irrigation Needle 30 Gauge x40",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 92,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IRRIGATION AND OBTURATION / SEALER",
+   "detectedSubtitle": "AH Plus®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 92,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IRRIGATION AND OBTURATION / HOT AND COLD OBTURATION",
+   "detectedSubtitle": "Paper Points",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 93,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IRRIGATION AND OBTURATION / COLD OBTURATION",
+   "detectedSubtitle": "Conform Fit™ Gutta-Percha",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 93,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Gutta-Percha Auxiliary Points Gutta-Percha Points Pink",
+   "detectedSubtitle": "Sold in boxes of 120 or 60 Sold in boxes of 120 or 60, Length 29mm",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 94,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IRRIGATION AND OBTURATION / HOT OBTURATION",
+   "detectedSubtitle": "GuttaCore®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 94,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Durable, cordless",
+   "detectedSubtitle": "performance",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 95,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IRRIGATION AND OBTURATION / HOT OBTURATION",
+   "detectedSubtitle": "Thermafil®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 95,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IRRIGATION AND OBTURATION / HOT OBTURATION",
+   "detectedSubtitle": "Thermaprep® 2",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 96,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IRRIGATION AND OBTURATION / HOT OBTURATION",
+   "detectedSubtitle": "Gutta-Smart®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 96,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IRRIGATION AND OBTURATION / INSTRUMENTS",
+   "detectedSubtitle": "Obturation Accessories",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 97,
+   "column": "left",
+   "block": 1,
+   "detectedName": "UNICLIP",
+   "detectedSubtitle": "Drills and posts with easy item identification",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 97,
+   "column": "left",
+   "block": 2,
+   "detectedName": "MOOSER",
+   "detectedSubtitle": "Plastic burn out posts",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 97,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PINS AND POSTS",
+   "detectedSubtitle": "Radix Anker®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 98,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PINS AND POSTS",
+   "detectedSubtitle": "EasyPost™",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 98,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PINS AND POSTS",
+   "detectedSubtitle": "X-Post®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 98,
+   "column": "left",
+   "block": 3,
+   "detectedName": "SURGICAL",
+   "detectedSubtitle": "ProRoot® MTA",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 98,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Our Endo expertise",
+   "detectedSubtitle": "comes from our historical",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 99,
+   "column": "left",
+   "block": 1,
+   "detectedName": "196 RESTORATIVES",
+   "detectedSubtitle": "Solutions for Restorative",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 99,
+   "column": "right",
+   "block": 1,
+   "detectedName": "RESTORATIVES 197",
+   "detectedSubtitle": "4. Capping,",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 100,
+   "column": "left",
+   "block": 1,
+   "detectedName": "198 RESTORATIVES",
+   "detectedSubtitle": "Contents",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 100,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CORE BUILD-UP / DUAL-CURE MATERIAL AND CEMENT",
+   "detectedSubtitle": "Core-X® Flow",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 101,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CORE & POST SOLUTIONS",
+   "detectedSubtitle": "Core&Post Solution",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 102,
+   "column": "left",
+   "block": 1,
+   "detectedName": "202 RESTORATIVES",
+   "detectedSubtitle": "Introductory Kits",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 102,
+   "column": "right",
+   "block": 1,
+   "detectedName": "NEW:",
+   "detectedSubtitle": "Give the new",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 102,
+   "column": "right",
+   "block": 2,
+   "detectedName": "ACCESSORIES",
+   "detectedSubtitle": "Duomix II",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 103,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMPRESSION MATERIALS / SILICONE",
+   "detectedSubtitle": "Aquasil® Putty",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 103,
+   "column": "left",
+   "block": 2,
+   "detectedName": "IMPRESSION MATERIALS / BITE REGISTRATION",
+   "detectedSubtitle": "Aquasil® Bite",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 103,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMPRESSION MATERIALS / VINYL POLYSILOXANE BITE REGISTRATION",
+   "detectedSubtitle": "Regisil®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 104,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMPRESSION MATERIALS / TRAY ADHESIVES",
+   "detectedSubtitle": "Fix Adhesive & Solvent",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 104,
+   "column": "left",
+   "block": 2,
+   "detectedName": "IMPRESSION MATERIALS / ALGINATE",
+   "detectedSubtitle": "Blueprint® 20+",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 104,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Throw away",
+   "detectedSubtitle": "Throw away",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 104,
+   "column": "right",
+   "block": 2,
+   "detectedName": "NEW!",
+   "detectedSubtitle": "Palodent® 360",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 105,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PROVISIONAL RESTORATION / TEMPORARY CROWN & BRIDGE MATERIAL",
+   "detectedSubtitle": "Integrity® Multi-Cure",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 105,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PROVISIONAL RESTORATION / TEMPORARY CEMENT",
+   "detectedSubtitle": "Integrity® TempGrip®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 106,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PROVISIONAL RESTORATION / TEMPORARY CEMENT",
+   "detectedSubtitle": "Kalzinol",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 106,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PROVISIONAL RESTORATION / TEMPORARY LINER",
+   "detectedSubtitle": "Visco-gel",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 106,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PERMANENT CEMENTS / ADHESIVE RESIN CEMENT",
+   "detectedSubtitle": "Calibra® Ceram",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 107,
+   "column": "left",
+   "block": 1,
+   "detectedName": "PERMANENT CEMENTS / AESTHETIC RESIN CEMENT",
+   "detectedSubtitle": "Calibra® Veneer",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 107,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PERMANENT CEMENTS / SELF-ADHESIVE RESIN CEMENT",
+   "detectedSubtitle": "Calibra® Universal",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 107,
+   "column": "right",
+   "block": 1,
+   "detectedName": "PERMANENT CEMENTS / BIOCERAMIC LUTING CEMENT",
+   "detectedSubtitle": "Calibra® Bio",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 108,
+   "column": "left",
+   "block": 1,
+   "detectedName": "214 RESTORATIVES",
+   "detectedSubtitle": "c",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 108,
+   "column": "left",
+   "block": 2,
+   "detectedName": "DENTAL PROFESSIONALS’ PRIMARY CONCERNS WHEN PERFORMING POSTERIOR RESTORATIONS",
+   "detectedSubtitle": "High compressive strength for effective cementation A water mix polycarboxylate cement powder",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 108,
+   "column": "left",
+   "block": 3,
+   "detectedName": "PERMANENT CEMENTS / ZINC PHOSPHATE CEMENT",
+   "detectedSubtitle": "c CLINICAL LONGEVITY",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 108,
+   "column": "left",
+   "block": 4,
+   "detectedName": "ESTHETICS",
+   "detectedSubtitle": "c",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 108,
+   "column": "right",
+   "block": 1,
+   "detectedName": "POLYCARBOXYLATE CEMENT",
+   "detectedSubtitle": "1",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 108,
+   "column": "right",
+   "block": 2,
+   "detectedName": "MARGINAL INTEGRITY",
+   "detectedSubtitle": "ADAPTION",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 109,
+   "column": "left",
+   "block": 1,
+   "detectedName": "216 RESTORATIVES",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 109,
+   "column": "left",
+   "block": 2,
+   "detectedName": "MATRIX SYSTEMS / SECTIONAL MATRIX SYSTEM",
+   "detectedSubtitle": "373 UAE Direct Handbook FINAL - Dec 17 FINAL.qxp_Layout 1 02/12/2017 07:20 Page 3",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 109,
+   "column": "right",
+   "block": 1,
+   "detectedName": "RESTORATIVES 217",
+   "detectedSubtitle": "Palodent® V3 Starter Kit",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 110,
+   "column": "left",
+   "block": 1,
+   "detectedName": "MATRIX SYSTEMS / CIRCUMFERENTIAL MATRIX SYSTEM",
+   "detectedSubtitle": "Palodent® 360",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 110,
+   "column": "left",
+   "block": 2,
+   "detectedName": "MATRIX SYSTEMS / CIRCUMFERENTIAL MATRIX SYSTEM",
+   "detectedSubtitle": "AutoMatrix®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 110,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ADHESIVES / UNIVERSAL ADHESIVE",
+   "detectedSubtitle": "Prime&Bond universal™",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 111,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ADHESIVES / ETCH&RINSE ADHESIVE",
+   "detectedSubtitle": "Prime&Bond® one Etch&Rinse",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 111,
+   "column": "right",
+   "block": 1,
+   "detectedName": "ADHESIVES / SELF CURE ACTIVATOR",
+   "detectedSubtitle": "Self Cure Activator",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 111,
+   "column": "right",
+   "block": 2,
+   "detectedName": "ADHESIVES / CONDITIONER",
+   "detectedSubtitle": "DeTrey® Conditioner 36",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 112,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ADHESIVES / ACCESSORIES",
+   "detectedSubtitle": "Applicator Tips",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 112,
+   "column": "left",
+   "block": 2,
+   "detectedName": "ADHESIVES / ACCESSORIES",
+   "detectedSubtitle": "CliXdish™",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 112,
+   "column": "left",
+   "block": 3,
+   "detectedName": "FILLING MATERIALS / APPLICATION ACCESSORIES",
+   "detectedSubtitle": "Compules® Tips Gun",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 112,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CURING LIGHTS / MODULAR LED CURING LIGHT",
+   "detectedSubtitle": "SmartLite® Pro",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 113,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FILLING MATERIALS / BULK-FILL FLOWABLE",
+   "detectedSubtitle": "SDR® Plus",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 113,
+   "column": "right",
+   "block": 1,
+   "detectedName": "FILLING MATERIALS / UNIVERSAL COMPOSITE RESTORATIVE",
+   "detectedSubtitle": "Neo Spectra™ ST",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 114,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FILLING MATERIALS / UNIVERSAL COMPOSITE RESTORATIVE",
+   "detectedSubtitle": "Neo Spectra™ ST Effects",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 114,
+   "column": "left",
+   "block": 2,
+   "detectedName": "FILLING MATERIALS / FLOWABLE COMPOSITE RESTORATIVE",
+   "detectedSubtitle": "Neo Spectra™ ST flow",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 114,
+   "column": "right",
+   "block": 1,
+   "detectedName": "FILLING MATERIALS / UNIVERSAL COMPOSITE",
+   "detectedSubtitle": "Spectrum®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 115,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FILLING MATERIALS / UNIVERSAL COMPOSITE",
+   "detectedSubtitle": "Esthet·X® HD",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 115,
+   "column": "right",
+   "block": 1,
+   "detectedName": "what progress looks like.",
+   "detectedSubtitle": "Once, maybe twice in a generation,",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 116,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FILLING MATERIALS / SELF-ADHESIVE COMPOSITE HYBRID",
+   "detectedSubtitle": "Surefil one™",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 116,
+   "column": "right",
+   "block": 1,
+   "detectedName": "FILLING MATERIALS / POSTERIOR COMPOSITE",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 116,
+   "column": "right",
+   "block": 2,
+   "detectedName": "FILLING MATERIALS / COMPOMER",
+   "detectedSubtitle": "Dyract® XP",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 117,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FILLING MATERIALS / CLASSIC GLASS IONOMER",
+   "detectedSubtitle": "ChemFil® Rock",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 117,
+   "column": "left",
+   "block": 2,
+   "detectedName": "FILLING MATERIALS / CLASSIC GLASS IONOMER",
+   "detectedSubtitle": "ChemFil® Superior",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 117,
+   "column": "right",
+   "block": 1,
+   "detectedName": "FINISHING AND POLISHING / FINISHING SYSTEM",
+   "detectedSubtitle": "Enhance®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 118,
+   "column": "left",
+   "block": 1,
+   "detectedName": "FINISHING AND POLISHING / POLISHING SYSTEM",
+   "detectedSubtitle": "Enhance® PoGo®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 118,
+   "column": "left",
+   "block": 2,
+   "detectedName": "FINISHING AND POLISHING / COMPOSITE POLISHING PASTE",
+   "detectedSubtitle": "Prisma® Gloss™",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 118,
+   "column": "right",
+   "block": 1,
+   "detectedName": "LINERS / CALCIUM HYDROXIDE LINER",
+   "detectedSubtitle": "Dycal®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 118,
+   "column": "right",
+   "block": 2,
+   "detectedName": "IRM®",
+   "detectedSubtitle": "Designed to be temporary",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 119,
+   "column": "left",
+   "block": 1,
+   "detectedName": "AMALGAMS / DISPERSED PHASE AMALGAMS",
+   "detectedSubtitle": "Dispersalloy®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 119,
+   "column": "left",
+   "block": 2,
+   "detectedName": "AMALGAMS / SPHERICAL AMALGAMS",
+   "detectedSubtitle": "Megalloy® EZ",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 119,
+   "column": "left",
+   "block": 3,
+   "detectedName": "AMALGAMS / ACCESSORY",
+   "detectedSubtitle": "ProMix™ 2",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 119,
+   "column": "right",
+   "block": 1,
+   "detectedName": "SO GOOD.",
+   "detectedSubtitle": "®",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 120,
+   "column": "left",
+   "block": 1,
+   "detectedName": "238 CAD/CAM CAD/CAM 239",
+   "detectedSubtitle": "The future of dentistry is digital. The demand for",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 121,
+   "column": "left",
+   "block": 1,
+   "detectedName": "240 CAD/CAM",
+   "detectedSubtitle": "Contents",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 121,
+   "column": "left",
+   "block": 2,
+   "detectedName": "CEREC",
+   "detectedSubtitle": "Primescan 244",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 121,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAD/CAM 241",
+   "detectedSubtitle": "CAD/CAM for the",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 122,
+   "column": "left",
+   "block": 1,
+   "detectedName": "242 CAD/CAM",
+   "detectedSubtitle": "Two thirds 50% of Two thirds 95% Every 5",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 122,
+   "column": "right",
+   "block": 1,
+   "detectedName": "> 250",
+   "detectedSubtitle": "scientific",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 123,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CEREC / INTRAORAL SCANNER",
+   "detectedSubtitle": "Primescan",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 123,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAD/CAM 245",
+   "detectedSubtitle": "Accessories for CEREC Primescan AC, Primescan AC",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 124,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CEREC / INTRAORAL SCANNER",
+   "detectedSubtitle": "Omnicam",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 124,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CEREC / INTRAORAL SCANNER",
+   "detectedSubtitle": "Omnicam AC",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 125,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CEREC / INTERNET SOFTWARE AND PORTAL",
+   "detectedSubtitle": "Connect Case Center",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 125,
+   "column": "left",
+   "block": 2,
+   "detectedName": "PRACTICE",
+   "detectedSubtitle": "Scan Check",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 125,
+   "column": "left",
+   "block": 3,
+   "detectedName": "CONNECT",
+   "detectedSubtitle": "CASE",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 125,
+   "column": "left",
+   "block": 4,
+   "detectedName": "LABORATORY",
+   "detectedSubtitle": "Design with Export to another",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 125,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CEREC / SOFTWARE",
+   "detectedSubtitle": "CEREC Software",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 126,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CEREC / CEREC MILLING AND GRINDING UNITS",
+   "detectedSubtitle": "CEREC Primemill",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 126,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAD/CAM 251",
+   "detectedSubtitle": "CEREC Primemill",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 127,
+   "column": "left",
+   "block": 1,
+   "detectedName": "252 CAD/CAM",
+   "detectedSubtitle": "CEREC Primemill CEREC MC XL Premium Package CEREC MC X",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 127,
+   "column": "left",
+   "block": 2,
+   "detectedName": "CEREC MC XL",
+   "detectedSubtitle": "Performance specifications CEREC Primemill CEREC MC X",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 127,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CEREC / SINTERING AND GLAZING",
+   "detectedSubtitle": "CEREC SpeedFire",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 128,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CEREC / MATERIAL",
+   "detectedSubtitle": "The integrated CEREC practice",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 128,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAD/CAM 255",
+   "detectedSubtitle": "1 Digital impression 2 Design",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 129,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CEREC / SOLUTIONS",
+   "detectedSubtitle": "CEREC Chairside Implantology",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 129,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAD/CAM 257",
+   "detectedSubtitle": "• Optimized clinical success and safety thanks to prosthetics-oriented implant",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 130,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CEREC / SOLUTIONS",
+   "detectedSubtitle": "From the practice to the lab",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 130,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAD/CAM 259",
+   "detectedSubtitle": "• Fast and accurate scans",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 131,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CEREC / SOLUTIONS",
+   "detectedSubtitle": "From the practice to specialized",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 131,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAD/CAM 261",
+   "detectedSubtitle": "• Rely on the safe, seamless workflows of guided",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 132,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CEREC / INTRAORAL SOFTWARE",
+   "detectedSubtitle": "Digital Intraoral Monitoring",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 132,
+   "column": "right",
+   "block": 1,
+   "detectedName": "HUB / DATA BACKUP SOLUTION",
+   "detectedSubtitle": "Playing it safe with Hub",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 133,
+   "column": "left",
+   "block": 1,
+   "detectedName": "SureSmile®",
+   "detectedSubtitle": "Coming soon",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 134,
+   "column": "left",
+   "block": 1,
+   "detectedName": "266 CAD/CAM CONSUMABLES CAD/CAM CONSUMABLES 267",
+   "detectedSubtitle": "All-ceramic restorations fabricated on Dentsply",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 135,
+   "column": "left",
+   "block": 1,
+   "detectedName": "268 CAD/CAM CONSUMABLES",
+   "detectedSubtitle": "Contents",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 135,
+   "column": "right",
+   "block": 1,
+   "detectedName": "BURS",
+   "detectedSubtitle": "Burs",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 136,
+   "column": "left",
+   "block": 1,
+   "detectedName": "270 196 CAD/CAM CONSUMABLES CAD/CAM CONSUMABLES",
+   "detectedSubtitle": "Burs for CEREC MC, MC X and MC XL and inLab MC XL Burs for CEREC MC, MC X and MC XL and inLab MC XL",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 136,
+   "column": "right",
+   "block": 1,
+   "detectedName": "Compatible Compatible",
+   "detectedSubtitle": "Side Side Milling Units",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 137,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BLOCKS / FELDSPAR CERAMICS",
+   "detectedSubtitle": "CEREC Blocs C",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 137,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAD/CAM CONSUMABLES 273",
+   "detectedSubtitle": "CEREC Blocs C PC Item Number Description Block Size Contents",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 138,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BLOCKS / ZIRCONIA-REINFORCED LITHIUM SILICATE (ZLS)",
+   "detectedSubtitle": "Celtra® Duo: Zirconia-Reinforced",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 138,
+   "column": "left",
+   "block": 2,
+   "detectedName": "ZLS ZLS LS LS",
+   "detectedSubtitle": "2 2",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 139,
+   "column": "left",
+   "block": 1,
+   "detectedName": "276 CAD/CAM CONSUMABLES",
+   "detectedSubtitle": "Celtra® Duo Starter Kit",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 139,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAD/CAM CONSUMABLES 277",
+   "detectedSubtitle": "Try me with…",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 140,
+   "column": "left",
+   "block": 1,
+   "detectedName": "CEREC CAD/CAM solutions for optimised",
+   "detectedSubtitle": "Solutions for better,",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 140,
+   "column": "right",
+   "block": 1,
+   "detectedName": "BLOCKS / ZIRCONIA OXIDE",
+   "detectedSubtitle": "CEREC Zirconia",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 141,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BLOCKS / ZIRCONIA OXIDE",
+   "detectedSubtitle": "CEREC Zirconia meso",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 141,
+   "column": "left",
+   "block": 2,
+   "detectedName": "BLOCKS / ZIRCONIA OXIDE",
+   "detectedSubtitle": "inCoris ZI meso",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 141,
+   "column": "right",
+   "block": 1,
+   "detectedName": "BLOCKS / ZIRCONIA OXIDE",
+   "detectedSubtitle": "inCoris ZI",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 142,
+   "column": "left",
+   "block": 1,
+   "detectedName": "BLOCKS / ZIRCONIA OXIDE",
+   "detectedSubtitle": "inCoris TZI",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 142,
+   "column": "right",
+   "block": 1,
+   "detectedName": "CAD/CAM CONSUMABLES 283",
+   "detectedSubtitle": "Required milling instruments for inCoris ZI and inCoris TZI",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 143,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMPLANT-SUPPORTED RESTORATIONS",
+   "detectedSubtitle": "TiBase",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 143,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMPLANT-SUPPORTED RESTORATIONS",
+   "detectedSubtitle": "Abutment Screws",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 144,
+   "column": "left",
+   "block": 1,
+   "detectedName": "IMPLANT-SUPPORTED RESTORATIONS",
+   "detectedSubtitle": "ScanPost",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 144,
+   "column": "right",
+   "block": 1,
+   "detectedName": "IMPLANT-SUPPORTED RESTORATIONS",
+   "detectedSubtitle": "Scanbody",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 144,
+   "column": "right",
+   "block": 2,
+   "detectedName": "IMPLANT-SUPPORTED RESTORATIONS",
+   "detectedSubtitle": "inPost",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 145,
+   "column": "left",
+   "block": 1,
+   "detectedName": "ACCESSORIES / COMPLIMENTARY PRODUCTS",
+   "detectedSubtitle": "Equipment Consumables",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 146,
+   "column": "left",
+   "block": 1,
+   "detectedName": "290 INDEX",
+   "detectedSubtitle": "Alphabetical Index",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 146,
+   "column": "right",
+   "block": 1,
+   "detectedName": "INDEX 291",
+   "detectedSubtitle": "184 N Page SiroNiTi Air Plus Apex 97",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  },
+  {
+   "page": 147,
+   "column": "left",
+   "block": 1,
+   "detectedName": "Our promise to customers, partners and employees",
+   "detectedSubtitle": "As The Dental Solutions Company™ Dentsply Sirona’s comprehensive solutions o ff ering includes leading product brands across",
+   "specs": [],
+   "packaging": "",
+   "mapped": false
+  }
+ ]
+}

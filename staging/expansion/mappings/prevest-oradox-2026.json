@@ -1,0 +1,528 @@
+{
+ "brand": "Prevest DenPro",
+ "pdfUrl": "https://www.prevestdenpro.com/wp-content/uploads/2026/10/Oradox-Catalog-2026-updated.pdf",
+ "sourceType": "manufacturer",
+ "verifiedOn": "2026-12-01",
+ "pdfPages": 25,
+ "notes": "Human mapping over the tool's block inventory of Prevest DenPro's Oradox oral-care catalogue. Each entry names the column that prints the product title; the descriptor and the Ref/pack lines are the page's own words, and every spec value is re-found in the page text by the tool. Blocks that print ingredient labels or page furniture rather than a product title are excluded with their first line as the reason. Where a product's descriptor runs across both columns, the Type value is the printed product-type words from its title, because the tool requires a spec value to appear contiguously in the page's text layer.",
+ "entries": [
+  {
+   "page": 3,
+   "column": "right",
+   "block": 1,
+   "name": "Oradox ENAMEL CARE",
+   "display": "Oradox Enamel Care",
+   "subtitle": "A target specific oral swish which strengthens the enamel and protects gums",
+   "packaging": "",
+   "specs": [
+    {
+     "label": "Flavor",
+     "value": "Lemon"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Oral Rinse",
+   "batch": 3
+  },
+  {
+   "page": 4,
+   "column": "left",
+   "block": 1,
+   "name": "Oradox RENEW",
+   "display": "Oradox Renew",
+   "subtitle": "A speciality based oral rinse for healing",
+   "packaging": "",
+   "specs": [
+    {
+     "label": "Active ingredient",
+     "value": "Hyaluronic Acid"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Oral Rinse",
+   "batch": 3
+  },
+  {
+   "page": 5,
+   "column": "left",
+   "block": 1,
+   "name": "Oradox REGENERATE",
+   "display": "Oradox Regenerate",
+   "subtitle": "A speciality based oral rinse which promotes oral hygiene",
+   "packaging": "Ref : 80021, 1 x 250ml Ref : 80098, 1 x 100ml Ref : 80121, 1 x 12ml",
+   "specs": [
+    {
+     "label": "Flavor",
+     "value": "Orange"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Oral Rinse",
+   "batch": 3
+  },
+  {
+   "page": 6,
+   "column": "left",
+   "block": 1,
+   "name": "Oradox PERIO CARE",
+   "display": "Oradox Perio Care",
+   "subtitle": "A speciality based oral rinse",
+   "packaging": "",
+   "specs": [
+    {
+     "label": "Active ingredient",
+     "value": "Neoeriocitrin"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Oral Rinse",
+   "batch": 3
+  },
+  {
+   "page": 8,
+   "column": "left",
+   "block": 1,
+   "name": "Oradox CHLOR-X",
+   "display": "Oradox Chlor-X",
+   "subtitle": "Helps in Prevention of Gingivitis, Plaque",
+   "packaging": "Ref : 80092, 1 x 100ml",
+   "specs": [
+    {
+     "label": "Flavor",
+     "value": "Fresh Mint"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Oral Rinse",
+   "batch": 3
+  },
+  {
+   "page": 9,
+   "column": "left",
+   "block": 1,
+   "name": "Oradox PerioTone",
+   "display": "Oradox PerioTone",
+   "subtitle": "A specialized mouthwash",
+   "packaging": "",
+   "specs": [
+    {
+     "label": "Active ingredient",
+     "value": "Xylitol"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Oral Rinse",
+   "batch": 3
+  },
+  {
+   "page": 10,
+   "column": "left",
+   "block": 1,
+   "name": "Oradox Effervescent PerioTabs",
+   "display": "Oradox Effervescent PerioTabs",
+   "subtitle": "An advanced mouthwash",
+   "packaging": "",
+   "specs": [
+    {
+     "label": "Active ingredient",
+     "value": "Chlorhexidine"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Oral Rinse",
+   "batch": 3
+  },
+  {
+   "page": 11,
+   "column": "left",
+   "block": 1,
+   "name": "Oradox- EFFERVESCENT MOUTHWASH TABS",
+   "display": "Oradox Effervescent Mouthwash Tabs",
+   "subtitle": "Effervescent Mouthwash Tabs",
+   "packaging": "Ref: 80011: 100 tabs Ref: 80008: 250 tabs",
+   "specs": [
+    {
+     "label": "Flavor",
+     "value": "Mint and lemon"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Oral Rinse",
+   "batch": 3
+  },
+  {
+   "page": 12,
+   "column": "right",
+   "block": 1,
+   "name": "Oradox ORTHO - ALIGNERS CLEANSING TABS",
+   "display": "Oradox Ortho Aligner Cleansing Tabs",
+   "subtitle": "Effervescent tablets to clean removable orthodontic appliances",
+   "packaging": "",
+   "specs": [
+    {
+     "label": "Format",
+     "value": "Effervescent tablets"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Appliance Cleaner",
+   "batch": 3
+  },
+  {
+   "page": 13,
+   "column": "right",
+   "block": 1,
+   "name": "Oradox- DENTURE CLEANSING TABS",
+   "display": "Oradox Denture Cleansing Tabs",
+   "subtitle": "Effervescent tablets to clean dentures and removable denture appliances",
+   "packaging": "",
+   "specs": [
+    {
+     "label": "Format",
+     "value": "Effervescent tablets"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Appliance Cleaner",
+   "batch": 3
+  },
+  {
+   "page": 14,
+   "column": "right",
+   "block": 1,
+   "name": "Oradox Kiddy F Anticavity Effervescent Mouthwash Tablets",
+   "display": "Oradox Kiddy F Anticavity Effervescent Mouthwash Tablets",
+   "subtitle": "Anticavity Effervescent Mouthwash Tablets",
+   "packaging": "Ref: 80036, 1 x 100 tablets",
+   "specs": [],
+   "category": "pedodontics",
+   "subcategory": "Topical Fluoride",
+   "batch": 3
+  },
+  {
+   "page": 15,
+   "column": "right",
+   "block": 1,
+   "name": "Oradox SENSITIVE TOOTHPASTE",
+   "display": "Oradox Sensitive Toothpaste",
+   "subtitle": "Sensitive Toothpaste",
+   "packaging": "Ref : 80105, 100g Ref : 80106, 50g",
+   "specs": [
+    {
+     "label": "Flavor",
+     "value": "Fresh Mint"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Desensitising Toothpaste",
+   "batch": 3
+  },
+  {
+   "page": 16,
+   "column": "right",
+   "block": 1,
+   "name": "Oradox 24 CARAT WHITENING TOOTHPASTE",
+   "display": "Oradox 24 Carat Whitening Toothpaste",
+   "subtitle": "24 Carat Whitening Toothpaste",
+   "packaging": "",
+   "specs": [
+    {
+     "label": "Active ingredient",
+     "value": "PAP"
+    }
+   ],
+   "category": "whitening",
+   "subcategory": "Whitening Toothpaste",
+   "batch": 3
+  },
+  {
+   "page": 17,
+   "column": "right",
+   "block": 1,
+   "name": "Oradox IMPLASAFE TOOHPASTE - IMPLANT MAINTENANCE",
+   "display": "Oradox ImplasaFe Toothpaste",
+   "subtitle": "ImplasaFe Toothpaste",
+   "packaging": "Ref : 80111, 100g",
+   "specs": [],
+   "category": "preventive",
+   "subcategory": "Implant Care",
+   "batch": 3
+  },
+  {
+   "page": 18,
+   "column": "right",
+   "block": 1,
+   "name": "Oradox GingiCare Gel (Gingival Gel)",
+   "display": "Oradox GingiCare Gel",
+   "subtitle": "GingiCare Gel (Gingival Gel)",
+   "packaging": "",
+   "specs": [
+    {
+     "label": "Active ingredient",
+     "value": "Hyaluronic Acid"
+    }
+   ],
+   "category": "periodontics",
+   "subcategory": "Gingival Gel",
+   "batch": 3
+  },
+  {
+   "page": 19,
+   "column": "right",
+   "block": 1,
+   "name": "Oradox REVEAL",
+   "display": "Oradox Reveal",
+   "subtitle": "Easy to use chewable tablets",
+   "packaging": "Ref: 80030, 1 x 30 tablets Ref: 80031, 1 x 60 tablets",
+   "specs": [
+    {
+     "label": "Flavor",
+     "value": "Blueberry"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Plaque Disclosing",
+   "batch": 3
+  },
+  {
+   "page": 20,
+   "column": "right",
+   "block": 1,
+   "name": "Oradox REFRESH",
+   "display": "Oradox Refresh",
+   "subtitle": "Water floss concentrate",
+   "packaging": "Ref : 80024, 1 x 50ml",
+   "specs": [],
+   "category": "preventive",
+   "subcategory": "Oral Rinse",
+   "batch": 3
+  },
+  {
+   "page": 21,
+   "column": "right",
+   "block": 1,
+   "name": "Oradox ORAL SERUMS",
+   "display": "Oradox Oral Serums",
+   "subtitle": "A one drop oral rinse concentrate which revitalizes oral health with power of nature",
+   "packaging": "",
+   "specs": [
+    {
+     "label": "Format",
+     "value": "Oral rinse concentrate"
+    }
+   ],
+   "category": "preventive",
+   "subcategory": "Oral Rinse",
+   "batch": 3
+  },
+  {
+   "page": 22,
+   "column": "right",
+   "block": 1,
+   "name": "Oradox WHITENING Advanced Zero Sensitivity",
+   "display": "Oradox Whitening Advanced Zero Sensitivity",
+   "subtitle": "Tooth whitening gel pen",
+   "packaging": "",
+   "specs": [],
+   "category": "whitening",
+   "subcategory": "Whitening Gel",
+   "batch": 3
+  },
+  {
+   "page": 23,
+   "column": "left",
+   "block": 1,
+   "name": "Oradox BioEnamel",
+   "display": "Oradox BioEnamel Post-Whitening Care",
+   "subtitle": "A specialized gel pen developed for use immediately after teeth whitening procedures",
+   "packaging": "",
+   "specs": [
+    {
+     "label": "Format",
+     "value": "Gel pen"
+    }
+   ],
+   "category": "whitening",
+   "subcategory": "Whitening Gel",
+   "batch": 3
+  }
+ ],
+ "exclude": [
+  {
+   "page": 2,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Prevest DenPro promises be\u0000er oral health with world class i"
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: ORADOX ORAL CONCENTRATES"
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 3,
+   "reason": "not a product block: ORADOX WHITENING GEL"
+  },
+  {
+   "page": 2,
+   "column": "left",
+   "block": 4,
+   "reason": "not a product block: ORADOX TOOTHPASTE TABLETS"
+  },
+  {
+   "page": 3,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Sodium Cinnamon"
+  },
+  {
+   "page": 4,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: Oradox RENEW is a speciality based oral rinse for healing"
+  },
+  {
+   "page": 5,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: Oradox REGENERATE is an advanced mouthwash that"
+  },
+  {
+   "page": 6,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: Oradox PERIO CARE is a speciality based oral rinse for"
+  },
+  {
+   "page": 7,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Tetra"
+  },
+  {
+   "page": 7,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: Oradox WHITENING"
+  },
+  {
+   "page": 8,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: Oradox CHLOR-X helps in Prevention of Gingivitis, Plaque"
+  },
+  {
+   "page": 11,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: Oradox EFFERVESCENT MOUTHWASH TABS are ultra clean"
+  },
+  {
+   "page": 12,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Sodium"
+  },
+  {
+   "page": 13,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Sodium"
+  },
+  {
+   "page": 14,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Oradox Kiddy F"
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: SMFP"
+  },
+  {
+   "page": 15,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: KNO 3"
+  },
+  {
+   "page": 16,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: PAP"
+  },
+  {
+   "page": 17,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Oradox IMPLASAFE TOOTHPASTE"
+  },
+  {
+   "page": 18,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Hyaluronic"
+  },
+  {
+   "page": 19,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Oradox REVEAL"
+  },
+  {
+   "page": 20,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Oradox REFRESH"
+  },
+  {
+   "page": 21,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Tea Tree Oil Vitamin"
+  },
+  {
+   "page": 22,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: Oradox WHITENING"
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: ORADOX TOOTHPASTE TABLETS \u2013 CHARCOAL & FRESH BREATH"
+  },
+  {
+   "page": 24,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: FRESH BREATH TOOTHPASTE TABLETS:"
+  },
+  {
+   "page": 24,
+   "column": "right",
+   "block": 1,
+   "reason": "not a product block: Oradox Toothpaste Tablets are a modern, water-free alternati"
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 1,
+   "reason": "not a product block: oradox \u00ae"
+  },
+  {
+   "page": 25,
+   "column": "left",
+   "block": 2,
+   "reason": "not a product block: DOC : F-C-10-15"
+  }
+ ],
+ "pdfSha256": "b9e1fcfd9f6d06664b311371229a7f91cf79ff2549657efbba076442358186d6",
+ "pdfLocalFile": "downloads/prevest-oradox.pdf"
+}
