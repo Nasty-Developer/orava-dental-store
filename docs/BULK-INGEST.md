@@ -56,6 +56,7 @@ PDF prints a name across two lines. Nothing else is typed by hand.
 | GC America Product Catalog 2023 | not committed (lost with an interrupted run) | 101 | recovered from a local working tree, cleaned, committed as `tranche-3-gc-america.json` |
 | Prevest DenPro 2024 e-catalogue, batches 6-8 | `staging/expansion/mappings/prevest-ecatalog-2024.json` | 45 | the same mapping, blocks that tranche 3 never reached |
 | Prevest DenPro Catalogue 2026 | `staging/expansion/mappings/prevest-catalog-2026.json` | 19 | `prevest-2026-batch-1.json`; ViroGuard/ViroWipes/ViroShield/ViroZym/ViroPerox disinfection family and the Prevest C&B / Model / Burn Out / Surgical Guide / Denture 3D-printing resins, none of which the 2024 e-catalogue lists |
+| Shofu Clinical Catalogue (Shofu Dental Asia-Pacific Pte Ltd, Singapore) | `staging/expansion/mappings/shofu-clinical-2019.json` | 60 | `shofu-batch-1..3.json`; 48-page catalogue downloaded from shofu.com.sg and matched to the working copy by sha256. 118 blocks inventoried, 64 products mapped, 2 dropped because they are already staged in `restorative-implant-perio-pedo.json`, 60 emitted. Covers glass-ionomer restoratives, Beautifil composites, adhesives and primers, resin and luting cements, tray/denture acrylics, abrasive kits, articulators and the EyeSpecial C-III camera. Four further products (Quick Resin O, Super Tray Cleaner, Articulating Paper, Tooth Color Wax) are mapped as batch 4 and can be emitted with `--batch 4` |
 
 Measured throughput: 57 rows in one worker pass of about ten minutes, roughly 5.7 rows
 per minute, against roughly 2 rows per minute for page scraping and without the
@@ -86,6 +87,6 @@ measurement. Names, categories and specs from both catalogues were unaffected.
 
 ## Where this leaves the 3,000 target
 
-221 staged rows plus 344 live ones is 565 of 3,000. At the measured rate a catalogue
+365 staged rows plus 344 live ones is 709 of 3,000. At the measured rate a catalogue
 PDF yields 50 to 150 rows per pass, so the remaining work is a matter of running the
 tool across the next 20 to 40 manufacturer catalogues, not of scraping more pages.
