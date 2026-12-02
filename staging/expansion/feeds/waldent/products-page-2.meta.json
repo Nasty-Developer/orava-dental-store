@@ -1,0 +1,7 @@
+{
+  "url": "https://www.waldent.com/products.json?limit=250&page=2",
+  "status": 200,
+  "bytes": 2156425,
+  "sha256": "e861d459cccb7bc6ac5722d3af7874b0f24afbf00b49c3ecb03b1fed8adc91af",
+  "fetchedAt": "2026-12-02T03:56:00.710Z"
+}

@@ -10,3 +10,8 @@ next-env.d.ts
 
 # downloaded manufacturer catalogues (re-fetch with tools/ingest-catalogue-pdf.mjs)
 downloads/
+
+# cached raw feed pages (re-fetch with tools/ingest-manufacturer-feed.mjs --refresh)
+staging/expansion/feeds/*/products-page-*.json
+staging/expansion/feeds/*/_preview.json
+!staging/expansion/feeds/*/products-page-*.meta.json

@@ -85,8 +85,74 @@ measurement. Names, categories and specs from both catalogues were unaffected.
    worker's local clone.
 6. Never publish: `APPROVED.json` is created only with the owner's explicit approval.
 
+## Feed path: a manufacturer's own /products.json (added 2026-12-02)
+
+Hand-mapped PDFs yield 40-60 rows per pass, which cannot close a 2,291-row gap. A
+manufacturer whose storefront runs on Shopify also publishes the same catalogue as
+machine-readable JSON at `/products.json?limit=250&page=N`: title, handle,
+`product_type`, tags, variant SKUs and the manufacturer's own `body_html`. That is a
+Tier-1 source and it ingests a whole catalogue in one pass.
+
+`tools/ingest-manufacturer-feed.mjs` reads a config plus that feed and emits rows in the
+same 14-key shape. Rules it enforces itself:
+
+- only the manufacturer's OWN products. A store that also retails other brands is only
+  a retailer for those, so a product is owned only when its SKU carries one of the
+  config's `ownSkuPrefixes` and no `excludeSkuPrefixes` / `excludeBrandTags` entry.
+- `sourceUrl` is the manufacturer's own page for that exact product, built from the feed
+  handle. Never a search result, never another domain.
+- 3-8 label/value specs read verbatim from that product's `body_html`; a product that
+  prints fewer than 3 is dropped, never padded.
+- `packaging` only from a variant title that reads as a pack size, otherwise blank.
+- `price` always null, `imagePermission` always `none`.
+- a slug or name that already exists live or staged is skipped and reported.
+
+Raw feed pages are cached under `staging/expansion/feeds/<site>/`. The large
+`products-page-*.json` files are gitignored (re-fetch with `--refresh`); the `.meta.json`
+sidecars, the config and `run-report.json` are committed, so the sha256 and byte count
+each row's `verificationNote` cites stay in the repo.
+
+### First feed run: Waldent
+
+    node tools/ingest-manufacturer-feed.mjs \
+      --config staging/expansion/feeds/waldent.config.json \
+      --out staging/expansion/parts/waldent-feed-batch-1.json \
+      --report staging/expansion/feeds/waldent/run-report.json
+
+Feed: `https://www.waldent.com/products.json?limit=250&page=1..3`, three pages, HTTP 200,
+612 products. 592 carry Waldent's own WALXX codes; 20 belong to other brands the store
+retails (BALXX, CHIXX, CREXX, WOOXX, IRAXX, MYOXX) and were excluded. 402 rows were
+emitted, so 190 owned products were skipped: 166 print fewer than 3 specs, 21 are near
+duplicates of a row already staged or live, 3 duplicate an existing name.
+
+Result: `staging/expansion/parts/waldent-feed-batch-1.json`, 402 rows, 402 distinct slugs
+and names, 3-8 specs each, `price` null and `imagePermission` `none` on every row, every
+`sourceUrl` on `www.waldent.com/products/<handle>`. Categories: handpieces 67,
+instruments 56, oral-surgery 55, endodontics 37, equipment 36, restorative 28,
+orthodontics 23, clinic-kits 21, implantology 20, imaging 16, periodontics 13,
+infection-control 10, impression 9, prosthodontics 6, sterilization 4, preventive 1.
+Validator after the write: proposed 767, clean 767, existing 344, 0 errors, 0 warnings.
+
+Throughput: the whole run is about 0.2 s of extraction once the three feed pages are
+cached, against roughly 5.7 rows per minute for a hand-mapped PDF. Spot check: 6 sampled
+`sourceUrl`s re-fetched live, all HTTP 200 with the product name in the page.
+
+### Running the next manufacturer's feed
+
+1. Confirm the site is the manufacturer's own storefront and that `/products.json`
+   answers 200 (a 403 or a bot challenge means it is not usable).
+2. Write `staging/expansion/feeds/<site>.config.json`: brand, baseUrl, feedPath, pages,
+   `ownSkuPrefixes` for the brand's own SKUs, `excludeSkuPrefixes` and `excludeBrandTags`
+   for every brand the store merely retails, and a `categoryMap` onto the site's clinical
+   areas.
+3. Run the command above with that config and a new `--out` file.
+4. Run `node tools/check-expansion.mjs`, require zero errors, then commit and push.
+5. Never publish: `APPROVED.json` is created only with the owner's explicit approval.
+
 ## Where this leaves the 3,000 target
 
-365 staged rows plus 344 live ones is 709 of 3,000. At the measured rate a catalogue
-PDF yields 50 to 150 rows per pass, so the remaining work is a matter of running the
-tool across the next 20 to 40 manufacturer catalogues, not of scraping more pages.
+767 staged rows plus 344 live ones is 1,111 of 3,000. At the measured rate a catalogue
+PDF yields 50 to 150 rows per pass, but the feed path is an order of magnitude faster: one
+manufacturer feed produced 402 rows in a single pass, so the remaining 1,889 rows are a
+matter of running the feed ingest across the next handful of manufacturer storefronts and
+falling back to PDFs only where no feed exists.

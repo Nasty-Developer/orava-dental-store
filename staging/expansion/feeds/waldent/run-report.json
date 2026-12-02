@@ -1,0 +1,1390 @@
+{
+  "site": "waldent",
+  "brand": "Waldent",
+  "generatedAt": "2026-12-02T03:58:56.501Z",
+  "feed": [
+    {
+      "page": 1,
+      "url": "https://www.waldent.com/products.json?limit=250&page=1",
+      "status": 200,
+      "bytes": 2333444,
+      "sha256": "193bf254d5d175efae458d12f5ca1b15b2e3aa43fb349d6bde7377dac5abc57a",
+      "cached": true
+    },
+    {
+      "page": 2,
+      "url": "https://www.waldent.com/products.json?limit=250&page=2",
+      "status": 200,
+      "bytes": 2156425,
+      "sha256": "e861d459cccb7bc6ac5722d3af7874b0f24afbf00b49c3ecb03b1fed8adc91af",
+      "cached": true
+    },
+    {
+      "page": 3,
+      "url": "https://www.waldent.com/products.json?limit=250&page=3",
+      "status": 200,
+      "bytes": 1006028,
+      "sha256": "b9efe139702c02092f4346a3fa30badd29e3aafe9591959958548f316f0fdd3c",
+      "cached": true
+    }
+  ],
+  "feedProducts": 612,
+  "feedDuplicates": 0,
+  "ownedProducts": 592,
+  "emittableRows": 402,
+  "written": 402,
+  "offset": 0,
+  "limit": null,
+  "rowsPerCategory": {
+    "clinic-kits": 21,
+    "oral-surgery": 55,
+    "instruments": 56,
+    "infection-control": 10,
+    "restorative": 28,
+    "implantology": 20,
+    "imaging": 16,
+    "equipment": 36,
+    "handpieces": 67,
+    "impression": 9,
+    "endodontics": 37,
+    "prosthodontics": 6,
+    "periodontics": 13,
+    "sterilization": 4,
+    "orthodontics": 23,
+    "preventive": 1
+  },
+  "rowsPerPage": {
+    "1": 207,
+    "2": 135,
+    "3": 60
+  },
+  "skipped": {
+    "noSpecs": 166,
+    "noCategory": 0,
+    "duplicateSlug": 0,
+    "duplicateName": 3,
+    "nearDuplicate": 21,
+    "badSku": 0
+  },
+  "skippedDetail": {
+    "noSpecs": [
+      {
+        "handle": "waldent-root-canal-pluggers-luks-hollow",
+        "title": "Waldent Root Canal Pluggers Luks - Hollow",
+        "sku": "WALXX02044",
+        "found": 2
+      },
+      {
+        "handle": "waldent-tooth-extraction-forceps-upper-roots-no-76n-1-121",
+        "title": "Waldent Tooth Extraction Forceps Upper Roots No. 76N (1/121)",
+        "sku": "WALXX02028",
+        "found": 0
+      },
+      {
+        "handle": "waldent-myveneer-composite-template-system-24-templates",
+        "title": "Waldent MyVeneer Composite Template System (24 Templates)",
+        "sku": "WALXX02005",
+        "found": 1
+      },
+      {
+        "handle": "waldent-ceramic-repair-kit",
+        "title": "Waldent Ceramic Crown Conditioning Kit",
+        "sku": "WALXX00893",
+        "found": 0
+      },
+      {
+        "handle": "waldent-trephine-drills-for-endoresq-file-retrieval-system-pack-of-3",
+        "title": "Waldent Trephine Drills For EndoResQ File Retrieval System (Pack Of 3)",
+        "sku": "WALXX01825",
+        "found": 2
+      },
+      {
+        "handle": "waldent-needle-cannula-for-endoresq-file-retrieval-system-pack-of-3",
+        "title": "Waldent Needle Cannula For EndoResQ File Retrieval System (Pack Of 3)",
+        "sku": "WALXX01824",
+        "found": 0
+      },
+      {
+        "handle": "waldent-ribbon-arch-forming-plier-10-108",
+        "title": "Waldent Ribbon Arch Forming Plier 10/108",
+        "sku": "WALXX01508",
+        "found": 2
+      },
+      {
+        "handle": "waldent-endoring",
+        "title": "Waldent Wal-Endo Finger Gauge 0-35mm 60/100",
+        "sku": "WALXX00389",
+        "found": 0
+      },
+      {
+        "handle": "waldent-radiopaque-composite-fiber-post-kit",
+        "title": "Waldent Radiopaque Composite Fiber Post Kit",
+        "sku": "WALXX01616",
+        "found": 0
+      },
+      {
+        "handle": "waldent-dental-x-ray-film-iopa-pack-of-100",
+        "title": "Waldent Dental X-Ray Film IOPA (Pack Of 100)",
+        "sku": "WALXX00954",
+        "found": 2
+      },
+      {
+        "handle": "waldent-mta-carrier-13cm",
+        "title": "Waldent MTA Carrier 13cm",
+        "sku": "WALXX00196",
+        "found": 2
+      },
+      {
+        "handle": "waldent-paper-points-protaper",
+        "title": "Waldent Paper Points Protaper",
+        "sku": "WALXX01609",
+        "found": 1
+      },
+      {
+        "handle": "waldent-setof8pcselevators",
+        "title": "Waldent Premium Luxating Elevators Set of 8 with Cassette (K11/4)",
+        "sku": "WALXX00251",
+        "found": 0
+      },
+      {
+        "handle": "wal-wik",
+        "title": "Waldent Root Elevators Warwick James Set of 3",
+        "sku": "WALXX00434",
+        "found": 1
+      },
+      {
+        "handle": "waldent-glidefiles5",
+        "title": "Waldent Wal-flex Glide Files",
+        "sku": "WALXX00400",
+        "found": 2
+      },
+      {
+        "handle": "waldent-bandseaterautoclave1",
+        "title": "Waldent Band Seater (60/108)",
+        "sku": "WALXX00359",
+        "found": 0
+      },
+      {
+        "handle": "waldent-iprkit",
+        "title": "Waldent Orthodontic Inter-Proximal Reduction (IPR) Kit",
+        "sku": "WALXX00690",
+        "found": 0
+      },
+      {
+        "handle": "waldent-mouthgag48f",
+        "title": "Waldent Mouth Gag Molt 140mm For Adults (8/111)",
+        "sku": "WALXX00194",
+        "found": 0
+      },
+      {
+        "handle": "waldent-graceycurtess6ygl0",
+        "title": "Waldent Gracey Curettes Set of 7",
+        "sku": "WALXX00404",
+        "found": 1
+      },
+      {
+        "handle": "waldent-camclamp1",
+        "title": "Waldent Intraoral Camera Monitor Clamp",
+        "sku": "WALXX00677",
+        "found": 1
+      },
+      {
+        "handle": "waldent-10-115",
+        "title": "Waldent Orthodontic Hammer Head NiTi Pliers 10/115",
+        "sku": "WALXX00286",
+        "found": 0
+      },
+      {
+        "handle": "waldent-orthodontic-johnson-contouring-pliers-10-116",
+        "title": "Waldent Orthodontic Johnson Contouring Pliers 10/116",
+        "sku": "WALXX00178",
+        "found": 0
+      },
+      {
+        "handle": "waldent-10-124",
+        "title": "Waldent Orthodontic Bracket Remover Pliers #Straight 10/124",
+        "sku": "WALXX00292",
+        "found": 0
+      },
+      {
+        "handle": "waldent-sthp1",
+        "title": "Waldent Straight Handpiece Special Edition (W-135)",
+        "sku": "WALXX00752",
+        "found": 1
+      },
+      {
+        "handle": "pulptester-chinese",
+        "title": "Waldent Electric Pulp Tester",
+        "sku": "WALXX00553",
+        "found": 2
+      },
+      {
+        "handle": "obturation-system",
+        "title": "Waldent Obturation Pen System",
+        "sku": "WALXX00539",
+        "found": 1
+      },
+      {
+        "handle": "waldent-nanoairotor",
+        "title": "Waldent Nano Airotor",
+        "sku": "WALXX00557",
+        "found": 0
+      },
+      {
+        "handle": "waldent-tofflemire",
+        "title": "Waldent Tofflemire Retainer 8/105",
+        "sku": "WALXX00473",
+        "found": 0
+      },
+      {
+        "handle": "wal-placementsbandpusher",
+        "title": "Waldent Band Pusher Mershon (60/107)",
+        "sku": "WALXX00629",
+        "found": 0
+      },
+      {
+        "handle": "waldent-template",
+        "title": "Waldent Rubber Dam Template Sheet (16/140)",
+        "sku": "WALXX00876",
+        "found": 1
+      },
+      {
+        "handle": "waldent-bracketholder",
+        "title": "Waldent Orthodontics Bracket Holder with Aligner 14cm 10/121",
+        "sku": "WALXX00366",
+        "found": 0
+      },
+      {
+        "handle": "waldent-noyestsrt",
+        "title": "Waldent Wal-Scissors Noyes Castroviejo Straight  3/120",
+        "sku": "WALXX00205",
+        "found": 0
+      },
+      {
+        "handle": "waldent-noyes",
+        "title": "Waldent Castroviejo Curved Scissors Noyes  3/121",
+        "sku": "WALXX00204",
+        "found": 0
+      },
+      {
+        "handle": "waldent-physicsset2",
+        "title": "Waldent Physics Forceps Set of 2 K1/4",
+        "sku": "WALXX00225",
+        "found": 1
+      },
+      {
+        "handle": "waldent-adult",
+        "title": "Waldent Rubber Dam Clamps - Adult",
+        "sku": "WALXX00282",
+        "found": 0
+      },
+      {
+        "handle": "waldent-orthodontic-tweed",
+        "title": "Waldent Orthodontic Tweed Loop Forming Pliers 10/107",
+        "sku": "WALXX00420",
+        "found": 0
+      },
+      {
+        "handle": "waldent-25fiejjik",
+        "title": "Waldent Stainless Steel H Files 25mm",
+        "sku": "WALDENT-25MMFILE3545",
+        "found": 1
+      },
+      {
+        "handle": "waldent-mmhandle",
+        "title": "Waldent Mouth Mirror Handle 13/103",
+        "sku": "WALXX00192",
+        "found": 0
+      },
+      {
+        "handle": "waldent-rotaryfiles",
+        "title": "Waldent Walflex Anterior File 2%",
+        "sku": "WALXX00153",
+        "found": 0
+      },
+      {
+        "handle": "waldent-crt1",
+        "title": "Waldent Crown Remover Tips",
+        "sku": "WALXX00836",
+        "found": 0
+      },
+      {
+        "handle": "waldent-boonegauge",
+        "title": "Waldent MBT Boone Gauge 3.5, 4.0, 4.5, & 5.0mm (60/106)",
+        "sku": "WALXX00365",
+        "found": 1
+      },
+      {
+        "handle": "wal-blackins",
+        "title": "Waldent Automatic Crown Remover Black Set of 12 (K21/4)",
+        "sku": "WALXX00274",
+        "found": 0
+      },
+      {
+        "handle": "waldent-handendomotor",
+        "title": "Waldent Endomotor Handpiece Head 16:1 (W-138)",
+        "sku": "WALXX00653",
+        "found": 1
+      },
+      {
+        "handle": "waldent-brcktheightgauge",
+        "title": "Waldent Bracket Height Gauge 0.18/0.22",
+        "sku": "WALXX00493",
+        "found": 0
+      },
+      {
+        "handle": "waldent-bonecrusher238",
+        "title": "Waldent Bone Crusher Stainless Steel (19/102)",
+        "sku": "WALXX00362",
+        "found": 0
+      },
+      {
+        "handle": "waldent-classic8",
+        "title": "Waldent Orthodontic Kit Classic Set of 8 with Cassette (K10/2)",
+        "sku": "WALXX00371",
+        "found": 0
+      },
+      {
+        "handle": "waldent-autigraft89",
+        "title": "Waldent Autogenous Bone Graft Harvesting Kit Set of 7 (K19/1)",
+        "sku": "WALXX00357",
+        "found": 2
+      },
+      {
+        "handle": "waldent-knifesperiodf95",
+        "title": "Waldent Periodontal Knives",
+        "sku": "WALXX00223",
+        "found": 0
+      },
+      {
+        "handle": "waldent-heistermouthgag90",
+        "title": "Waldent Heister Mouth Gag (8/112)",
+        "sku": "WALXX00169",
+        "found": 0
+      },
+      {
+        "handle": "waldent-amalgamwelo",
+        "title": "Waldent Amalgam Well Standard (12/107)",
+        "sku": "WALXX00348",
+        "found": 0
+      },
+      {
+        "handle": "waldent-bonescraper400",
+        "title": "Waldent Bone Scrapers",
+        "sku": "WALXX00364",
+        "found": 0
+      },
+      {
+        "handle": "waldent-titatiumhead4r79jm9",
+        "title": "Waldent Bone Mill Pliers (Morselizer) Titanium Head 17cm (19/101)",
+        "sku": "WALXX00257",
+        "found": 0
+      },
+      {
+        "handle": "waldent-bladeremoveiggforceps40",
+        "title": "Waldent Scalpel Blade Removing Forceps (4/107)",
+        "sku": "WALXX00360",
+        "found": 1
+      },
+      {
+        "handle": "waldent-rootcnalplig89",
+        "title": "Waldent Root Canal Pluggers Set of 6 (K15/3)",
+        "sku": "WALXX00248",
+        "found": 1
+      },
+      {
+        "handle": "waldent-rootcspred45",
+        "title": "Waldent Root Canal Spreaders Set of 6 (K15/4)",
+        "sku": "WALXX00249",
+        "found": 1
+      },
+      {
+        "handle": "waldent-excavator56ggjoi9",
+        "title": "Waldent Spoon Excavator Premium 11L x 12L (15/772)",
+        "sku": "WALXX00390",
+        "found": 2
+      },
+      {
+        "handle": "waldent-drill349hkl",
+        "title": "Waldent Lindemann Drill Bit 1.8mm Titanium Coated 19/108",
+        "sku": "WALXX00386",
+        "found": 0
+      },
+      {
+        "handle": "waldent-suctiontube456",
+        "title": "Waldent Frazier Suction Tube 18cm",
+        "sku": "WALXX00397",
+        "found": 1
+      },
+      {
+        "handle": "waldent-dentalaircompressor42342321",
+        "title": "Waldent Dental Air Compressor Oil Free",
+        "sku": "WALXX00970",
+        "found": 0
+      },
+      {
+        "handle": "waldent-pp",
+        "title": "Waldent Paper Points 4%",
+        "sku": "WALXX00216",
+        "found": 0
+      },
+      {
+        "handle": "waldent-retractor44",
+        "title": "Waldent Bruening Retractor (8/113)",
+        "sku": "WALXX00246",
+        "found": 0
+      },
+      {
+        "handle": "waldent-calp3",
+        "title": "Waldent Iwanson Caliper Metal 0-10mm (60/101)",
+        "sku": "WALXX00368",
+        "found": 1
+      },
+      {
+        "handle": "waldent-forceps324",
+        "title": "Waldent Tooth Extraction Forcep",
+        "sku": "WALXX00270",
+        "found": 0
+      },
+      {
+        "handle": "walim8",
+        "title": "Waldent Implant Ratchet Wrench Dual Sided (19/110)",
+        "sku": "WALXX00156",
+        "found": 0
+      },
+      {
+        "handle": "wald210ncm",
+        "title": "Waldent Implant Abutment Torque Wrench 10-50NCM (19/112)",
+        "sku": "WALXX00281",
+        "found": 1
+      },
+      {
+        "handle": "waldent-weider-tongue-depressor",
+        "title": "Waldent Weider Tongue Depressor",
+        "sku": "WALXX00259",
+        "found": 0
+      },
+      {
+        "handle": "waldent-premium-plus-45-degree-airotor-wl-453",
+        "title": "Waldent Premium Plus 45 Degree Airotor",
+        "sku": "WALXX00956",
+        "found": 2
+      },
+      {
+        "handle": "waldent-10-1-contra-angle-handpiece-for-hand-files",
+        "title": "Waldent 10:1 Contra Angle Handpiece For Hand Files (W-145)",
+        "sku": "WALXX00722",
+        "found": 2
+      },
+      {
+        "handle": "waldent-gutta-percha-points-4",
+        "title": "Waldent Gutta Percha Points 4%",
+        "sku": "WALXX00221",
+        "found": 0
+      },
+      {
+        "handle": "waldent-paper-points-2",
+        "title": "Waldent Paper Points 2%",
+        "sku": "WALXX00237",
+        "found": 0
+      },
+      {
+        "handle": "waldent-scaler-tip-kit-ems-uds-type",
+        "title": "Waldent Scaler Tip Kit (EMS,UDS Type)",
+        "sku": "WALXX00256",
+        "found": 0
+      },
+      {
+        "handle": "waldent-paper-points-6",
+        "title": "Waldent Paper Points 6%",
+        "sku": "WALXX00229",
+        "found": 0
+      },
+      {
+        "handle": "waldent-gutta-percha-points-2",
+        "title": "Waldent Gutta Percha Points 2%",
+        "sku": "WALXX00412",
+        "found": 0
+      },
+      {
+        "handle": "waldent-pedo-flex-files-for-kids-16mm-assorted-pack-of-4",
+        "title": "Waldent Pedo-Flex Files For Kids #16mm Assorted (Pack of 4)",
+        "sku": "WALXX00558",
+        "found": 2
+      },
+      {
+        "handle": "waldent-portable-dental-chair",
+        "title": "Waldent Eezee Portable Dental Chair",
+        "sku": "WALXX01344",
+        "found": 1
+      },
+      {
+        "handle": "waldent-premium-air-motor-engine",
+        "title": "Waldent Premium Air Motor Engine",
+        "sku": "WALXX00680",
+        "found": 0
+      },
+      {
+        "handle": "waldent-implant-crown-guide-kit-set-of-18-k19-4",
+        "title": "Waldent Implant & Crown Guide Kit Set of 18 (K19/4)",
+        "sku": "WALXX00441",
+        "found": 2
+      },
+      {
+        "handle": "waldent-new-clinical-setup-kit",
+        "title": "Waldent New Clinical Setup Kit",
+        "sku": "WALXX00439",
+        "found": 0
+      },
+      {
+        "handle": "waldent-handpiece-oil",
+        "title": "Waldent Handpiece Oil",
+        "sku": "WALXX00121",
+        "found": 0
+      },
+      {
+        "handle": "waldent-rctprep",
+        "title": "Waldent RCTprep EDTA",
+        "sku": "WALXX00526",
+        "found": 2
+      },
+      {
+        "handle": "waldent-rctcal",
+        "title": "Waldent RCTcal Calcium Hydroxide Paste (Water Based)",
+        "sku": "WALXX00524",
+        "found": 1
+      },
+      {
+        "handle": "waldent-edta-liquid-solution",
+        "title": "Waldent EDTA Liquid Solution",
+        "sku": "WALXX00527",
+        "found": 0
+      },
+      {
+        "handle": "waldent-dentemp",
+        "title": "Waldent DenTemp Plus Temporary Filling Material",
+        "sku": "WALXX00528",
+        "found": 0
+      },
+      {
+        "handle": "waldent-calcium-hydroxide-powder",
+        "title": "Waldent Calcium Hydroxide Powder",
+        "sku": "WALXX00529",
+        "found": 0
+      },
+      {
+        "handle": "waldent-contra-angle-handpiece-special-edition-black",
+        "title": "Waldent Contra-angle Handpiece Special Edition - Black (W-142)",
+        "sku": "WALXX00110",
+        "found": 1
+      },
+      {
+        "handle": "waldent-rctpex-root-canal-filling-material-radiopaque",
+        "title": "Waldent RCTpex Root Canal Filling Material (Radiopaque)",
+        "sku": "WALXX00727",
+        "found": 0
+      },
+      {
+        "handle": "waldent-endobox-with-72-holes60-109",
+        "title": "Waldent Endobox With 72 Holes (60/109)",
+        "sku": "WALXX00731",
+        "found": 0
+      },
+      {
+        "handle": "waldent-bone-aspirator-with-12mm-filter-19-105",
+        "title": "Waldent Bone Aspirator with 12mm filter (19/105)",
+        "sku": "WALXX00729",
+        "found": 2
+      },
+      {
+        "handle": "waldent-periotome-set-of-4-k40-2",
+        "title": "Waldent Periotome Set of 4 (K40/2)",
+        "sku": "WALXX00728",
+        "found": 0
+      },
+      {
+        "handle": "waldent-bone-graft-kit-k19-7",
+        "title": "Waldent Bone Graft Kit (k19/7)",
+        "sku": "WALXX00732",
+        "found": 1
+      },
+      {
+        "handle": "waldent-temporary-crown-removing-pliers-21-104",
+        "title": "Waldent Temporary Crown Removing Pliers (21/104)",
+        "sku": "WALXX00734",
+        "found": 2
+      },
+      {
+        "handle": "waldent-sinus-lift-kit-8pcs-set-k19-6",
+        "title": "Waldent Sinus Lift Kit 8Pcs Set (K19/6)",
+        "sku": "WALXX00733",
+        "found": 0
+      },
+      {
+        "handle": "waldent-face-masks-medical-grade",
+        "title": "Waldent Face Masks (Medical Grade)",
+        "sku": "WALXX00778",
+        "found": 1
+      },
+      {
+        "handle": "waldent-rubber-dam-punch-forceps",
+        "title": "Waldent Rubber Dam Punch Forceps (16/136)",
+        "sku": "WALXX00105",
+        "found": 0
+      },
+      {
+        "handle": "waldent-unispray-universal-handpiece-spray",
+        "title": "Waldent Unispray Universal Handpiece Spray",
+        "sku": "WALXX00775",
+        "found": 1
+      },
+      {
+        "handle": "waldent-gutta-solv",
+        "title": "Waldent Gutta - Solv",
+        "sku": "WALXX00889",
+        "found": 0
+      },
+      {
+        "handle": "waldent-zinc-oxide-powder",
+        "title": "Waldent Zinc Oxide Powder",
+        "sku": "WALXX00887",
+        "found": 0
+      },
+      {
+        "handle": "waldent-gutta-percha-points-2-length-marked",
+        "title": "Waldent Gutta Percha Points 2% (Length Marked)",
+        "sku": "WALXX00915",
+        "found": 0
+      },
+      {
+        "handle": "waldent-gutta-percha-points-6-length-marked",
+        "title": "Waldent Gutta Percha Points 6% (Length Marked)",
+        "sku": "WALXX00950",
+        "found": 2
+      },
+      {
+        "handle": "waldent-paper-points-6-length-marked",
+        "title": "Waldent Paper Points 6% (Length Marked)",
+        "sku": "WALXX00964",
+        "found": 0
+      },
+      {
+        "handle": "waldent-paper-points-protaper-length-marked",
+        "title": "Waldent Paper Points Protaper (Length Marked)",
+        "sku": "WALXX00919",
+        "found": 0
+      },
+      {
+        "handle": "waldent-paper-points-2-length-marked",
+        "title": "Waldent Paper Points 2% (Length Marked)",
+        "sku": "WALXX00937",
+        "found": 0
+      },
+      {
+        "handle": "waldent-paper-points-4-length-marked",
+        "title": "Waldent Paper Points 4% (Length Marked)",
+        "sku": "WALXX00933",
+        "found": 0
+      },
+      {
+        "handle": "waldent-gutta-percha-points-4-length-marked",
+        "title": "Waldent Gutta Percha Points 4% (Length Marked)",
+        "sku": "WALXX00926",
+        "found": 0
+      },
+      {
+        "handle": "waldent-root-canal-pluggers",
+        "title": "Waldent Root Canal Pluggers",
+        "sku": "WALXX00979",
+        "found": 2
+      },
+      {
+        "handle": "waldent-intraligamental-syringe-20-102",
+        "title": "Waldent Intraligamental Syringe (20/102)",
+        "sku": "WALXX00809",
+        "found": 0
+      },
+      {
+        "handle": "waldent-pro-taper-hand-files-31mm",
+        "title": "Waldent Pro-Taper Hand Files 31mm",
+        "sku": "WALXX00109",
+        "found": 0
+      },
+      {
+        "handle": "waldent-drill-bits-with-stoppers-15-pcs-set-k19-10",
+        "title": "Waldent PrecisionPro Implant Drill Set 15-PCS (K19/10)",
+        "sku": "WALXX01003",
+        "found": 2
+      },
+      {
+        "handle": "waldent-dental-lathe-spindle-head",
+        "title": "Waldent Dental Lathe Spindle (Head)",
+        "sku": "WALXX00721",
+        "found": 0
+      },
+      {
+        "handle": "waldent-disposable-chair-covers",
+        "title": "Waldent Disposable Chair Covers",
+        "sku": "WALXX00744",
+        "found": 0
+      },
+      {
+        "handle": "waldent-advance-sinus-elevation-kit-14-pcs-set",
+        "title": "Waldent Advance Sinus Elevation Kit 14-Pcs Set",
+        "sku": "WALXX00989",
+        "found": 0
+      },
+      {
+        "handle": "waldent-adams-plier-10-132",
+        "title": "Waldent Adams Plier 10/132",
+        "sku": "WALXX00967",
+        "found": 0
+      },
+      {
+        "handle": "waldent-caries-detector",
+        "title": "Waldent Caries Detector",
+        "sku": "WALXX01000",
+        "found": 1
+      },
+      {
+        "handle": "waldent-hemostatic-liquid",
+        "title": "Waldent Hemostatic Liquid",
+        "sku": "WALXX01010",
+        "found": 0
+      },
+      {
+        "handle": "waldent-myveneer-composite-template-system",
+        "title": "Waldent MyVeneer Composite Template System",
+        "sku": "WALXX01009",
+        "found": 1
+      },
+      {
+        "handle": "waldent-disposable-high-speed-airotor-coupling",
+        "title": "Waldent Disposable High Speed Airotor Coupling",
+        "sku": "WALXX00846",
+        "found": 0
+      },
+      {
+        "handle": "waldent-hemostatic-gel",
+        "title": "Waldent Hemostatic Gel",
+        "sku": "WALXX01011",
+        "found": 0
+      },
+      {
+        "handle": "waldent-dispensing-gun",
+        "title": "Waldent Dispensing Gun",
+        "sku": "WALXX01012",
+        "found": 0
+      },
+      {
+        "handle": "waldent-forceps-silicon-bumper-gaurds-1-159",
+        "title": "Waldent Forceps Silicon Bumper Guards (1/159)",
+        "sku": "WALXX01027",
+        "found": 0
+      },
+      {
+        "handle": "waldent-sterilization-reels",
+        "title": "Waldent Sterilization Reels",
+        "sku": "WALXX01014",
+        "found": 0
+      },
+      {
+        "handle": "waldent-porcelain-etch",
+        "title": "Waldent Porcelain Etch",
+        "sku": "WALXX01025",
+        "found": 1
+      },
+      {
+        "handle": "waldent-silane-primer",
+        "title": "Waldent Silane Primer Syringe",
+        "sku": "WALXX01023",
+        "found": 1
+      },
+      {
+        "handle": "waldent-devital-pulp-devitalizing-paste",
+        "title": "Waldent Devital Pulp Devitalizing Paste",
+        "sku": "WALXX01017",
+        "found": 0
+      },
+      {
+        "handle": "waldent-pure-eugenol",
+        "title": "Waldent Pure Eugenol",
+        "sku": "WALXX01030",
+        "found": 1
+      },
+      {
+        "handle": "waldent-self-seal-sterilization-pouch",
+        "title": "Waldent Self-Seal Sterilization Pouches",
+        "sku": "WALXX01065",
+        "found": 0
+      },
+      {
+        "handle": "waldent-alchem-flexident-a-silicone-putty-kit",
+        "title": "Waldent Flexident A-Silicone Soft Putty kit",
+        "sku": "WALXX01077",
+        "found": 2
+      },
+      {
+        "handle": "waldent-wal-flex-s-blue-rotary-files-25mm",
+        "title": "Waldent Wal-flex S- Blue Rotary Files 25mm",
+        "sku": "WALXX01054",
+        "found": 0
+      },
+      {
+        "handle": "waldent-internal-water-spray-straight-handpiece-w-156",
+        "title": "Waldent Internal Water Spray Straight Handpiece (W-156)",
+        "sku": "WALXX01075",
+        "found": 1
+      },
+      {
+        "handle": "waldent-nanobond-universal-adhesive",
+        "title": "Waldent NanoBond Universal Adhesive",
+        "sku": "WALXX01092",
+        "found": 1
+      },
+      {
+        "handle": "waldent-ultrasonic-scaler-tips-holder",
+        "title": "Waldent Ultrasonic Scaler Tips Holder",
+        "sku": "WALXX00825",
+        "found": 0
+      },
+      {
+        "handle": "waldent-wal-flex-s-blue-rotary-files-21mm",
+        "title": "Waldent Wal-flex S- Blue Rotary Files 21mm",
+        "sku": "WALXX01036",
+        "found": 0
+      },
+      {
+        "handle": "waldent-devital-pulp-devitalizing-gel",
+        "title": "Waldent Devital Pulp Devitalizing Gel",
+        "sku": "WALXX01018",
+        "found": 0
+      },
+      {
+        "handle": "waldent-premium-air-polisher",
+        "title": "Waldent Premium Air Polisher",
+        "sku": "WALXX00596",
+        "found": 0
+      },
+      {
+        "handle": "waldent-gutta-percha-points-6",
+        "title": "Waldent Gutta Percha Points 6%",
+        "sku": "WALXX00405",
+        "found": 0
+      },
+      {
+        "handle": "waldent-airmotor-set-with-straight-and-contra-handpiece",
+        "title": "Waldent Airmotor Set With Straight And Contra Handpiece",
+        "sku": "WALXX00346",
+        "found": 2
+      },
+      {
+        "handle": "waldent-premium-led-airotor-turbine-and-cartridge-vasa-series",
+        "title": "Waldent Premium Led Airotor Turbine",
+        "sku": "WALXX00646",
+        "found": 0
+      },
+      {
+        "handle": "waldent-surgical-gown-and-hood-combo",
+        "title": "Waldent Surgical Gown and Hood Combo",
+        "sku": "WALXX00842",
+        "found": 0
+      },
+      {
+        "handle": "waldent-professional-micromotor-kit",
+        "title": "Waldent Professional Micromotor Kit",
+        "sku": "WALXX01099",
+        "found": 2
+      },
+      {
+        "handle": "waldent-endolife-mta-one-treatment-kit",
+        "title": "Waldent Endolife MTA (One Treatment Kit)",
+        "sku": "WALXX01108",
+        "found": 2
+      },
+      {
+        "handle": "waldent-rctprep-edta-economy-pack-pack-of-4",
+        "title": "Waldent RCTprep EDTA Economy Pack (Pack of 4)",
+        "sku": "WALXX00972",
+        "found": 2
+      },
+      {
+        "handle": "waldent-rctcal-economy-pack-pack-of-4",
+        "title": "Waldent RCTcal Economy Pack (Pack of 4)",
+        "sku": "WALXX01145",
+        "found": 1
+      },
+      {
+        "handle": "waldent-dental-hard-wire-cutter-tc-10-133",
+        "title": "Waldent Dental Hard Wire Cutter TC 10/133",
+        "sku": "WALXX01100",
+        "found": 0
+      },
+      {
+        "handle": "waldent-blue-bite-block",
+        "title": "Waldent Blue Bite-Block",
+        "sku": "WALXX01148",
+        "found": 0
+      },
+      {
+        "handle": "waldent-reamers-21mm",
+        "title": "Waldent Reamers 25mm (Pack of 6)",
+        "sku": "WALXX01212",
+        "found": 2
+      },
+      {
+        "handle": "waldent-reamers-25mm",
+        "title": "Waldent Reamers 21mm (Pack of 6)",
+        "sku": "WALXX01195",
+        "found": 2
+      },
+      {
+        "handle": "waldent-paste-carrier-lentulo-spiral-25mm",
+        "title": "Waldent Paste Carrier (Lentulo Spiral) 25mm (Pack of 4)",
+        "sku": "WALXX01278",
+        "found": 1
+      },
+      {
+        "handle": "waldent-paste-carrier-lentulo-spiral-21mm",
+        "title": "Waldent Paste Carrier (Lentulo Spiral) 21mm (Pack of 4)",
+        "sku": "WALXX01273",
+        "found": 1
+      },
+      {
+        "handle": "waldent-ortho-bondable-buccal-tubes-mbt-0-022",
+        "title": "Waldent Ortho Bondable Buccal Tubes MBT 0.022 (Pack of 20 Sets)",
+        "sku": "WALXX01191",
+        "found": 0
+      },
+      {
+        "handle": "waldent-fissureseal",
+        "title": "Waldent FissureSeal Pit & Fissure Sealant LC",
+        "sku": "WALXX01294",
+        "found": 0
+      },
+      {
+        "handle": "waldent-chlorex-gel",
+        "title": "Waldent Chlorex 2% Chlorhexidine Gel",
+        "sku": "WALXX01293",
+        "found": 0
+      },
+      {
+        "handle": "waldent-glasseal",
+        "title": "Waldent Glasseal Glass Ionomer Liner LC",
+        "sku": "WALXX01296",
+        "found": 0
+      },
+      {
+        "handle": "waldent-dentical-lc",
+        "title": "Waldent Dentical LC Calcium Hydroxide Liner",
+        "sku": "WALXX01295",
+        "found": 0
+      },
+      {
+        "handle": "waldent-nanoflow-bulk",
+        "title": "Waldent NanoFlow Bulk Fill Flowable Composite",
+        "sku": "WALXX01298",
+        "found": 0
+      },
+      {
+        "handle": "waldent-nanobond-se",
+        "title": "Waldent Nanobond SE (7th Gen Bonding Agent)",
+        "sku": "WALXX01297",
+        "found": 1
+      },
+      {
+        "handle": "waldent-gumshield",
+        "title": "Waldent Gumshield Resin Based Gingival Barrier LC",
+        "sku": "WALXX01299",
+        "found": 0
+      },
+      {
+        "handle": "waldent-retraction-cord-packer-with-premium-handle-15-741",
+        "title": "Waldent Retraction Cord Packer With Premium Handle (15/741)",
+        "sku": "WALXX00730",
+        "found": 0
+      },
+      {
+        "handle": "waldent-surgical-aspirator-19cm",
+        "title": "Waldent Surgical Aspirator 19cm",
+        "sku": "WALXX00352",
+        "found": 2
+      },
+      {
+        "handle": "waldent-suction-tube-curved-18cm",
+        "title": "Waldent Suction Tube Curved 18cm",
+        "sku": "WALXX00263",
+        "found": 1
+      },
+      {
+        "handle": "waldent-ortho-orthodontic-wax",
+        "title": "Waldent Ortho Orthodontic Wax",
+        "sku": "WALXX01189",
+        "found": 0
+      },
+      {
+        "handle": "waldent-scalpel-handle-rotatable-180-no-3-9-114",
+        "title": "Waldent Scalpel Handle Rotatable 180° NO.3 (9/114)",
+        "sku": "WALXX00808",
+        "found": 0
+      },
+      {
+        "handle": "waldent-camphor-mono-chlorophenol-cmcp",
+        "title": "Waldent Camphor Mono Chlorophenol (CMCP)",
+        "sku": "WALXX01338",
+        "found": 1
+      },
+      {
+        "handle": "waldent-3-way-syringe-with-two-autoclavable-tips",
+        "title": "Waldent 3-Way Syringe With Two Autoclavable Tips",
+        "sku": "WALXX01312",
+        "found": 2
+      },
+      {
+        "handle": "waldent-periosteal-elevator-mini-molt-9-115",
+        "title": "Waldent Periosteal Elevator Mini - Molt (9/115)",
+        "sku": "WALXX01381",
+        "found": 2
+      },
+      {
+        "handle": "waldent-flexiwave-gutta-percha-points",
+        "title": "Waldent Flexiwave Gutta Percha Points",
+        "sku": "WALXX01366",
+        "found": 0
+      },
+      {
+        "handle": "waldent-flexishield-rubber-dam-sheets-sanctuary",
+        "title": "Waldent FlexiShield Rubber Dam Sheets (Sanctuary)",
+        "sku": "WALXX01333",
+        "found": 2
+      },
+      {
+        "handle": "waldent-door-gasket-of-waldent-schuster-class-b-autoclave-23l",
+        "title": "Waldent Door Gasket Of Schuster Class B Autoclave 23L",
+        "sku": "WALXX01557",
+        "found": 1
+      }
+    ],
+    "noCategory": [],
+    "duplicateSlug": [],
+    "duplicateName": [
+      {
+        "handle": "waldent-chair-light-for-eezee-portable-dental-chair",
+        "title": "Waldent Chair Light For Eezee Portable Dental Chair",
+        "sku": "WALXX01843",
+        "where": "equipment.ts"
+      },
+      {
+        "handle": "waldent-cord-for-intraoral-camera-smart-cam-with-pms",
+        "title": "Waldent Cord For Intraoral Camera Smart Cam with PMS",
+        "sku": "WALXX01757",
+        "where": "imaging.ts"
+      },
+      {
+        "handle": "waldent-blackgloves1",
+        "title": "Waldent Nitrile Examination Gloves- Black (Pack of 80)",
+        "sku": "WALXX00890",
+        "where": "consumables.ts"
+      }
+    ],
+    "nearDuplicate": [
+      {
+        "handle": "waldent-pedo-rubber-dam-frame-small-16-139",
+        "title": "Waldent Pedo Rubber Dam Frame - Small (16/139)",
+        "sku": "WALXX02170",
+        "name": "pedo rubber dam frame small 16 139",
+        "where": "live",
+        "score": 0.86
+      },
+      {
+        "handle": "waldent-gutta-percha-obturator-bars-pack-of-50",
+        "title": "Waldent Gutta Percha Obturator Bars (Pack of 50)",
+        "sku": "WALXX01995",
+        "name": "gutta percha obturator bars 50",
+        "where": "live",
+        "score": 0.8
+      },
+      {
+        "handle": "waldent-tooth-extraction-forcep-kit-set-of-12-anatomic-ultra-k1-11",
+        "title": "Waldent Tooth Extraction Forcep Kit set of 12 - Anatomic Ultra (K1/11)",
+        "sku": "WALXX02070",
+        "name": "tooth extraction forcep kit set 12 anatomic ultra k1 11",
+        "where": "live",
+        "score": 0.88
+      },
+      {
+        "handle": "waldent-p-k-thomas-wax-carvers-set-of-5-k15-8",
+        "title": "Waldent P.K Thomas Wax Carvers - Set of 5 (K15/8)",
+        "sku": "WALXX02073",
+        "name": "p k thomas wax carvers set 5 k15 8",
+        "where": "live",
+        "score": 0.83
+      },
+      {
+        "handle": "waldent-composite-anterior-instrument-kit-blue-set-of-5-k14-5",
+        "title": "Waldent Composite Anterior Instrument Kit - Blue - Set of 5 (K14/5)",
+        "sku": "WALXX02072",
+        "name": "composite anterior instrument kit blue set 5 k14 5",
+        "where": "live",
+        "score": 0.88
+      },
+      {
+        "handle": "waldent-blz-intravue-900-ai-intraoral-scanner-tip-adult",
+        "title": "Waldent BLZ IntraVue 900 Ai Intraoral Scanner Tip - Adult",
+        "sku": "WALXX01964",
+        "name": "blz intravue 900 ai intraoral scanner tip adult",
+        "where": "live",
+        "score": 0.88
+      },
+      {
+        "handle": "waldent-oil-free-dental-compressor-head-1-1hp",
+        "title": "Waldent Oil Free Dental Compressor Head 1.1HP",
+        "sku": "WALXX01842",
+        "name": "oil free dental compressor head 1 1hp",
+        "where": "live",
+        "score": 0.86
+      },
+      {
+        "handle": "waldent-rta-endo-space-brushless-endomotor-with-in-built-apex-locator-by-woodpecker",
+        "title": "Waldent RTA Endo Space Brushless Endomotor With In-Built Apex Locator",
+        "sku": "WALXX01751",
+        "name": "rta endo space brushless endomotor in built apex locator",
+        "where": "live",
+        "score": 0.89
+      },
+      {
+        "handle": "waldent-crown-bridge-tooth-preparation-diamond-bur-kit-set-of-14",
+        "title": "Waldent Crown & Bridge Tooth Preparation Diamond Bur Kit (Set of 14)",
+        "sku": "WALXX01543",
+        "name": "crown bridge tooth preparation diamond bur kit set 14",
+        "where": "live",
+        "score": 0.89
+      },
+      {
+        "handle": "waldent-intraoralcamera",
+        "title": "Waldent Intraoral Camera USB Model For ( For Laptop )",
+        "sku": "WALXX00531",
+        "name": "intraoral camera usb model laptop",
+        "where": "live",
+        "score": 0.83
+      },
+      {
+        "handle": "waldent-titaniumblack",
+        "title": "Waldent Rubber Dam Clamps Kit Titanium Black (set of 11) (K16/4)",
+        "sku": "WALXX00649",
+        "name": "rubber dam clamps kit titanium black set 11 k16 4",
+        "where": "live",
+        "score": 0.89
+      },
+      {
+        "handle": "waldent-iocamerawithmonitor-ergo",
+        "title": "Waldent Intra Oral Camera with Screen - Ergo (10 MP)",
+        "sku": "WALXX00776",
+        "name": "intra oral camera screen ergo 10 mp",
+        "where": "live",
+        "score": 0.83
+      },
+      {
+        "handle": "walse21",
+        "title": "Waldent Oral Surgical Impaction Kit Set of 21 (K9/2)",
+        "sku": "WALXX00163",
+        "name": "oral surgical impaction kit set 21 k9 2",
+        "where": "live",
+        "score": 0.83
+      },
+      {
+        "handle": "waldent-intraoral-camera-with-screen-wi-fi-model",
+        "title": "Waldent Intraoral Camera Smart Cam with PMS",
+        "sku": "WALXX00878",
+        "name": "waldent cord intraoral camera smart cam pms",
+        "where": "live",
+        "score": 0.86
+      },
+      {
+        "handle": "waldent-pedodontic-extraction-forceps-kit-premium-set-of-7-k1-9",
+        "title": "Waldent Pedodontic Extraction Forceps Kit - Premium (set of 7) K1/9",
+        "sku": "WALXX00430",
+        "name": "pedodontic extraction forceps kit premium set 7 k1 9",
+        "where": "live",
+        "score": 0.86
+      },
+      {
+        "handle": "waldent-nanofill-zirconium-composite-kit",
+        "title": "Waldent NanoFill Zirconium Composite Kit",
+        "sku": "WALXX01089",
+        "name": "nanofill zirconium composite kit",
+        "where": "live",
+        "score": 0.8
+      },
+      {
+        "handle": "waldent-internal-water-spray-contra-angle-handpiece-w-155",
+        "title": "Waldent Internal Water Spray Contra Angle Handpiece (W-155)",
+        "sku": "WALXX01074",
+        "name": "internal water spray contra angle handpiece w 155",
+        "where": "live",
+        "score": 0.88
+      },
+      {
+        "handle": "waldent-ultrawave-maxpiezo-4-led-ultrasonic-scaler",
+        "title": "Waldent Ultrawave MaxPiezo 4 LED Ultrasonic Scaler",
+        "sku": "WALXX01292",
+        "name": "ultrawave maxpiezo 4 led ultrasonic scaler",
+        "where": "live",
+        "score": 0.83
+      },
+      {
+        "handle": "waldent-flexiwave-reciprocating-files-21mm",
+        "title": "Waldent Flexiwave Reciprocating Files (21mm)",
+        "sku": "WALXX01283",
+        "name": "flexiwave reciprocating files 21mm",
+        "where": "live",
+        "score": 0.8
+      },
+      {
+        "handle": "waldent-flexiwave-reciprocating-files-25mm",
+        "title": "Waldent Flexiwave Reciprocating Files (25mm)",
+        "sku": "WALXX01287",
+        "name": "flexiwave reciprocating files 25mm",
+        "where": "live",
+        "score": 0.8
+      },
+      {
+        "handle": "waldent-schuster-class-b-autoclave-23l",
+        "title": "Waldent Schuster Class B Autoclave 23L",
+        "sku": "WALXX01530",
+        "name": "schuster class b autoclave 23l",
+        "where": "live",
+        "score": 0.8
+      }
+    ],
+    "badSku": []
+  },
+  "excluded": {
+    "thirdPartySku": [
+      {
+        "handle": "creality-halot-r6-resin-3d-printer",
+        "title": "Creality Halot R6 Resin 3D Printer",
+        "sku": "CREXX00100",
+        "prefix": "CREXX"
+      },
+      {
+        "handle": "baldus-compatible-oval-membrane-for-nasal-masks",
+        "title": "Baldus Compatible Oval Membrane For Nasal Masks",
+        "sku": "BALXX00140",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-compatible-nitrous-oxide-pressure-hose",
+        "title": "Baldus Compatible Nitrous Oxide Pressure Hose",
+        "sku": "BALXX00139",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-compatible-oxygen-pressure-hose",
+        "title": "Baldus Compatible Oxygen Pressure Hose",
+        "sku": "BALXX00138",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-slider",
+        "title": "Baldus Slider",
+        "sku": "BALXX00135",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-vacuum-hose-hanger",
+        "title": "Baldus Vacuum Hose Hanger",
+        "sku": "BALXX00134",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-spiral-hose-length-90cm",
+        "title": "Baldus Spiral Hose (Length 90cm)",
+        "sku": "BALXX00130",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-silicone-double-hose-length-70cm",
+        "title": "Baldus Silicone-Double Hose (Length 70cm)",
+        "sku": "BALXX00129",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-silicone-vacuum-hose",
+        "title": "Baldus Silicone-Vacuum Hose",
+        "sku": "BALXX00128",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-y-connectors",
+        "title": "Baldus Y-Connectors",
+        "sku": "BALXX00136",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-saliva-ejectors-connector",
+        "title": "Baldus Saliva Ejector's Connector",
+        "sku": "BALXX00125",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-touch-70-oxygen-nitrous-oxide-mixer-unit-with-encased-cart",
+        "title": "Baldus Touch - 70 Oxygen-Nitrous Oxide Mixer Unit With Encased Cart",
+        "sku": "BALXX00124",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-double-mask-scavenger-system-16056",
+        "title": "Baldus Double Mask Scavenger System -16056",
+        "sku": "BALXX00121",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-breathing-bag-for-mixer-unit-adult-15015-3l",
+        "title": "Baldus Breathing Bag For Mixer Unit (Adult) -15015-3L",
+        "sku": "BALXX00115",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "baldus-analog-70-oxygen-nitrous-oxide-mixer-sedation-unit-with-encased-cart",
+        "title": "Baldus Analog -70 Oxygen-Nitrous Oxide Mixer Sedation Unit with Encased Cart",
+        "sku": "BALXX00101",
+        "prefix": "BALXX"
+      },
+      {
+        "handle": "waldent-dental-digital-equipment-trolley-for-intraoral-scanner",
+        "title": "Waldent Dental Digital Equipment Trolley for Intraoral Scanner",
+        "sku": "CHIXX00497",
+        "prefix": "CHIXX"
+      },
+      {
+        "handle": "waldent-heavy-duty-dental-utility-trolley-for-intraoral-camera",
+        "title": "Waldent Heavy-Duty Dental Utility Trolley For Intraoral Camera",
+        "sku": "CHIXX00496",
+        "prefix": "CHIXX"
+      },
+      {
+        "handle": "waldent-rta-d1-ultrasonic-scaler-by-woodpecker-blue",
+        "title": "Woodpecker RTA D1 Ultrasonic Scaler Blue",
+        "sku": "WOOXX00188",
+        "prefix": "WOOXX"
+      },
+      {
+        "handle": "ira-irrigation-needles",
+        "title": "Waldent Irrigation Needles (Pack of 50)",
+        "sku": "IRAXX00101",
+        "prefix": "IRAXX"
+      },
+      {
+        "handle": "myora-cordless-water-flosser-my01",
+        "title": "MyOra Cordless Water Flosser (MY01)",
+        "sku": "MYOXX00100",
+        "prefix": "MYOXX"
+      }
+    ],
+    "thirdPartyBrandTag": [],
+    "noSku": []
+  },
+  "seconds": 0.17,
+  "rowsPerMinute": 137828.6
+}
