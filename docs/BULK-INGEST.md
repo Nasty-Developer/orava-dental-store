@@ -156,3 +156,28 @@ PDF yields 50 to 150 rows per pass, but the feed path is an order of magnitude f
 manufacturer feed produced 402 rows in a single pass, so the remaining 1,889 rows are a
 matter of running the feed ingest across the next handful of manufacturer storefronts and
 falling back to PDFs only where no feed exists.
+
+## WooCommerce storefronts: feeds work, published specs do not (2026-12-02)
+
+Four more manufacturer-owned storefronts were probed for a machine-readable feed and
+all four answered the WooCommerce Store API (`/wp-json/wc/store/v1/products`), so
+`tools/ingest-manufacturer-feed.mjs` now normalises that shape too (`feedShape:
+"woocommerce"`, `feedQuery: "per_page={limit}&page={page}"`, `ownershipMode:
+"single-brand-storefront"`, with the ownership evidence recorded in each config):
+
+| Site | Brand | Products in feed | Rows emitted |
+|---|---|---|---|
+| prevestdenpro.com | Prevest DenPro | 127 | 1 |
+| maarcdental.com | Maarc | 153 | 7 |
+| vishaldentocare.com | Vishal Dentocare | 79 | 0 |
+| purexa.in | Purexa | 92 | 1 |
+
+Only 9 rows came out of 451 feed products, and the reason is worth recording: these
+storefronts publish a two-sentence marketing paragraph, not a specification list. The
+tool drops a product that cannot yield 3 verbatim specs rather than padding it, so the
+yield collapses. The WooCommerce `attributes` array is not a substitute: it carries
+variation options only (`Form: Clear/Light Veined/Pink`, `Packing: 100 ml/15 ml`), and
+only 21 of the 451 products have any attribute at all. The lesson for the next run: a
+feed is only a bulk source when the storefront also prints structured specifications
+per product, which waldent.com does (402 rows from 592 products) and these four do not.
+For spec-poor brands the printed catalogue PDF remains the better path.

@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "prevest-denpro-rotoflex-gold-niti-rotary-files",
+    "name": "Rotoflex Gold NiTi Rotary Files",
+    "brand": "Prevest DenPro",
+    "category": "endodontics",
+    "subcategory": "Endodontic Instruments",
+    "packaging": "",
+    "summary": "Rotoflex Gold NiTi Rotary Files from Prevest DenPro. Optional: If a larger canal reaches working length here, skip directly to Step 6.; For narrow root canals: Step 1, 2, 3; For medium sized root canals: Step 1,2,3,4.",
+    "specs": [
+      {
+        "label": "Optional",
+        "value": "If a larger canal reaches working length here, skip directly to Step 6."
+      },
+      {
+        "label": "For narrow root canals",
+        "value": "Step 1, 2, 3"
+      },
+      {
+        "label": "For medium sized root canals",
+        "value": "Step 1,2,3,4"
+      },
+      {
+        "label": "For large sized root canals",
+        "value": "Step 1,2,3,6,5"
+      },
+      {
+        "label": "Recommended rotation speed",
+        "value": "300rpm"
+      },
+      {
+        "label": "Torque",
+        "value": "2.00-2.50N.cm"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.prevestdenpro.com/product/rotoflex-gold-niti-rotary-files/",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "prevestdenpro /wp-json/wc/store/v1/products page 1 of 2 (https://www.prevestdenpro.com/wp-json/wc/store/v1/products?limit=100&page=1, HTTP 200, 417067 bytes, sha256 a5b422b363e0c5ee005e9921995aa91a16d2b13f49703d05f5853e11be9d8a0e) read 2026-12-02: product handle \"rotoflex-gold-niti-rotary-files\", SKU (none printed in the feed), product_type \"Endodontic Instruments\". 6 specifications taken verbatim from that product's own body_html (listed specification); page URL https://www.prevestdenpro.com/product/rotoflex-gold-niti-rotary-files/.",
+    "imagePermission": "none"
+  }
+]

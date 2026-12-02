@@ -1,0 +1,313 @@
+[
+  {
+    "slug": "maarc-die-stone-plaster-pink",
+    "name": "Die Stone Plaster (Pink)",
+    "brand": "Maarc",
+    "category": "laboratory",
+    "subcategory": "Laboratory Range",
+    "packaging": "",
+    "summary": "Die Stone Plaster (Pink) from Maarc. Type: IV – Specification:; Water/ Powder: 24-26ml/100gm; Mixing Time: 45 seconds wet.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "IV – Specification:"
+      },
+      {
+        "label": "Water/ Powder",
+        "value": "24-26ml/100gm"
+      },
+      {
+        "label": "Mixing Time",
+        "value": "45 seconds wet"
+      },
+      {
+        "label": "Working Time",
+        "value": "5 minutes dry"
+      },
+      {
+        "label": "Setting Time",
+        "value": "8-12 minutes"
+      },
+      {
+        "label": "Hard Set (Initial)",
+        "value": "30 Minutes"
+      },
+      {
+        "label": "Wet Compressive Strength",
+        "value": "400 kg/cm2"
+      },
+      {
+        "label": "Dry Compressive Strength",
+        "value": "800 kg/cm2"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://maarcdental.com/product/die-stone-plaster-pink/",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "maarcdental /wp-json/wc/store/v1/products page 1 of 2 (https://maarcdental.com/wp-json/wc/store/v1/products?limit=100&page=1, HTTP 200, 1090576 bytes, sha256 f5a472ad153c2825749f9ee024a5e010d4fd029f9d8b4a1b95ec150c844c1794) read 2026-12-02: product handle \"die-stone-plaster-pink\", SKU (none printed in the feed), product_type \"Laboratory Range\". 8 specifications taken verbatim from that product's own body_html (listed specification); page URL https://maarcdental.com/product/die-stone-plaster-pink/.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "maarc-model-stone-plaster-blue",
+    "name": "Model Stone Plaster (Blue)",
+    "brand": "Maarc",
+    "category": "laboratory",
+    "subcategory": "Laboratory Range",
+    "packaging": "",
+    "summary": "Model Stone Plaster (Blue) from Maarc. Type: III – Specification:; Hard Set (Initial): 30 Minutes; Water/ Powder: 26-28ml/100gm.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "III – Specification:"
+      },
+      {
+        "label": "Hard Set (Initial)",
+        "value": "30 Minutes"
+      },
+      {
+        "label": "Water/ Powder",
+        "value": "26-28ml/100gm"
+      },
+      {
+        "label": "Mixing Time",
+        "value": "60 seconds wet"
+      },
+      {
+        "label": "Working Time",
+        "value": "5 minutes dry"
+      },
+      {
+        "label": "Setting Time",
+        "value": "8-10 minutes"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://maarcdental.com/product/model-stone-plaster-blue/",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "maarcdental /wp-json/wc/store/v1/products page 1 of 2 (https://maarcdental.com/wp-json/wc/store/v1/products?limit=100&page=1, HTTP 200, 1090576 bytes, sha256 f5a472ad153c2825749f9ee024a5e010d4fd029f9d8b4a1b95ec150c844c1794) read 2026-12-02: product handle \"model-stone-plaster-blue\", SKU (none printed in the feed), product_type \"Laboratory Range\". 6 specifications taken verbatim from that product's own body_html (listed specification); page URL https://maarcdental.com/product/model-stone-plaster-blue/.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "maarc-ortho-white-stone-plaster",
+    "name": "Ortho White Stone Plaster",
+    "brand": "Maarc",
+    "category": "laboratory",
+    "subcategory": "Laboratory Range",
+    "packaging": "",
+    "summary": "Ortho White Stone Plaster from Maarc. Type: IV – Specification; Water/ Powder: 24-26ml/100gm; Mixing Time: 45 seconds wet.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "IV – Specification"
+      },
+      {
+        "label": "Water/ Powder",
+        "value": "24-26ml/100gm"
+      },
+      {
+        "label": "Mixing Time",
+        "value": "45 seconds wet"
+      },
+      {
+        "label": "Working Time",
+        "value": "5 minutes dry"
+      },
+      {
+        "label": "Setting Time",
+        "value": "8-12 minutes"
+      },
+      {
+        "label": "Hard Set (Initial)",
+        "value": "30 Minutes"
+      },
+      {
+        "label": "Wet Compressive Strength",
+        "value": "400 kg/cm2"
+      },
+      {
+        "label": "Dry Compressive Strength",
+        "value": "800 kg/cm2"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://maarcdental.com/product/ortho-white-stone-plaster/",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "maarcdental /wp-json/wc/store/v1/products page 1 of 2 (https://maarcdental.com/wp-json/wc/store/v1/products?limit=100&page=1, HTTP 200, 1090576 bytes, sha256 f5a472ad153c2825749f9ee024a5e010d4fd029f9d8b4a1b95ec150c844c1794) read 2026-12-02: product handle \"ortho-white-stone-plaster\", SKU (none printed in the feed), product_type \"Laboratory Range\". 8 specifications taken verbatim from that product's own body_html (listed specification); page URL https://maarcdental.com/product/ortho-white-stone-plaster/.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "maarc-dental-stone-plaster-green-yellow-and-off-white",
+    "name": "Dental Stone Plaster (Green, Yellow & Off White)",
+    "brand": "Maarc",
+    "category": "laboratory",
+    "subcategory": "Laboratory Range",
+    "packaging": "",
+    "summary": "Dental Stone Plaster (Green, Yellow & Off White) from Maarc. Type: III – Specification:; Water/Powder: 30ml/100gm; Mixing Time: 60 seconds wet.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "III – Specification:"
+      },
+      {
+        "label": "Water/Powder",
+        "value": "30ml/100gm"
+      },
+      {
+        "label": "Mixing Time",
+        "value": "60 seconds wet"
+      },
+      {
+        "label": "Working Time",
+        "value": "6 minutes dry"
+      },
+      {
+        "label": "Setting Time",
+        "value": "8 to 12 minutes"
+      },
+      {
+        "label": "Hard Set (Initial)",
+        "value": "30 Minutes"
+      },
+      {
+        "label": "Wet Compressive Strength",
+        "value": "250 kg/cm2"
+      },
+      {
+        "label": "Dry Compressive Strength",
+        "value": "500 kg/cm2"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://maarcdental.com/product/dental-stone-plaster-green-yellow-off-white/",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "maarcdental /wp-json/wc/store/v1/products page 1 of 2 (https://maarcdental.com/wp-json/wc/store/v1/products?limit=100&page=1, HTTP 200, 1090576 bytes, sha256 f5a472ad153c2825749f9ee024a5e010d4fd029f9d8b4a1b95ec150c844c1794) read 2026-12-02: product handle \"dental-stone-plaster-green-yellow-off-white\", SKU (none printed in the feed), product_type \"Laboratory Range\". 8 specifications taken verbatim from that product's own body_html (listed specification); page URL https://maarcdental.com/product/dental-stone-plaster-green-yellow-off-white/.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "maarc-plaster-of-paris",
+    "name": "Plaster of Paris",
+    "brand": "Maarc",
+    "category": "laboratory",
+    "subcategory": "Laboratory Range",
+    "packaging": "",
+    "summary": "Plaster of Paris from Maarc. Water/Powder: 58-60ml / 100gm; Mixing Time: 15 seconds wet; Pre-Mix Temperature: Pop and Water 25oC.",
+    "specs": [
+      {
+        "label": "Water/Powder",
+        "value": "58-60ml / 100gm"
+      },
+      {
+        "label": "Mixing Time",
+        "value": "15 seconds wet"
+      },
+      {
+        "label": "Pre-Mix Temperature",
+        "value": "Pop and Water 25oC"
+      },
+      {
+        "label": "Working Time",
+        "value": "3 minutes dry"
+      },
+      {
+        "label": "Setting Time",
+        "value": "5 to 6 minutes"
+      },
+      {
+        "label": "Hard Set (Initial)",
+        "value": "30 minutes"
+      },
+      {
+        "label": "Wet Compressive Strength",
+        "value": "150 kg/cm2"
+      },
+      {
+        "label": "Dry Compressive Strength",
+        "value": "300 kg/cm2"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://maarcdental.com/product/plaster-of-paris/",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "maarcdental /wp-json/wc/store/v1/products page 1 of 2 (https://maarcdental.com/wp-json/wc/store/v1/products?limit=100&page=1, HTTP 200, 1090576 bytes, sha256 f5a472ad153c2825749f9ee024a5e010d4fd029f9d8b4a1b95ec150c844c1794) read 2026-12-02: product handle \"plaster-of-paris\", SKU (none printed in the feed), product_type \"Laboratory Range\". 8 specifications taken verbatim from that product's own body_html (listed specification); page URL https://maarcdental.com/product/plaster-of-paris/.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "maarc-cold-cure-monomer",
+    "name": "Cold Cure Monomer",
+    "brand": "Maarc",
+    "category": "prosthodontics",
+    "subcategory": "Clinical Range",
+    "packaging": "",
+    "summary": "Cold Cure Monomer from Maarc. Product Type: Packing; Cold Cure Powder Clear: 100 gm, 400 gm, 500 gm, 1 kg, 3 kg, 5 kg; Cold Cure Powder Pink: 100 gm, 400 gm, 500 gm, 1 kg, 3 kg, 5 kg.",
+    "specs": [
+      {
+        "label": "Product Type",
+        "value": "Packing"
+      },
+      {
+        "label": "Cold Cure Powder Clear",
+        "value": "100 gm, 400 gm, 500 gm, 1 kg, 3 kg, 5 kg"
+      },
+      {
+        "label": "Cold Cure Powder Pink",
+        "value": "100 gm, 400 gm, 500 gm, 1 kg, 3 kg, 5 kg"
+      },
+      {
+        "label": "Cold Cure Powder Light Veined",
+        "value": "100 gm, 400 gm, 500 gm, 1 kg, 3 kg, 5 kg"
+      },
+      {
+        "label": "Cold Cure Liquid",
+        "value": "100 ml, 400 ml, 500 ml, 1 ltr, 3 ltr"
+      },
+      {
+        "label": "Cold Cure Universal Pack Clear",
+        "value": "400 g + 400 ml"
+      },
+      {
+        "label": "Cold Cure Universal Pack Pink",
+        "value": "400 g + 400 ml"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://maarcdental.com/product/cold-cure-monomer/",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "maarcdental /wp-json/wc/store/v1/products page 1 of 2 (https://maarcdental.com/wp-json/wc/store/v1/products?limit=100&page=1, HTTP 200, 1090576 bytes, sha256 f5a472ad153c2825749f9ee024a5e010d4fd029f9d8b4a1b95ec150c844c1794) read 2026-12-02: product handle \"cold-cure-monomer\", SKU (none printed in the feed), product_type \"Clinical Range\". 7 specifications taken verbatim from that product's own body_html (specification table); page URL https://maarcdental.com/product/cold-cure-monomer/.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "maarc-mta-mineral-trioxide-aggregate",
+    "name": "MTA (Mineral trioxide Aggregate )",
+    "brand": "Maarc",
+    "category": "endodontics",
+    "subcategory": "Clinical Range",
+    "packaging": "",
+    "summary": "MTA (Mineral trioxide Aggregate ) from Maarc. Packing: Product Code; MTA: 1 g powder, 5 ml liquid, measuring scoop; Pure Mineral Tech: No Discoloration.",
+    "specs": [
+      {
+        "label": "Packing",
+        "value": "Product Code"
+      },
+      {
+        "label": "MTA",
+        "value": "1 g powder, 5 ml liquid, measuring scoop"
+      },
+      {
+        "label": "Pure Mineral Tech",
+        "value": "No Discoloration"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://maarcdental.com/product/mta-mineral-trioxide-aggregate/",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "maarcdental /wp-json/wc/store/v1/products page 2 of 2 (https://maarcdental.com/wp-json/wc/store/v1/products?limit=100&page=2, HTTP 200, 561642 bytes, sha256 cd2d8b95c005243cc8995c4502562673f5fba444b06709ce4b9668765c5feb38) read 2026-12-02: product handle \"mta-mineral-trioxide-aggregate\", SKU 8601/001, product_type \"Clinical Range\". 3 specifications taken verbatim from that product's own body_html (specification table, listed specification); page URL https://maarcdental.com/product/mta-mineral-trioxide-aggregate/.",
+    "imagePermission": "none"
+  }
+]

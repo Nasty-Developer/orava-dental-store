@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "purexa-gum-serum-30ml-healthy-gums-toothpaste-100gm-and-bamboo-charcoal-toothbrush",
+    "name": "Gum Serum 30ml, Healthy Gums Toothpaste 100gm & Bamboo Charcoal Toothbrush",
+    "brand": "Purexa",
+    "category": "periodontics",
+    "subcategory": "Oral Care & Hygiene",
+    "packaging": "",
+    "summary": "Gum Serum 30ml, Healthy Gums Toothpaste 100gm & Bamboo Charcoal Toothbrush from Purexa. Complete Gum Care Combo: a thoughtfully curated set featuring three powerful products:; Herbal Gum Healing Astringent (Gum Paint): ✔ Bamboo Charcoal Toothbrush; Toothpaste: Brush twice daily for 2 minutes with the Bamboo Charcoal To",
+    "specs": [
+      {
+        "label": "Complete Gum Care Combo",
+        "value": "a thoughtfully curated set featuring three powerful products:"
+      },
+      {
+        "label": "Herbal Gum Healing Astringent (Gum Paint)",
+        "value": "✔ Bamboo Charcoal Toothbrush"
+      },
+      {
+        "label": "Toothpaste",
+        "value": "Brush twice daily for 2 minutes with the Bamboo Charcoal Toothbrush."
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://purexa.in/products/gum-care-combo",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "purexa /products.json page 1 of 1 (https://purexa.in/products.json?limit=250&page=1, HTTP 200, 729368 bytes, sha256 83dfeb098a9420334a13516e2b053d31bff43d89a05e0d8d303697082272ed21) read 2026-12-02: product handle \"gum-care-combo\", SKU GS1-HGTP1-BB1, product_type \"\". 3 specifications taken verbatim from that product's own body_html (listed specification); page URL https://purexa.in/products/gum-care-combo.",
+    "imagePermission": "none"
+  }
+]

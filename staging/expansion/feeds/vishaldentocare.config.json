@@ -1,0 +1,33 @@
+{
+  "site": "vishaldentocare",
+  "brand": "Vishal Dentocare",
+  "baseUrl": "https://vishaldentocare.com",
+  "feedPath": "/wp-json/wc/store/v1/products",
+  "feedShape": "woocommerce",
+  "feedQuery": "per_page={limit}&page={page}",
+  "limit": 100,
+  "pages": [1],
+  "sourceType": "manufacturer",
+  "sourceUrlFrom": "permalink",
+  "verifiedOn": "2026-12-02",
+  "ownershipMode": "single-brand-storefront",
+  "ownershipEvidence": "vishaldentocare.com is Vishal Dentocare's own storefront: all 79 products in the feed are Vishal Dentocare products (VARNISH F, Zircotec, VI-D-Fix, FLUOROHEX, Enseal, V-Consept, I-D-Fix and the rest of the Vishal range). The Store API publishes no brand taxonomy and no SKU field, so ownership is established by storefront, not by SKU prefix. All 79 product names and descriptions were scanned for third-party manufacturer names (3M, Dentsply, Ivoclar, GC, Kerr, Tokuyama, VOCO, Septodont, Ultradent, Shofu, Angelus, Meta Biomed, Coltene, Kuraray, BISCO, Pulpdent, Woodpecker, GDC, Waldent, Ammdent, Maarc, Prevest, Purexa, Orikam, Cotisen, Mani): zero hits, so the store retails no other brand and there is nothing to exclude.",
+  "notes": "Exclusion rule for a mixed store would be excludeSkuPrefixes / excludeBrandTags exactly as waldent.config.json does; it is empty here because the store sells only its own brand. A product whose own page prints fewer than 3 specifications is dropped, never padded.",
+  "ownSkuPrefixes": [],
+  "excludeSkuPrefixes": [],
+  "excludeBrandTags": [],
+  "subcategoryFromFirstCategory": true,
+  "defaultCategory": "consumables",
+  "categoryMap": {
+    "Oral hygiene": "preventive",
+    "Restorite": "restorative",
+    "Prosthodontic": "prosthodontics",
+    "Endodontics": "endodontics",
+    "Lubricants": "handpieces",
+    "Hemosthetic": "consumables",
+    "Tooth whitening and polishing": "whitening",
+    "Conservative": "restorative",
+    "Local/topical anesthetic": "anaesthetics",
+    "Disinfectant": "infection-control"
+  }
+}

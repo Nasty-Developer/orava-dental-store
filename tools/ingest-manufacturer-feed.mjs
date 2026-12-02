@@ -73,6 +73,11 @@ const OFFSET = arg("offset") ? Number(arg("offset")) : 0;
 const REFRESH = flag("refresh");
 const DRY = flag("dry");
 
+// A feed is not always Shopify's /products.json. `feedShape` selects the normaliser;
+// `ownershipMode` selects how a product is proven to be the brand's own.
+const SHAPE = cfg.feedShape || "shopify";
+const OWNERSHIP = cfg.ownershipMode || "sku";
+
 // ---------------------------------------------------------------- helpers
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -267,7 +272,10 @@ const cacheDir = path.join(ROOT, FEEDS, cfg.site);
 fs.mkdirSync(cacheDir, { recursive: true });
 
 async function fetchPage(page) {
-  const url = `${cfg.baseUrl}${cfg.feedPath}?limit=${cfg.limit}&page=${page}`;
+  const query = (cfg.feedQuery || "limit={limit}&page={page}")
+    .replace("{limit}", String(cfg.limit))
+    .replace("{page}", String(page));
+  const url = `${cfg.baseUrl}${cfg.feedPath}?${query}`;
   const cachePath = path.join(cacheDir, `products-page-${page}.json`);
   const metaPath = path.join(cacheDir, `products-page-${page}.meta.json`);
   if (!REFRESH && fs.existsSync(cachePath) && fs.existsSync(metaPath)) {
@@ -312,6 +320,36 @@ async function fetchPage(page) {
   throw new Error(`page ${page} could not be fetched: ${lastErr?.message}`);
 }
 
+// ---------------------------------------------------------------- feed shapes
+/**
+ * Normalises a non-Shopify feed object into the Shopify-ish shape the rest of the tool
+ * already understands (title, handle, body_html, product_type, tags, variants).
+ * Nothing is invented: every field is copied from the feed object, and __permalink is
+ * the feed's own product URL, which is what sourceUrl cites.
+ */
+function normaliseProduct(raw) {
+  if (SHAPE === "shopify") return raw;
+  if (SHAPE === "woocommerce") {
+    const cats = (raw.categories || []).map((c) => decodeEntities(c.name || "")).filter(Boolean);
+    const tags = (raw.tags || []).map((t) => decodeEntities(t.name || "")).filter(Boolean);
+    const brands = (raw.brands || []).map((b) => decodeEntities(b.name || "")).filter(Boolean);
+    const body = [raw.short_description || "", raw.description || ""].filter(Boolean).join("\n");
+    const varSku = raw.sku || (Array.isArray(raw.variations) && raw.variations[0] ? raw.variations[0].sku : "") || "";
+    return {
+      ...raw,
+      title: decodeEntities(raw.name || "").replace(/\s+/g, " ").trim(),
+      handle: raw.slug || String(raw.id),
+      body_html: body,
+      product_type: cats[0] || "",
+      tags: [...tags, ...brands],
+      variants: [{ sku: varSku, title: "" }],
+      __categories: cats,
+      __permalink: raw.permalink || "",
+    };
+  }
+  throw new Error(`unknown feedShape "${SHAPE}"`);
+}
+
 // ---------------------------------------------------------------- main
 const started = Date.now();
 console.log(`Feed ingest: ${cfg.site} (${cfg.brand})`);
@@ -323,16 +361,22 @@ for (const p of cfg.pages) pages.push(await fetchPage(p));
 const rawProducts = [];
 for (const pg of pages) {
   const json = JSON.parse(pg.body.toString("utf8"));
-  if (!Array.isArray(json.products)) throw new Error(`page ${pg.page}: no products array`);
-  for (const prod of json.products) rawProducts.push({ ...prod, __page: pg.page, __pageUrl: pg.url });
+  // Shopify wraps the page in { products: [...] }; the WooCommerce Store API returns
+  // the array itself. Both are a list of product objects.
+  const list = Array.isArray(json) ? json : json.products;
+  if (!Array.isArray(list)) throw new Error(`page ${pg.page}: no products array`);
+  for (const prod of list) rawProducts.push({ ...prod, __page: pg.page, __pageUrl: pg.url });
 }
 console.log(`Fetched ${rawProducts.length} product objects across ${pages.length} pages`);
 
 // de-duplicate the feed itself on handle
 const byHandle = new Map();
-for (const p of rawProducts) if (!byHandle.has(p.handle)) byHandle.set(p.handle, p);
+for (const p of rawProducts) {
+  const key = p.handle || p.slug || String(p.id);
+  if (!byHandle.has(key)) byHandle.set(key, p);
+}
 const feedDupes = rawProducts.length - byHandle.size;
-const products = [...byHandle.values()];
+const products = [...byHandle.values()].map(normaliseProduct);
 
 // ---- ownership filter
 const ownPrefixes = cfg.ownSkuPrefixes.map((x) => x.toUpperCase());
@@ -352,18 +396,27 @@ const excluded = { thirdPartySku: [], thirdPartyBrandTag: [], noSku: [] };
 const owned = [];
 for (const p of products) {
   const sku = skuOf(p);
-  if (!sku) { excluded.noSku.push({ handle: p.handle, title: p.title }); continue; }
-  const prefix = skuPrefix(sku);
-  if (excludedPrefixes.includes(prefix)) {
+  const prefix = sku ? skuPrefix(sku) : "";
+  // an excluded prefix is excluded under every ownership mode
+  if (prefix && excludedPrefixes.includes(prefix)) {
     excluded.thirdPartySku.push({ handle: p.handle, title: p.title, sku, prefix });
     continue;
   }
   const brandTags = (p.tags || []).filter((t) => /^brand_/i.test(t)).map((t) => t.toLowerCase());
   const hasForeignBrandTag = brandTags.some((t) => excludedBrandTags.has(t));
-  const ownBySku = ownPrefixes.includes(prefix);
-  if (!ownBySku) { excluded.thirdPartySku.push({ handle: p.handle, title: p.title, sku, prefix }); continue; }
   if (hasForeignBrandTag) {
     excluded.thirdPartyBrandTag.push({ handle: p.handle, title: p.title, sku });
+    continue;
+  }
+  if (OWNERSHIP === "single-brand-storefront") {
+    // The site is the manufacturer's own storefront and stocks no third party, so every
+    // product it lists is the brand's own. The config records the evidence for that.
+    owned.push(p);
+    continue;
+  }
+  if (!sku) { excluded.noSku.push({ handle: p.handle, title: p.title }); continue; }
+  if (!ownPrefixes.includes(prefix)) {
+    excluded.thirdPartySku.push({ handle: p.handle, title: p.title, sku, prefix });
     continue;
   }
   owned.push(p);
@@ -377,6 +430,9 @@ const catSlugs = new Set(
 function categoryOf(p) {
   const t = String(p.product_type || "").trim();
   if (t && cfg.categoryMap[t]) return { slug: cfg.categoryMap[t], via: `product_type "${t}"` };
+  for (const c of p.__categories || []) {
+    if (cfg.categoryMap && cfg.categoryMap[c]) return { slug: cfg.categoryMap[c], via: `category "${c}"` };
+  }
   for (const tag of p.tags || []) {
     if (cfg.tagCategoryMap && cfg.tagCategoryMap[tag]) {
       return { slug: cfg.tagCategoryMap[tag], via: `tag "${tag}"` };
@@ -405,7 +461,12 @@ function subcategoryOf(p, categorySlug) {
       }
     }
   }
+  if (cfg.subcategoryFromFirstCategory && (p.__categories || []).length) {
+    return { value: p.__categories[0], via: `category "${p.__categories[0]}"` };
+  }
   const t = String(p.product_type || "").trim();
+  if (t && !/^(combo|combo pack)$/i.test(t)) return { value: t, via: `product_type "${t}"` };
+  if (cfg.defaultSubcategory) return { value: cfg.defaultSubcategory, via: "config default" };
   if (t) return { value: t, via: `product_type "${t}"` };
   return { value: cfg.brand, via: "brand fallback" };
 }
@@ -467,6 +528,10 @@ for (const p of owned) {
   if (near) { skips.nearDuplicate.push({ handle: p.handle, title, sku, ...near }); continue; }
 
   const pageMeta = pages.find((pg) => pg.page === p.__page);
+  const productUrl =
+    cfg.sourceUrlFrom === "permalink" && p.__permalink
+      ? p.__permalink
+      : `${cfg.baseUrl}/products/${p.handle}`;
   const variantNote = (p.variants || []).length > 1 ? ` (1 of ${p.variants.length} variants)` : "";
   const summarySpecs = specs.slice(0, 3).map((s) => `${s.label}: ${s.value}`).join("; ");
   const summary = `${title} from ${cfg.brand}${packaging ? `, supplied as ${packaging}` : ""}. ${summarySpecs}.`
@@ -483,16 +548,16 @@ for (const p of owned) {
     summary,
     specs: specs.map(({ label, value }) => ({ label, value })),
     price: null,
-    sourceUrl: `${cfg.baseUrl}/products/${p.handle}`,
+    sourceUrl: productUrl,
     sourceType: cfg.sourceType || "manufacturer",
     verifiedOn: cfg.verifiedOn,
     verificationNote:
       `${cfg.site} ${cfg.feedPath} page ${p.__page} of ${cfg.pages.length} ` +
       `(${cfg.baseUrl}${cfg.feedPath}?limit=${cfg.limit}&page=${p.__page}, HTTP ${pageMeta.status}, ` +
       `${pageMeta.bytes} bytes, sha256 ${pageMeta.sha256}) read ${cfg.verifiedOn}: product handle "${p.handle}", ` +
-      `SKU ${sku}${variantNote}, product_type "${p.product_type || ""}". ` +
+      `SKU ${sku || "(none printed in the feed)"}${variantNote}, product_type "${p.product_type || ""}". ` +
       `${specs.length} specifications taken verbatim from that product's own body_html ` +
-      `(${[...new Set(specs.map((s) => s.source))].join(", ")}); page URL ${cfg.baseUrl}/products/${p.handle}.`,
+      `(${[...new Set(specs.map((s) => s.source))].join(", ")}); page URL ${productUrl}.`,
     imagePermission: "none",
     _page: p.__page,
     _sku: sku,

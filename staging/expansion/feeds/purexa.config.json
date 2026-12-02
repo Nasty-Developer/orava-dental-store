@@ -1,0 +1,29 @@
+{
+  "site": "purexa",
+  "brand": "Purexa",
+  "baseUrl": "https://purexa.in",
+  "feedPath": "/products.json",
+  "feedShape": "shopify",
+  "limit": 250,
+  "pages": [1],
+  "sourceType": "manufacturer",
+  "verifiedOn": "2026-12-02",
+  "ownershipMode": "single-brand-storefront",
+  "ownershipEvidence": "purexa.in is Purexa's own Shopify storefront. The feed's vendor field is PUREXA (77 products), PUREXA Oral Care (14) and purexa.in (1) for all 92 products, i.e. every listing is the brand's own. No product carries a third-party brand tag. Purexa's SKUs are bundle composition strings (e.g. AO250-FMX1+AO250-LMX1+BBX2+CWTPX1+FLSX1), so there is no usable SKU prefix series and ownership rests on the vendor field.",
+  "notes": "Exclusion rule for a mixed store would be excludeSkuPrefixes / excludeBrandTags exactly as waldent.config.json does; empty here because every listing is vendor PUREXA. Purexa is a consumer oral-care range (toothpastes, mouthwashes, whitening strips, brushes), so it maps to preventive/whitening/periodontics; products whose page prints fewer than 3 factual specifications are dropped rather than padded.",
+  "ownSkuPrefixes": [],
+  "excludeSkuPrefixes": [],
+  "excludeBrandTags": [],
+  "defaultCategory": "preventive",
+  "defaultSubcategory": "Oral Care & Hygiene",
+  "titleCategoryRules": [
+    { "match": "whitening", "category": "whitening" },
+    { "match": "gum serum", "category": "periodontics" },
+    { "match": "mouthwash", "category": "preventive" },
+    { "match": "toothpaste", "category": "preventive" },
+    { "match": "toothbrush", "category": "preventive" },
+    { "match": "tongue", "category": "preventive" },
+    { "match": "gift box", "category": "clinic-kits" }
+  ],
+  "categoryMap": {}
+}
