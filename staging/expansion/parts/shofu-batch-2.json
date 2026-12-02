@@ -1,0 +1,634 @@
+[
+  {
+    "slug": "shofu-fl-bond-ii",
+    "name": "FL-Bond II",
+    "brand": "Shofu",
+    "category": "restorative",
+    "subcategory": "Bonding Agent",
+    "packaging": "FL-Bond II Complete Set [PN 1306] Contains: FL-Bond II Primer 5ml, FL-Bond II Bonding Agent 5ml, Micro Applicators, Dish with cover and Step card",
+    "summary": "FL-Bond II — The 2-step, self-etching, radiopaque, fluoride releasing adhesive system features a unique Primer and Bonding Agent for an excellent bond to both enamel and dentin with a secure marginal seal in anterior and posterior restorations.. Listed in Shofu's own catalogue under bonding agent.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "The 2-step, self-etching, radiopaque, fluoride releasing adhesive system features a unique Primer and Bonding Agent for an excellent bond to both enamel and dentin with a secure marginal seal in anterior and posterior restorations."
+      },
+      {
+        "label": "Complete set",
+        "value": "FL-Bond II Primer 5ml, FL-Bond II Bonding Agent 5ml, Micro Applicators, Dish with cover and Step card"
+      },
+      {
+        "label": "Application time",
+        "value": "35 seconds"
+      },
+      {
+        "label": "Filler load",
+        "value": "40% specially modified S-PRG fillers"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 20, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-beautibond",
+    "name": "BeautiBond",
+    "brand": "Shofu",
+    "category": "restorative",
+    "subcategory": "Bonding Agent",
+    "packaging": "BeautiBond Set [PN 1781] Contains: BeautiBond 6ml, V-Dish x 25 Microtip Fine (Handle x 1, Application Tips x 50)",
+    "summary": "BeautiBond — An innovative self-etching HEMA free “All-in-One” adhesive provides a stable and durable bond in anterior as well as posterior restoration.. Listed in Shofu's own catalogue under bonding agent.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "An innovative self-etching HEMA free “All-in-One” adhesive provides a stable and durable bond in anterior as well as posterior restoration."
+      },
+      {
+        "label": "Set contents",
+        "value": "BeautiBond 6ml, V-Dish x 25 Microtip Fine (Handle x 1, Application Tips x 50)"
+      },
+      {
+        "label": "Application time",
+        "value": "30 second application technique"
+      },
+      {
+        "label": "Bond layer",
+        "value": "thin 5μm bonding layer"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 20, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-az-primer",
+    "name": "AZ Primer",
+    "brand": "Shofu",
+    "category": "restorative",
+    "subcategory": "Cementation Primer",
+    "packaging": "Bottle of 5ml [PN 3232]",
+    "summary": "AZ Primer — A unique innovation specifically created to provide a stable and dependable bond with all-ceramic zirconia and alumina restorations.. Listed in Shofu's own catalogue under cementation primer.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A unique innovation specifically created to provide a stable and dependable bond with all-ceramic zirconia and alumina restorations."
+      },
+      {
+        "label": "Pack",
+        "value": "Bottle of 5ml [PN 3232]"
+      },
+      {
+        "label": "Monomer",
+        "value": "6-MPHA monomer"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 21, left column. Product name and descriptor taken verbatim from the page; each of the 3 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-porcelain-primer",
+    "name": "Porcelain Primer",
+    "brand": "Shofu",
+    "category": "restorative",
+    "subcategory": "Cementation Primer",
+    "packaging": "Bottle of 5ml [PN 3234]",
+    "summary": "Porcelain Primer — Contains silane coupling agent to prime feldspathic porcelain and indirect composite restorations to enhance bond strength during intra-oral cementation or repair of restorations.. Listed in Shofu's own catalogue under cementation primer.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Contains silane coupling agent to prime feldspathic porcelain and indirect composite restorations to enhance bond strength during intra-oral cementation or repair of restorations."
+      },
+      {
+        "label": "Pack",
+        "value": "Bottle of 5ml [PN 3234]"
+      },
+      {
+        "label": "Agent",
+        "value": "silane coupling agent"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 21, left column. Product name and descriptor taken verbatim from the page; each of the 3 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-m-l-primer",
+    "name": "M.L. Primer",
+    "brand": "Shofu",
+    "category": "restorative",
+    "subcategory": "Cementation Primer",
+    "packaging": "Bottle of 5ml [PN 1740]",
+    "summary": "M.L. Primer — A single bottle metal bonding primer, which enhances the bonding of resin materials to a wide variety of dental metals such as semi- precious metal, precious metal and non-precious metal.. Listed in Shofu's own catalogue under cementation primer.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A single bottle metal bonding primer, which enhances the bonding of resin materials to a wide variety of dental metals such as semi- precious metal, precious metal and non-precious metal."
+      },
+      {
+        "label": "Pack",
+        "value": "Bottle of 5ml [PN 1740]"
+      },
+      {
+        "label": "Metals",
+        "value": "semi- precious metal, precious metal and non-precious metal"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 21, left column. Product name and descriptor taken verbatim from the page; each of the 3 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-resicem",
+    "name": "ResiCem",
+    "brand": "Shofu",
+    "category": "restorative",
+    "subcategory": "Resin Cement",
+    "packaging": "ResiCem Basic Set [PN 3220] Contains: 2 syringes ResiCem Paste (Clear) 5ml, Primer A – 3ml, Primer B – 2.5ml, Auto-Mix Tips x 20",
+    "summary": "ResiCem — This radiopaque, dual cure resin cement offers exceptional handling with an ideal thixotropic nature, excellent viscosity with no slump under pressure and efficient removal without smearing or sticking.. Listed in Shofu's own catalogue under resin cement.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "This radiopaque, dual cure resin cement offers exceptional handling with an ideal thixotropic nature, excellent viscosity with no slump under pressure and efficient removal without smearing or sticking."
+      },
+      {
+        "label": "Film thickness",
+        "value": "9μ"
+      },
+      {
+        "label": "Shades",
+        "value": "Clear and Ivory shades"
+      },
+      {
+        "label": "Basic set",
+        "value": "2 syringes ResiCem Paste (Clear) 5ml, Primer A – 3ml, Primer B – 2.5ml, Auto-Mix Tips x 20"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 22, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-beauticem-sa",
+    "name": "BeautiCem SA",
+    "brand": "Shofu",
+    "category": "restorative",
+    "subcategory": "Resin Cement",
+    "packaging": "Auto-Mixing Syringe 5ml Set Contains: Mixing Tip x 10, Step Card x 1",
+    "summary": "BeautiCem SA — A self-etch, self-adhesive, dual-cure resin cement that guarantees a simple, fast and reliable adhesion for a variety of substrates ranging from tooth structure (enamel and dentin) to metal, indirect resins and ceramics, without fear of post- operative sensitivity.. Listed in Shofu's own catalogue under resin cement.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A self-etch, self-adhesive, dual-cure resin cement that guarantees a simple, fast and reliable adhesion for a variety of substrates ranging from tooth structure (enamel and dentin) to metal, indirect resins and ceramics, without fear of post- operative sensitivity."
+      },
+      {
+        "label": "Bonding layer",
+        "value": "11.8 μ"
+      },
+      {
+        "label": "Shades",
+        "value": "Clear [PN 3213] and Ivory [PN 3214]"
+      },
+      {
+        "label": "Hand-mix set",
+        "value": "Hand-Mix Syringe 9ml Set"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 23, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-hy-bond-resiglass",
+    "name": "Hy-Bond Resiglass",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Luting Cement",
+    "packaging": "Hy-Bond Resiglass Set Contains: Powder 15gm & Liquid 8.6ml [PN 1103], Mixing Pad",
+    "summary": "Hy-Bond Resiglass — A newly formulated Resin Modified Glass Ionomer (RMGI) Cement for luting metal-ceramic, full metal and metal-free crowns, bridges, inlays and onlays.. Listed in Shofu's own catalogue under luting cement.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A newly formulated Resin Modified Glass Ionomer (RMGI) Cement for luting metal-ceramic, full metal and metal-free crowns, bridges, inlays and onlays."
+      },
+      {
+        "label": "Set contents",
+        "value": "Powder 15gm & Liquid 8.6ml [PN 1103]"
+      },
+      {
+        "label": "Refill powder",
+        "value": "Powder 15gm [PN 1104]"
+      },
+      {
+        "label": "Cement type",
+        "value": "Resin Modified Glass Ionomer (RMGI) Cement"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 24, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-hy-bond-glasionomer-cx",
+    "name": "Hy-Bond GlasIonomer CX",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Luting Cement",
+    "packaging": "Hy-Bond Glaslonomer CX 1-1 Set Contains: Powder 45gm & Liquid 25ml [PN 1190], Mixing Pad, Spatula",
+    "summary": "Hy-Bond GlasIonomer CX — An enhanced glass ionomer luting cement for permanent cementation designed to provide an excellent marginal seal and minimize postoperative sensitivity.. Listed in Shofu's own catalogue under luting cement.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "An enhanced glass ionomer luting cement for permanent cementation designed to provide an excellent marginal seal and minimize postoperative sensitivity."
+      },
+      {
+        "label": "Film thickness",
+        "value": "18 microns"
+      },
+      {
+        "label": "Set contents",
+        "value": "Powder 45gm & Liquid 25ml [PN 1190]"
+      },
+      {
+        "label": "Fluoride",
+        "value": "High fluoride release"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 24, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-glasionomer-cx-plus-capsules",
+    "name": "GlasIonomer CX-Plus Capsules",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Luting Cement",
+    "packaging": "Refill pack x 50 capsules (0.53gm / Capsule) [PN 3277]",
+    "summary": "GlasIonomer CX-Plus Capsules — A time-tested luting cement now available in capsules for cementation of crown & bridge work, inlays and orthodontic appliances while assuring ease of application and a consistent bubble-free mix every time.. Listed in Shofu's own catalogue under luting cement.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A time-tested luting cement now available in capsules for cementation of crown & bridge work, inlays and orthodontic appliances while assuring ease of application and a consistent bubble-free mix every time."
+      },
+      {
+        "label": "Film thickness",
+        "value": "15 micron"
+      },
+      {
+        "label": "Shelf life",
+        "value": "3 years"
+      },
+      {
+        "label": "Capsule weight",
+        "value": "0.53gm / Capsule"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 25, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-hy-bond-polycarboxylate-cement",
+    "name": "Hy-Bond Polycarboxylate Cement",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Luting Cement",
+    "packaging": "Hy-Bond Polycarboxylate Cement 1-1 Set Contains: Powder 60gm & 40gm [PN 1160], Mixing Pad, Spatula",
+    "summary": "Hy-Bond Polycarboxylate Cement — Designed specifically for successful cementation of cast restorations and orthodontic appliances.. Listed in Shofu's own catalogue under luting cement.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Designed specifically for successful cementation of cast restorations and orthodontic appliances."
+      },
+      {
+        "label": "Additive",
+        "value": "Hy-Agent additive (tannin-fluoride)"
+      },
+      {
+        "label": "Set contents",
+        "value": "Powder 60gm & 40gm [PN 1160]"
+      },
+      {
+        "label": "Film thickness",
+        "value": "very low film thickness"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 25, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-hy-bond-zinc-phosphate-cement",
+    "name": "Hy-Bond Zinc Phosphate Cement",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Luting Cement",
+    "packaging": "Hy-Bond Zinc Phosphate Cement 1-1 Set Contains: Powder 60gm & Liquid 40gm [PN 1170]",
+    "summary": "Hy-Bond Zinc Phosphate Cement — Traditional Luting agent for cementation of cast restorations and orthodontic appliances.. Listed in Shofu's own catalogue under luting cement.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Traditional Luting agent for cementation of cast restorations and orthodontic appliances."
+      },
+      {
+        "label": "Set contents",
+        "value": "Powder 60gm & Liquid 40gm [PN 1170]"
+      },
+      {
+        "label": "Additive",
+        "value": "tannin-fluoride"
+      },
+      {
+        "label": "Dentin application",
+        "value": "applied directly over freshly-cut dentin"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 26, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-hy-bond-temporary-cement-soft",
+    "name": "Hy-Bond Temporary Cement (Soft)",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Luting Cement",
+    "packaging": "Hy-Bond Temporary Cement (SOFT) 1-1 Set Contains: Powder 125gm & Liquid 70gm [PN 1173], Mixing Pad, Spatula",
+    "summary": "Hy-Bond Temporary Cement (Soft) — A non-eugenol, polycarboxylate based temporary cement designed for temporary cementation, indirect pulp capping and temporary sealing of prepared cavities as an intermediate restorative.. Listed in Shofu's own catalogue under luting cement.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A non-eugenol, polycarboxylate based temporary cement designed for temporary cementation, indirect pulp capping and temporary sealing of prepared cavities as an intermediate restorative."
+      },
+      {
+        "label": "Base",
+        "value": "non-eugenol, polycarboxylate based temporary cement"
+      },
+      {
+        "label": "Set contents",
+        "value": "Powder 125gm & Liquid 70gm [PN 1173]"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 26, left column. Product name and descriptor taken verbatim from the page; each of the 3 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-tray-resin-ii",
+    "name": "Tray Resin II",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Tray Material",
+    "packaging": "Individually packed in: Powder 1kg container, Liquid in 500ml bottle",
+    "summary": "Tray Resin II — Specifically created for fabrication of individual tray and trial plate to achieve a smooth and delicate tray surface.. Listed in Shofu's own catalogue under tray material.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Specifically created for fabrication of individual tray and trial plate to achieve a smooth and delicate tray surface."
+      },
+      {
+        "label": "Colour",
+        "value": "Available in: Blue"
+      },
+      {
+        "label": "Pack",
+        "value": "Powder 1kg container, Liquid in 500ml bottle"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 27, left column. Product name and descriptor taken verbatim from the page; each of the 3 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-provinice",
+    "name": "Provinice",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Provisional Restorative Resin",
+    "packaging": "Individually packed in: Powder 50gm & 250gm Liquid 100ml & 250ml",
+    "summary": "Provinice — Designed to provide provisional restorations with superior aesthetics, occlusal function and pulp protection after tooth preparation.. Listed in Shofu's own catalogue under provisional restorative resin.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Designed to provide provisional restorations with superior aesthetics, occlusal function and pulp protection after tooth preparation."
+      },
+      {
+        "label": "Shades",
+        "value": "A1, A2, A3, A3.5, Incisal, 56"
+      },
+      {
+        "label": "Working time",
+        "value": "working time of 3 minutes"
+      },
+      {
+        "label": "Pack",
+        "value": "Powder 50gm & 250gm Liquid 100ml & 250ml"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 27, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-quick-resin-a",
+    "name": "Quick Resin A",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Provisional Restorative Resin",
+    "packaging": "Quick Resin A Powder 50gm 23 (Enamel), 29 (Dentin), 32 (Dark Dentin)",
+    "summary": "Quick Resin A — A chemical cure powder-liquid type acrylic resin for temporary crown and bridge, temporary veneers and individual tray fabrication for abutment tooth impressions.. Listed in Shofu's own catalogue under provisional restorative resin.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A chemical cure powder-liquid type acrylic resin for temporary crown and bridge, temporary veneers and individual tray fabrication for abutment tooth impressions."
+      },
+      {
+        "label": "Setting time",
+        "value": "setting time of 5 to 7 minutes"
+      },
+      {
+        "label": "Shades",
+        "value": "23 (Enamel), 29 (Dentin), 32 (Dark Dentin)"
+      },
+      {
+        "label": "Powder pack",
+        "value": "Quick Resin A Powder 50gm"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 27, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-tissue-conditioner-ii",
+    "name": "Tissue Conditioner II",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Denture Reline Material",
+    "packaging": "Tissue Conditioner ll Set Contains: Powder 120gm & Liquid 100ml, Mixing Spatula, Measuring Cup, Mixing Cup, Dropper",
+    "summary": "Tissue Conditioner II — A self cure powder-liquid type material for tissue treatment, functional impression and for temporary rebasing, relining and conditioning in one.. Listed in Shofu's own catalogue under denture reline material.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A self cure powder-liquid type material for tissue treatment, functional impression and for temporary rebasing, relining and conditioning in one."
+      },
+      {
+        "label": "Colours",
+        "value": "Pink or White Color"
+      },
+      {
+        "label": "Set contents",
+        "value": "Powder 120gm & Liquid 100ml"
+      },
+      {
+        "label": "Primer",
+        "value": "Primer is available separately in 7ml each"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 28, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-denture-liner",
+    "name": "Denture Liner",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Denture Reline Material",
+    "packaging": "Denture Liner 1-1 Set Contains: Powder 80gm, Liquid 50ml, Adhesive 10ml, Hardener (Accelerator-1gm x 50pkt), Mixing Cup, Measuring Jar, Brush, Spatula, Dropper",
+    "summary": "Denture Liner — A chemical cure powder – liquid type acrylic hard relining material for dentures.. Listed in Shofu's own catalogue under denture reline material.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A chemical cure powder – liquid type acrylic hard relining material for dentures."
+      },
+      {
+        "label": "Acrylic",
+        "value": "MMA free acrylic material"
+      },
+      {
+        "label": "Heat generation",
+        "value": "low heat generation of only 37.6 ºC"
+      },
+      {
+        "label": "Set contents",
+        "value": "Powder 80gm, Liquid 50ml, Adhesive 10ml"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 28, left column. Product name and descriptor taken verbatim from the page; each of the 4 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-provinice-gum-colours",
+    "name": "Provinice Gum Colours",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Provisional Restorative Resin",
+    "packaging": "Individually packed in: Powder 50gm & 250gm Liquid 100ml & 250ml",
+    "summary": "Provinice Gum Colours — Gum colour range of Provinice, a self cure powder-liquid type acrylic resin suitable for repair of dentures, extension of denture rim, restoration of bulge, etc.. Listed in Shofu's own catalogue under provisional restorative resin.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Gum colour range of Provinice, a self cure powder-liquid type acrylic resin suitable for repair of dentures, extension of denture rim, restoration of bulge, etc."
+      },
+      {
+        "label": "Gum colours",
+        "value": "U2 (light pink), U3 (pink), 8S (gumy pink), 3S (base pink)"
+      },
+      {
+        "label": "Working time",
+        "value": "working time of 3 minutes"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 29, left column. Product name and descriptor taken verbatim from the page; each of the 3 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  },
+  {
+    "slug": "shofu-quick-resin-b",
+    "name": "Quick Resin B",
+    "brand": "Shofu",
+    "category": "prosthodontics",
+    "subcategory": "Denture Base Acrylic",
+    "packaging": "Quick Resin B Powder 100gm",
+    "summary": "Quick Resin B — A fast setting self-cure acrylic resin material for rebasing denture base, repair of dentures, dislodged or fractured prosthetic teeth, loosened clasp, broken plates, extension and projection of denture border, etc.. Listed in Shofu's own catalogue under denture base acrylic.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "A fast setting self-cure acrylic resin material for rebasing denture base, repair of dentures, dislodged or fractured prosthetic teeth, loosened clasp, broken plates, extension and projection of denture border, etc."
+      },
+      {
+        "label": "Shades",
+        "value": "Shade No.2 (pink), 3 (dark pink), C2 (clear light pink), C3 (clear pink), R2 (real pink), U2 (light pink), U3 (pink)"
+      },
+      {
+        "label": "Powder pack",
+        "value": "Quick Resin B Powder 100gm"
+      }
+    ],
+    "price": null,
+    "sourceUrl": "https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf",
+    "sourceType": "manufacturer",
+    "verifiedOn": "2026-12-02",
+    "verificationNote": "Read from Shofu's own catalogue PDF, https://www.shofu.com.sg/wp-content/uploads/2019/12/SHOFU-Clinical-Catalogue.pdf, PDF page 29, left column. Product name and descriptor taken verbatim from the page; each of the 3 specifications is a value printed on that page, re-found in its text layer.",
+    "imagePermission": "none"
+  }
+]
