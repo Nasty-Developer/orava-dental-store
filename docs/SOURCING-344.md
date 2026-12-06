@@ -27,6 +27,10 @@ Catalogue total is unchanged at 344 rows. Waldent is the first completed slice;
 the remaining 306 rows are still without provenance and are tracked here as
 "not started", not as verified.
 
+> This first table is the state after the Waldent slice and is kept as a snapshot.
+> The current counts are in "Batch 4 — 2026-12-06" at the end of this file:
+> 87 verified, 27 flagged, 230 not started.
+
 ## Waldent slice — 2026-11-24
 
 Scope: every row in `src/data/catalogue/*.ts` whose brand begins with
@@ -297,3 +301,128 @@ Sinus Lift Instruments) contains no membrane placement instrument. Method record
 Checks: zero price lines changed, zero deletions, `npx tsc --noEmit` clean,
 `node tools/check-expansion.mjs` unchanged (the published catalogue rows are not part
 of the staging proposal).
+
+## Batch 4 — 2026-12-06 (Maarc, Vishal Dentocare, Labodent, Samit Products)
+
+Scope: the next live rows in brand-count order after the closed slices — Labodent (7),
+Vishal Dentocare (6), Maarc (6) and Samit Products (5). The three brands that follow
+Oracraft add up to 19, so Samit Products' 5 rows were taken as well (24 rows in total)
+rather than splitting one brand across two batches.
+
+Result: **12 verified, 12 flagged, 0 not started in these four brands.**
+
+### Current state (authoritative, after batch 4)
+
+| Brand slice | Rows | Verified | Flagged | Not started |
+| --- | --- | --- | --- | --- |
+| Waldent family | 38 | 34 | 4 | 0 |
+| GDC | 21 | 19 | 2 | 0 |
+| Woodpecker | 10 | 3 | 7 | 0 |
+| Oracraft | 8 | 7 | 1 | 0 |
+| Ammdent | 7 | 6 | 1 | 0 |
+| Labodent | 7 | 0 | 7 | 0 |
+| Jull-Dent | 6 | 6 | 0 | 0 |
+| Maarc | 6 | 6 | 0 | 0 |
+| Vishal Dentocare | 6 | 6 | 0 | 0 |
+| Samit Products | 5 | 0 | 5 | 0 |
+| All other brands | 230 | 0 | 0 | 230 |
+| **Total** | **344** | **87** | **27** | **230** |
+
+The tables in the earlier sections of this file are snapshots taken at the time of
+that batch; this one is the current count. Counts were recomputed from
+`src/data/catalogue/*.ts` after the batch: 87 rows carry a `source` plus a
+`verification` block, 27 carry `verification.method: "unverified - no manufacturer
+page found"` with no `source`, and 230 have neither.
+
+### Maarc — 6 of 6 verified
+
+Source of record: `maarcdental.com`, Maarc Dental (Shiva Products, 214 Bluebell
+Industrial Estate, Vasai East, Palghar). Every row was located in the manufacturer's
+own `product-sitemap.xml` (154 URLs) and the page was then opened and read.
+
+| Row | Manufacturer URL |
+| --- | --- |
+| `maarc-applicator-tips-pack-of-10-9601-010` (9601/010) | https://maarcdental.com/product/applicator-tips/ |
+| `maarc-twin-kleen-18-root-canal-irrigant-3032-250` (3032/250) | https://maarcdental.com/product/twin-kleen-18-250ml/ |
+| `maarc-bite-wafers-bite-registration-wax-2210-010` (2210/010) | https://maarcdental.com/product/bite-wafers/ |
+| `maarc-bite-rims-bite-registration-wax-2214-010` (2214/010) | https://maarcdental.com/product/bite-rims/ |
+| `maarc-casting-wax-sheets-2206-200` (2206/200) | https://maarcdental.com/product/casting-wax/ |
+| `maarc-pro-paste-prophylaxis-paste-9002-090` (9002/090) | https://maarcdental.com/product/pro-paste-prophylaxis-paste/ |
+
+All six returned HTTP 200 on 2026-12-06 and every SKU matched the row exactly. One
+property of this site matters for the next batch: the product page body prints only
+the product name and breadcrumb — no description and no SKU — while the SKU and the
+description are served in the manufacturer's own product record for that same page
+(`/wp-json/wc/store/v1/products?slug=<slug>`). Both were read, so each note records
+the page title actually returned plus the SKU from the manufacturer's own record for
+that URL. Naming differences recorded rather than smoothed over: the manufacturer
+titles 2206/200 "Casting Wax" where the row says "Casting Wax Sheets"; 2214/010 is
+"Bite Rims" with no "Bite Registration Wax" suffix and its manufacturer record shows a
+price of 0.00 INR (no price set) — recorded as seen, and the row's price was not
+touched; 2210/010 is "Bite Wafers" described as an impression wax, not "Bite
+Registration Wax".
+
+### Vishal Dentocare — 6 of 6 verified
+
+Source of record: `vishaldentocare.com`, the manufacturer's own storefront (80 product
+URLs in `product-sitemap.xml`). All six returned HTTP 200 on 2026-12-06.
+
+| Row | Manufacturer URL |
+| --- | --- |
+| `vishal-dentocare-arti-prick-cartridges` | https://vishaldentocare.com/product/inj-arti-prick-cartridges-articaine-hcl-4-and-adrenaline-1-100000-local-anesthetic-cartridges-2/ |
+| `vishal-dentocare-gel-topical-anaesthetic` | https://vishaldentocare.com/product/vishal-care-gel-benzocaine-topical-anesthetic-gel/ |
+| `vishal-dentocare-cmcp` | https://vishaldentocare.com/product/cmcp-para-chlorophenol-camphor-safeguard-dentine-post-cavity-prep-2/ |
+| `vishal-dentocare-quick-seal-root-canal-sealer-with-dexamethasone` | https://vishaldentocare.com/product/quick-seal-root-canal-sealer-with-dexamethasone/ |
+| `vishal-dentocare-v-carie-solve` | https://vishaldentocare.com/product/v%E2%80%90-carie%E2%80%90-solve-chemo-mechanical-removal-of-dental-caries/ |
+| `vishal-dentocare-peripack` | https://vishaldentocare.com/product/peripack-periodontal-pack/ |
+
+This site prints **no SKU anywhere** — not in the page title, not in the body, not in
+the store API record — so each row is matched on the product name in the page title,
+and the notes say so instead of implying a SKU match. Naming differences recorded:
+the manufacturer's anaesthetic gel is "Vishal Care Gel – Benzocaine Topical Anesthetic
+Gel" (the row's "2-5%" concentration is not printed on the page and is not
+re-asserted); the cartridges are "Inj. Arti Prick Cartridges – Articaine HCL 4% and
+Adrenaline 1:1,00,000" with no pack size printed; V‐CARIE‐SOLVE is filed by the
+manufacturer under *Oral hygiene* while the row sits in pedodontics, and its slug uses
+U+2010 hyphens, so the URL must be requested percent-encoded (the sitemap lists it with
+literal hyphens and both resolve to the same page).
+
+### Labodent — 7 flagged
+
+No manufacturer page exists to cite. `labodent.com` is a parked GoDaddy lander (HTTP
+200 serving only a script redirect to `/lander`, which answers HTTP 307) with no
+catalogue, product page or sitemap; `labodent.in` answers HTTP 200 but is a GoDaddy
+website-builder placeholder titled "labodent.in" with no products; the domain has no
+indexed pages; and no downloadable Labodent catalogue PDF could be found. The brand is
+visible only on retailer and marketplace listings, which may not be the source of
+record. All 7 rows carry `method: "unverified - no manufacturer page found"`, no
+`source`, and a note naming the checks and the model code that could not be located
+(DMLS CoCr powder 15-53µm 5 kg, ALN Nexy-type burs, DLC Roland-type burs, SD-210/8GL
+compressor, BT-M4H37LN micromotor, ST-C A1 zirconia discs, Glaze Paste 15 g).
+
+### Samit Products — 5 flagged
+
+No manufacturer website exists at all: `samitproducts.com`, `samitproducts.in`,
+`samitdental.com`, `samitdental.in`, `samit.co.in`, `samitdentalproducts.com` and
+`samit.co` do not resolve, and `samit.in` belongs to an unrelated geoscience company.
+The firm (E-64, Flatted Factory Complex, Jhandewalan, New Delhi 110055) appears only
+in trade directories and on retailer and marketplace listings, which cannot be the
+source of record, and no Samit catalogue PDF was found. All 5 rows are flagged with
+the reason recorded and no source.
+
+### What this batch changes for the next one
+
+- A brand with **no web presence at all** is a different failure from a brand behind a
+  bot check or a thin page. Labodent and Samit Products cannot be verified by any
+  amount of searching; they need an owner decision (drop, or keep flagged), not another
+  worker run. Together they are 12 of the 27 flagged rows.
+- `maarcdental.com` is a clean WooCommerce source and worth reusing: the product
+  sitemap lists every URL and the store API carries the SKU that the page body omits.
+- `vishaldentocare.com` publishes no SKUs, so for that brand a name-in-title match is
+  the strongest evidence available; the notes say so rather than implying more.
+
+Checks: zero price lines changed (`git diff` for added `price:` lines = 0), zero
+deletions, `npx tsc --noEmit` clean before each of the four pushes, and each commit
+confirmed on the remote with `git ls-remote origin refs/heads/main`:
+`a46e8b4` (Maarc), `0a09f1a` (Vishal Dentocare), `ff185b5` (Labodent), `ca8dedc`
+(Samit Products). This document update is the commit immediately after `ca8dedc`.
