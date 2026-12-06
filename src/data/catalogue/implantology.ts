@@ -136,6 +136,12 @@ export const implantology: Product[] = [
     summary: "Implant Drills from Jull-Dent. Model: JULL-DENT 114; Material: Stainless Steel.",
     specs: [{ label: "Product Type", value: "Micro Trephine Drill" }, { label: "Model", value: "JULL-DENT 114" }, { label: "Material", value: "Stainless Steel" }, { label: "Compatible", value: "Low-Speed Contra-Angle Handpieces" }, { label: "Application", value: "Bone Harvesting and Implant Retrieval" }],
     price: 1495,
+    source: "https://www.julldent.com/product/julldent-114-micro-trephine-drills/",
+    verification: {
+      method: "manufacturer product page on the brand's own site, located from julldent.com's product sitemap and matched on the model code; page opened and title compared with the row",
+      checkedOn: "2026-12-05",
+      note: "Julldent product page opened 2026-12-05: HTTP 200, page title \"Julldent 114 Micro Trephine Drills\", model 114 in the title and heading. Page copy describes harvesting bone in autogenous bone graft placement, retrieval of implants, laser-marked score lines, premium stainless steel and use with the Drill Guide Paralleling System. No stock state is shown on the page.",
+    },
     visual: "implant",
     image: {
       src: "/products/julldent-micro-trephine-drill-jull-dent-114.webp",
@@ -174,6 +180,12 @@ export const implantology: Product[] = [
     summary: "Implant Drills from Jull-Dent. Material: Diamond-coated; Length: Long design.",
     specs: [{ label: "Material", value: "Diamond-coated" }, { label: "Length", value: "Long design" }, { label: "Compatibility", value: "Contra-angle handpiece" }, { label: "Usage", value: "Zygomatic implants" }, { label: "Function", value: "Sinus corticotomy" }],
     price: 2499,
+    source: "https://www.julldent.com/product/julldent-175-long-diamond-drill-for-quad-zygoma/",
+    verification: {
+      method: "manufacturer product page on the brand's own site, located from julldent.com's product sitemap and matched on the model code; page opened and title compared with the row",
+      checkedOn: "2026-12-05",
+      note: "Julldent product page opened 2026-12-05: HTTP 200, page title \"Julldent 175  Long Diamond Drill for Quad Zygoma\", model 175 in the title and heading, so the model and variant match the row exactly. No stock state is shown on the page.",
+    },
     visual: "implant",
     image: {
       src: "/products/julldent-long-diamond-drill-for-quad-zygoma.webp",
@@ -193,6 +205,12 @@ export const implantology: Product[] = [
     summary: "Implant Drills from Jull-Dent, supplied as 6mm. Material: Stainless steel; Diameter: 6 mm.",
     specs: [{ label: "Material", value: "Stainless steel" }, { label: "Diameter", value: "6 mm" }, { label: "Scope", value: "Surgery, bone profiling" }, { label: "Maximum Rotation Speed", value: "300 rpm" }, { label: "Maximum Number of Uses", value: "30 uses" }],
     price: 4509,
+    source: "https://www.julldent.com/product/julldent-016-profile-drill-6mm/",
+    verification: {
+      method: "manufacturer product page on the brand's own site, located from julldent.com's product sitemap and matched on the model code; page opened and title compared with the row",
+      checkedOn: "2026-12-05",
+      note: "Julldent product page opened 2026-12-05: HTTP 200, page title \"Julldent 016 Profile Drill 5mm & 6mm\". The page documents the 016 profile (cortical) drill in 5mm and 6mm, so the row's 6mm single-unit variant is one of the two sizes the manufacturer prints. No stock state is shown on the page.",
+    },
     visual: "implant",
     image: {
       src: "/products/julldent-bone-profile-drill-6mm-pack-of-1.webp",

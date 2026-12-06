@@ -38,6 +38,12 @@ export const anaesthetics: Product[] = [
     summary: "Surgical Instruments from Jull-Dent. Model Code: 231; Design: Double-ended with C-shaped working tips.",
     specs: [{ label: "Product Type", value: "Palatal Anesthesia Device (PAT)" }, { label: "Brand", value: "Julldent" }, { label: "Model Code", value: "231" }, { label: "Design", value: "Double-ended with C-shaped working tips" }, { label: "Total Length", value: "22 cm" }],
     price: 1995,
+    source: "https://www.julldent.com/product/julldent-231-palatal-anesthesia-tool-pat/",
+    verification: {
+      method: "manufacturer product page on the brand's own site, located from julldent.com's product sitemap and matched on the model code; page opened and title compared with the row",
+      checkedOn: "2026-12-05",
+      note: "Julldent product page opened 2026-12-05: HTTP 200, page title \"Julldent 231 Palatal Anesthesia Tool (PAT)\", model 231 in the heading, and the page's own image text names it \"Double-Ended\". julldent.com is the manufacturer's own site (Jullundur Surgical Works, Jull-Dent, established 1970, manufacturers of dental implant instruments). No stock state is shown on the page.",
+    },
     visual: "carpule",
     popular: true,
     image: {

@@ -149,7 +149,7 @@ Commit `437ac1a`. The batch-2 worker timed out mid-run; its edits were salvaged 
 local clone, audited and pushed by the coordinator.
 
 > Historical snapshot (2026-11-25, after the GDC batch). Current counts are in the
-> per-brand table further down: 62 verified, 14 flagged, 268 not started.
+> per-brand table further down: 68 verified, 14 flagged, 262 not started.
 
 | Brand | Rows | Verified | Flagged | Not started |
 | --- | --- | --- | --- | --- |
@@ -207,3 +207,45 @@ Surgic Smart, Ultra Surgery X. glwoodpecker.com publishes no sitemap (404), no
 server-side product URLs, and its JSON API rejected every documented route tried, so
 the page for each of these exact models could not be located and confirmed. They stay
 not started rather than guessed.
+
+## Jull-Dent slice (2026-12-06)
+
+All 6 live Jull-Dent rows are now verified against the manufacturer's own site,
+`julldent.com` (Jullundur Surgical Works, the Jull-Dent brand). None flagged.
+
+| Brand | Rows | Verified | Flagged | Not started |
+| --- | --- | --- | --- | --- |
+| Waldent family | 38 | 34 | 4 | 0 |
+| GDC | 21 | 19 | 2 | 0 |
+| Ammdent | 7 | 6 | 1 | 0 |
+| Woodpecker | 10 | 3 | 7 | 0 |
+| Jull-Dent | 6 | 6 | 0 | 0 |
+| All other brands | 262 | 0 | 0 | 262 |
+| **Total** | **344** | **68** | **14** | **262** |
+
+Rows and pages, each opened on 2026-12-06 at HTTP 200 with the model code in the
+page title:
+
+| Row | Manufacturer URL |
+| --- | --- |
+| `julldent-double-ended-palatal-anesthesia-tool-pat` (231) | https://www.julldent.com/product/julldent-231-palatal-anesthesia-tool-pat/ |
+| `julldent-micro-trephine-drill-jull-dent-114` (114) | https://www.julldent.com/product/julldent-114-micro-trephine-drills/ |
+| `julldent-long-diamond-drill-for-quad-zygoma` (175) | https://www.julldent.com/product/julldent-175-long-diamond-drill-for-quad-zygoma/ |
+| `julldent-bone-profile-drill-6mm-pack-of-1` (016) | https://www.julldent.com/product/julldent-016-profile-drill-6mm/ |
+| `julldent-sonic-pneumatic-elevator-kit-204` (204) | https://www.julldent.com/product/julldent-204-sonic-pneumatic-elevator-kit/ |
+| `julldent-root-extractor-handle-2-0-4x-strength-jull-dent-185` (185) | https://www.julldent.com/product/julldent-185-root-extractor-handle-and-manual-knob-2-0-4x-strength-of-tip/ |
+
+How the rows were found, because it changes the method for the remaining brands:
+the first four were located from julldent.com's product sitemap and pushed on
+2026-12-06 after the stage12 worker timed out with them uncommitted. The last two had
+been flagged on 2026-12-05 on the strength of the sitemap alone, which lists 201
+product URLs and omits both pages. The site's own search endpoint
+(`https://www.julldent.com/?s=<model>`) does index them, and both pages were then
+opened and read: 204 confirms the pen-shaped handle, 1.2 mm wedging depth and
+0.3 MPa minimum pressure; 185 confirms the 2.0 handle with 4x strength of tip,
+stainless-steel tip and aluminium handle (the row's 20 g weight is not printed on
+the page, which the row's note now records).
+
+Lesson for the remaining 262 rows: a sitemap is not proof of absence. Before
+flagging a brand as "no manufacturer page found", query the manufacturer's on-site
+search as well, as stage11 did for Woodpecker's client-rendered SPA.

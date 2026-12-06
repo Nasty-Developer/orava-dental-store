@@ -115,6 +115,12 @@ export const oralSurgery: Product[] = [
     summary: "Oral Surgery from Jull-Dent, supplied as Kit. Drive Mechanism: Pneumatic-driven; Handle Design: Pen-shaped ergonomic handle.",
     specs: [{ label: "Drive Mechanism", value: "Pneumatic-driven" }, { label: "Handle Design", value: "Pen-shaped ergonomic handle" }, { label: "Blade Type", value: "Straight blade" }, { label: "Wedge Depth", value: "Adjustable, up to 1.2 mm" }, { label: "Pressure Requirement", value: "Minimum 0.3 MPa air pressure" }],
     price: 17900,
+    source: "https://www.julldent.com/product/julldent-204-sonic-pneumatic-elevator-kit/",
+    verification: {
+      method: "manufacturer product page on the brand's own site, located from julldent.com's on-site search (?s=204) and matched on the model code; page opened and title compared with the row",
+      checkedOn: "2026-12-06",
+      note: "Julldent product page opened 2026-12-06: HTTP 200, page title \"JullDent 204 Sonic Pneumatic Elevator Kit\", SKU printed as \"JullDent 204\". The page's own operating text confirms the row's specs: pen-shaped handle, wedging depth 1.2 mm, and air pressure above 0.3 MPa. Found by on-site search, not the sitemap, which omits this page. No stock state is shown on the page.",
+    },
     visual: "instrument",
     popular: true,
     image: {
@@ -173,6 +179,12 @@ export const oralSurgery: Product[] = [
     summary: "Oral Surgery from Jull-Dent. Instrument Type: Root Extractor; Tip Size: 2.0 mm.",
     specs: [{ label: "Instrument Type", value: "Root Extractor" }, { label: "Tip Size", value: "2.0 mm" }, { label: "Strength Type", value: "4x Tip" }, { label: "Weight", value: "20grams" }, { label: "Material Tip", value: "Stainless Steel" }],
     price: 2495,
+    source: "https://www.julldent.com/product/julldent-185-root-extractor-handle-and-manual-knob-2-0-4x-strength-of-tip/",
+    verification: {
+      method: "manufacturer product page on the brand's own site, located from julldent.com's on-site search (?s=185) and matched on the model code; page opened and title compared with the row",
+      checkedOn: "2026-12-06",
+      note: "Julldent product page opened 2026-12-06: HTTP 200, page title \"Julldent 185 Root Extractor Handle (4x strength of tip)\", SKU printed as \"Julldent 185\". Page copy confirms the 2.0 handle with 4x strength of tip, stainless-steel tip and aluminium handle; the row's 20 g weight is not printed on the page. Found by on-site search, not the sitemap, which omits this page. No stock state is shown on the page.",
+    },
     visual: "instrument",
     image: {
       src: "/products/julldent-root-extractor-handle-2-0-4x-strength-jull-dent-185.webp",
