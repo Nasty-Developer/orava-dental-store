@@ -145,6 +145,11 @@ export const equipment: Product[] = [
     subcategory: "Digital Dentistry Products",
     packaging: null,
     summary: "Digital Dentistry Products from Labodent. Model Code: SD-210/8GL; Number of Motors: 3 units (850 W each).",
+    verification: {
+      method: "unverified - no manufacturer page found",
+      checkedOn: "2026-12-06",
+      note: "No manufacturer page documents this product. Checked on 2026-12-06: labodent.com is a GoDaddy parked lander (HTTP 200 with a script redirect to /lander, HTTP 307) with no catalogue; labodent.in is a GoDaddy website-builder placeholder (HTTP 200, title \"labodent.in\") with no products or sitemap; no indexed pages and no downloadable Labodent catalogue PDF. The model code SD-210/8GL is not published by any Labodent web presence, and the brand appears only on retailer and marketplace listings, which cannot be the source of record. Source left blank rather than guessed.",
+    },
     specs: [{ label: "Product Type", value: "Triple Head Oil-Free Air Compressor with Air Dryer" }, { label: "Brand", value: "Labodent" }, { label: "Model Code", value: "SD-210/8GL" }, { label: "Number of Motors", value: "3 units (850 W each)" }, { label: "Total Motor Power", value: "2550 W (3 × 850 W)" }],
     price: 90000,
     visual: "machine",

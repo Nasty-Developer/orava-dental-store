@@ -299,6 +299,11 @@ export const laboratory: Product[] = [
     subcategory: "Zirconia Blanks",
     packaging: null,
     summary: "Zirconia Blanks from Labodent. Shade: A1 (VITA Classic); Translucency: 43%.",
+    verification: {
+      method: "unverified - no manufacturer page found",
+      checkedOn: "2026-12-06",
+      note: "No manufacturer page documents this product. Checked on 2026-12-06: labodent.com is a GoDaddy parked lander (HTTP 200 with a script redirect to /lander, HTTP 307) with no catalogue; labodent.in is a GoDaddy website-builder placeholder (HTTP 200, title \"labodent.in\") with no products or sitemap; no indexed pages and no downloadable Labodent catalogue PDF. The product is an ST-C multilayer pre-shaded A1 zirconia disc, a generic CAD/CAM blank type rather than a Labodent model code, and no manufacturer page for it exists to cite. Source left blank rather than guessed.",
+    },
     specs: [{ label: "Shade", value: "A1 (VITA Classic)" }, { label: "Translucency", value: "43%" }, { label: "Flexural Strength", value: "1,100 MPa" }, { label: "Density", value: "≥6.0 g/cm³" }, { label: "Hardness", value: "(Hv10) 1250" }],
     price: null,
     visual: "box",

@@ -306,6 +306,11 @@ export const whitening: Product[] = [
     subcategory: "Composite Polishing Paste",
     packaging: "15gm",
     summary: "Composite Polishing Paste from Labodent, supplied as 15gm. Form: Ready-to-use paste; Net Quantity: 15 grams.",
+    verification: {
+      method: "unverified - no manufacturer page found",
+      checkedOn: "2026-12-06",
+      note: "No manufacturer page documents this product. Checked on 2026-12-06: labodent.com is a GoDaddy parked lander (HTTP 200 with a script redirect to /lander, HTTP 307) with no catalogue or product pages; labodent.in is a GoDaddy website-builder placeholder (HTTP 200, title \"labodent.in\") with no products or sitemap; no indexed pages for the domain and no downloadable Labodent catalogue PDF. \"Glaze Paste 15gm\" has no manufacturer page naming Labodent, and retailer and marketplace listings cannot be the source of record. Source left blank rather than guessed.",
+    },
     specs: [{ label: "Product Type", value: "Dental glaze paste" }, { label: "Form", value: "Ready-to-use paste" }, { label: "Net Quantity", value: "15 grams" }, { label: "Application Area", value: "Final glaze finishing of restorations" }, { label: "Compatible Systems", value: "Metal, zirconia and Titanium restorations" }],
     price: 2625,
     visual: "tube",

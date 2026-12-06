@@ -228,6 +228,11 @@ export const handpieces: Product[] = [
     subcategory: "Handpieces",
     packaging: null,
     summary: "Handpieces from Labodent. Model: BT-M4H37LN; Maximum Speed: 45,000 rpm.",
+    verification: {
+      method: "unverified - no manufacturer page found",
+      checkedOn: "2026-12-06",
+      note: "No manufacturer page documents this product. Checked on 2026-12-06: labodent.com is a GoDaddy parked lander (HTTP 200 with a script redirect to /lander, HTTP 307) with no catalogue or product pages; labodent.in is a GoDaddy website-builder placeholder (HTTP 200, title \"labodent.in\") with no products or sitemap; no indexed pages for the domain and no downloadable Labodent catalogue PDF. The row's model BT-M4H37LN and 45,000 rpm figure could not be found on any manufacturer page. Source left blank rather than guessed.",
+    },
     specs: [{ label: "Model", value: "BT-M4H37LN" }, { label: "Maximum Speed", value: "45,000 rpm" }, { label: "Speed Range", value: "0 – 45,000 rpm" }, { label: "Maximum Torque", value: "3.8 N·cm" }, { label: "Motor Type", value: "E-type handpiece compatible" }],
     price: 6490,
     visual: "handpiece",
