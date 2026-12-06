@@ -246,6 +246,12 @@ export const pedodontics: Product[] = [
     subcategory: "Pedodontics",
     packaging: null,
     summary: "Pedodontics from Vishal Dentocare.",
+    source: "https://vishaldentocare.com/product/v%E2%80%90-carie%E2%80%90-solve-chemo-mechanical-removal-of-dental-caries/",
+    verification: {
+      method: "manufacturer product page on vishaldentocare.com, found in the manufacturer's own product sitemap and matched on the product name in the page title; no SKU is published for this product",
+      checkedOn: "2026-12-06",
+      note: "HTTP 200 on 2026-12-06. Page title returned: \"V- CARIE- SOLVE - Chemo Mechanical Removal of Dental Caries - Vishal Dentocare\". The slug carries U+2010 hyphens; the URL opened was the percent-encoded form above, which is the same page the sitemap lists with literal hyphens. The page body prints only the name, the category (Oral hygiene), the price and the cart controls - no description and no SKU. Naming discrepancy: the manufacturer files this product under Oral hygiene, while the row sits in the pedodontics category.",
+    },
     specs: [],
     price: 549,
     visual: "crown",

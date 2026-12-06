@@ -225,6 +225,12 @@ export const periodontics: Product[] = [
     subcategory: "Periodontal Dressings",
     packaging: null,
     summary: "Periodontal Dressings from Vishal Dentocare.",
+    source: "https://vishaldentocare.com/product/peripack-periodontal-pack/",
+    verification: {
+      method: "manufacturer product page on vishaldentocare.com, found in the manufacturer's own product sitemap and matched on the product name in the page title; no SKU is published for this product",
+      checkedOn: "2026-12-06",
+      note: "HTTP 200 on 2026-12-06. Page title returned: \"Peripack - Periodontal Pack - Vishal Dentocare\". Page copy: non-eugenol periodontal pack made on the lines of the Kirkland Kaiser periodontal pack, used as a temporary dressing, controls post-operative bleeding, minimises post-operative haemorrhage and infection, aids healing after gingivectomy. Naming discrepancy: the row reads \"Peripack\" while the manufacturer's name adds \"Periodontal Pack\".",
+    },
     specs: [],
     price: 1360,
     visual: "implant",
