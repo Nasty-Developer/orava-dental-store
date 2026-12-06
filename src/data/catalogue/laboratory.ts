@@ -223,6 +223,11 @@ export const laboratory: Product[] = [
     subcategory: "Casting Wax",
     packaging: null,
     summary: "Casting Wax from Samit Products. Color: Deep blue for high visibility; Texture: Medium hardness with easy carving and adaptation.",
+    verification: {
+      method: "unverified - no manufacturer page found",
+      checkedOn: "2026-12-06",
+      note: "No manufacturer page documents this product. Checked on 2026-12-06: Samit Products publishes no website - samitproducts.com, samitproducts.in, samitdental.com, samitdental.in, samit.co.in, samitdentalproducts.com and samit.co do not resolve, and samit.in belongs to an unrelated geoscience firm. Retailer and marketplace listings carry the firm's Jhandewalan address but cannot be the source of record, and no Samit catalogue PDF was found. Source left blank rather than guessed.",
+    },
     specs: [{ label: "Color", value: "Deep blue for high visibility" }, { label: "Texture", value: "Medium hardness with easy carving and adaptation" }, { label: "Stability", value: "Does not shrink, flake, or distort upon cooling" }, { label: "Quantity", value: "25gm" }],
     price: 90,
     visual: "box",

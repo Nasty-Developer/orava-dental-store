@@ -298,6 +298,11 @@ export const impression: Product[] = [
     subcategory: "Impression Compound",
     packaging: null,
     summary: "Impression Compound from Samit Products. Composition: Resin, copal resin, carnauba wax.; Elasticity: High elasticity for accurate manipulations..",
+    verification: {
+      method: "unverified - no manufacturer page found",
+      checkedOn: "2026-12-06",
+      note: "No manufacturer page documents this product. Checked on 2026-12-06: Samit Products has no own web presence - samitproducts.com, samitproducts.in, samitdental.com, samitdental.in, samit.co.in, samitdentalproducts.com and samit.co do not resolve, and samit.in is an unrelated geoscience company. The product is documented only by retailer and marketplace listings and trade directories, none of which may serve as the source of record, and no downloadable Samit catalogue PDF was found. Source left blank rather than guessed.",
+    },
     specs: [{ label: "Composition", value: "Resin, copal resin, carnauba wax." }, { label: "Elasticity", value: "High elasticity for accurate manipulations." }, { label: "Hydrophilicity", value: "Hydrophilic properties for enhanced accuracy." }, { label: "Tear Resistance", value: "Tear-resistant for durability." }, { label: "Storage Conditions", value: "Store in a cool, dry place away from direct sunlight." }],
     price: 125,
     visual: "impression",

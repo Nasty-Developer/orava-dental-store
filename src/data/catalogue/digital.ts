@@ -164,6 +164,11 @@ export const digital: Product[] = [
     subcategory: "Wax Blocks",
     packaging: "Pack of 40",
     summary: "Wax Blocks from Samit Products, supplied as Pack of 40. Material: High-Quality Dental Wax; Application: Tooth Model Carving.",
+    verification: {
+      method: "unverified - no manufacturer page found",
+      checkedOn: "2026-12-06",
+      note: "No manufacturer page documents this product. Checked on 2026-12-06: Samit Products publishes no website - the candidate domains samitproducts.com, samitproducts.in, samitdental.com, samitdental.in, samit.co.in, samitdentalproducts.com and samit.co do not resolve, and samit.in is an unrelated geoscience company. Listings on retailer and marketplace sites show the firm's Jhandewalan address but are not acceptable as the source of record, and no Samit catalogue PDF was found. Source left blank rather than guessed.",
+    },
     specs: [{ label: "Material", value: "High-Quality Dental Wax" }, { label: "Type", value: "Carving Wax" }, { label: "Application", value: "Tooth Model Carving" }, { label: "Indication", value: "Dental Anatomy Learning & Tooth Carving" }],
     price: 120,
     visual: "box",

@@ -172,6 +172,11 @@ export const clinicKits: Product[] = [
     subcategory: "General Dentistry",
     packaging: "7.5cm x 15cm",
     summary: "General Dentistry from Samit Products, supplied as 7.5cm x 15cm. Dimensions: 7.5 cm x 15 cm; Thickness: 10 mm.",
+    verification: {
+      method: "unverified - no manufacturer page found",
+      checkedOn: "2026-12-06",
+      note: "No manufacturer page documents this product. Checked on 2026-12-06: Samit Products (E-64, Flatted Factory Complex, Jhandewalan, New Delhi 110055) has no own web presence that could be found - samitproducts.com, samitproducts.in, samitdental.com, samitdental.in, samit.co.in, samitdentalproducts.com and samit.co do not resolve, and samit.in is an unrelated geoscience company. The firm appears only in trade directories and on retailer and marketplace listings, which cannot be the source of record, and no downloadable Samit catalogue PDF was found. Source left blank rather than guessed.",
+    },
     specs: [{ label: "Dimensions", value: "7.5 cm x 15 cm" }, { label: "Thickness", value: "10 mm" }, { label: "Material", value: "High-quality glass" }, { label: "Weight", value: "Lightweight for easy handling" }],
     price: 39,
     visual: "box",
@@ -342,6 +347,11 @@ export const clinicKits: Product[] = [
     subcategory: "Impression Trays",
     packaging: null,
     summary: "Impression Trays from Samit Products. Sizes Available: Large, Half, Small, Anterior, Medium; Sterilization: Single-use, non-sterilizable.",
+    verification: {
+      method: "unverified - no manufacturer page found",
+      checkedOn: "2026-12-06",
+      note: "No manufacturer page documents this product. Checked on 2026-12-06: Samit Products has no own website - samitproducts.com, samitproducts.in, samitdental.com, samitdental.in, samit.co.in, samitdentalproducts.com and samit.co do not resolve and samit.in belongs to an unrelated geoscience firm. The brand is visible only through trade directories and retailer or marketplace listings, which cannot be the source of record, and no downloadable Samit catalogue PDF exists to cite. Source left blank rather than guessed.",
+    },
     specs: [{ label: "Type", value: "Heat-mouldable single-use dental impression tray" }, { label: "Sizes Available", value: "Large, Half, Small, Anterior, Medium" }, { label: "Sterilization", value: "Single-use, non-sterilizable" }, { label: "Flexibility", value: "High adaptability to patient-specific anatomy" }, { label: "Compatibility", value: "Suitable for various impression materials" }],
     price: null,
     visual: "box",
