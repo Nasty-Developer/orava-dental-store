@@ -260,6 +260,12 @@ export const anaesthetics: Product[] = [
     subcategory: "Syringes & Needles",
     packaging: null,
     summary: "Syringes & Needles from Oracraft. Instrument Name: Non-Aspirating Syringe; Size: 1.8ml, 2.2ml.",
+    source: "https://oradentalinstrument.com/product/dental-syringe-non-aspiratingsyr1-8/",
+    verification: {
+      method: "manufacturer product page on oradentalinstrument.com located through the site's own product search and matched on the SKU in the page title; page opened in a browser and title and description compared with the row",
+      checkedOn: "2026-12-06",
+      note: "Oracraft product page opened 2026-12-06 in a browser: page title \"Dental Syringe Non Aspirating#SYR1.8\". Description: high quality stainless steel, double tip for EU (metric) and AM (imperial) thread needles, \"For administering local anaesthetic, using a pre-filled cartridge and an attached sterile needle (not provided)\". The site lists the same syringe separately as SYR2.2, which is the 2.2 ml size the row also prints; this citation is the 1.8 ml page.",
+    },
     specs: [{ label: "Instrument Name", value: "Non-Aspirating Syringe" }, { label: "Type", value: "Dental Surgical Instrument" }, { label: "Category", value: "Oral Surgery" }, { label: "Size", value: "1.8ml, 2.2ml" }, { label: "Material", value: "Stainless Steel" }],
     price: null,
     visual: "suture",

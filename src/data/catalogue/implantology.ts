@@ -292,6 +292,11 @@ export const implantology: Product[] = [
     subcategory: "Surgical Instruments",
     packaging: null,
     summary: "Surgical Instruments from Oracraft. Material: Stainless Steel; Disposable / Reusable: Reusable.",
+    verification: {
+      method: "unverified - no manufacturer page found",
+      checkedOn: "2026-12-06",
+      note: "Searched the manufacturer's own site on 2026-12-06 for PMPIS, for \"membrane\" and for \"placement\" (WooCommerce product search), and read the whole IMPLANTOLOGY category (47 products across both pages, subcategories Bone Injectors and Bone Collectors, Bone Scrapper & Bone Mill, Calipers, Drills, Endo Guns for Retrograds, Osteotomes Bone Chisel & Mallets, Osteotomes Concave, Osteotomes Convex, Sinus Lift Instruments). No membrane placement instrument and no PMPIS SKU exists anywhere on oradentalinstrument.com, so no manufacturer page can be cited.",
+    },
     specs: [{ label: "Type", value: "Membrane Placement Instrument" }, { label: "Category", value: "Implantology" }, { label: "Material", value: "Stainless Steel" }, { label: "Disposable / Reusable", value: "Reusable" }, { label: "Autoclavable", value: "Yes" }],
     price: 1560,
     visual: "implant",

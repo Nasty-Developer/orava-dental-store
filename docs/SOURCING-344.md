@@ -149,7 +149,7 @@ Commit `437ac1a`. The batch-2 worker timed out mid-run; its edits were salvaged 
 local clone, audited and pushed by the coordinator.
 
 > Historical snapshot (2026-11-25, after the GDC batch). Current counts are in the
-> per-brand table further down: 68 verified, 14 flagged, 262 not started.
+> per-brand table further down: 75 verified, 15 flagged, 254 not started.
 
 | Brand | Rows | Verified | Flagged | Not started |
 | --- | --- | --- | --- | --- |
@@ -220,8 +220,9 @@ All 6 live Jull-Dent rows are now verified against the manufacturer's own site,
 | Ammdent | 7 | 6 | 1 | 0 |
 | Woodpecker | 10 | 3 | 7 | 0 |
 | Jull-Dent | 6 | 6 | 0 | 0 |
-| All other brands | 262 | 0 | 0 | 262 |
-| **Total** | **344** | **68** | **14** | **262** |
+| Oracraft | 8 | 7 | 1 | 0 |
+| All other brands | 254 | 0 | 0 | 254 |
+| **Total** | **344** | **75** | **15** | **254** |
 
 Rows and pages, each opened on 2026-12-06 at HTTP 200 with the model code in the
 page title:
@@ -249,3 +250,50 @@ the page, which the row's note now records).
 Lesson for the remaining 262 rows: a sitemap is not proof of absence. Before
 flagging a brand as "no manufacturer page found", query the manufacturer's on-site
 search as well, as stage11 did for Woodpecker's client-rendered SPA.
+
+## Oracraft slice — 2026-12-06
+
+Scope: the 8 live rows under the brand `Oracraft`. Source of record:
+`oradentalinstrument.com`, Oracraft Instrument Export Company, 1112 Committee Bazar,
+Hoshiarpur 146001, Punjab — the manufacturer's own storefront.
+
+One methodological note that matters for the rest of the catalogue: this site sits
+behind a Cloudflare bot check. `curl` from the sandbox gets HTTP 403 on every path
+(including `/wp-sitemap.xml`), and a browser user agent does not change that. The
+pages were therefore read in a real browser session, where the challenge clears and
+the site's own WooCommerce product search (`/?s=<code>&post_type=product`) resolves
+each SKU. That search endpoint is what located the pages; none of the URLs were
+constructed by hand.
+
+Result: **7 of 8 verified, 1 flagged.**
+
+| Row | Manufacturer URL |
+| --- | --- |
+| `oracraft-offer-package-standard-with-trolly-bag-ops` | https://oradentalinstrument.com/product/oracraft-offer-package-std-ops/ |
+| `oracraft-offer-package-premium-with-trolly-bag-opp` | https://oradentalinstrument.com/product/oracraft-offer-package-premium-opp/ |
+| `oracraft-plain-mouth-mirror-tops-set-of-12-mmtp5` | https://oradentalinstrument.com/product/oracraft-plain-mirror-mmtp5/ |
+| `oracraft-mixing-flexible-spatula-ps6` | https://oradentalinstrument.com/product/oracraft-wax-spatula-flexibleps6/ |
+| `oracraft-stainless-steel-double-ended-cement-spatula-3-cs4` | https://oradentalinstrument.com/product/oracraft-cement-spatulacs4/ |
+| `oracraft-tofflemire-matrix-retainer-mrtu` | https://oradentalinstrument.com/product/oracraft-matrix-retainer-tofflemire-mrtu/ |
+| `oracraft-dental-syringe-non-aspirating` | https://oradentalinstrument.com/product/dental-syringe-non-aspiratingsyr1-8/ |
+
+Each page was opened and read on 2026-12-06; the SKU appears in the page title and
+the description text was compared with the row. Both offer packages print their full
+kit contents (OPS: CRS, PMT, SISP10, EFSP12, RESP9, FIS12, Trolley Bag. OPP: CRP,
+PMT, SISP10, EFPP12, REPP9, EFPPP7, CIGS6, ITRLDPP8, Trolley Bag). Two rows carry a
+small naming difference, recorded rather than smoothed over: the manufacturer lists
+PS6 as a *wax* spatula that it describes as used for elastomer, and the site lists
+the non-aspirating syringe as two separate SKUs (SYR1.8 and SYR2.2) where the row is
+one product with both sizes. No stock state is printed on any of these pages.
+
+Flagged (1): `oracraft-membrane-placement-pmpis` — the manufacturer's own search
+returns nothing for PMPIS, "membrane" or "placement" as a product, and the whole
+IMPLANTOLOGY category (47 products over two pages, subcategories Bone Injectors and
+Bone Collectors, Bone Scrapper & Bone Mill, Calipers, Drills, Endo Guns for
+Retrograds, Osteotomes Bone Chisel & Mallets, Osteotomes Concave, Osteotomes Convex,
+Sinus Lift Instruments) contains no membrane placement instrument. Method recorded as
+"unverified - no manufacturer page found", source left blank.
+
+Checks: zero price lines changed, zero deletions, `npx tsc --noEmit` clean,
+`node tools/check-expansion.mjs` unchanged (the published catalogue rows are not part
+of the staging proposal).
