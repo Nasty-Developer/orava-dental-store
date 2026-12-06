@@ -75,6 +75,12 @@ export const consumables: Product[] = [
     subcategory: "Applicator Tips",
     packaging: "Pack of 10",
     summary: "Applicator Tips from Maarc, supplied as Pack of 10. Gauge: 26; Compatible: Dispensing Syringes.",
+    source: "https://maarcdental.com/product/applicator-tips/",
+    verification: {
+      method: "manufacturer product page on maarcdental.com, found in the manufacturer's own product sitemap (product-sitemap.xml, 154 URLs) and matched on the SKU printed in the manufacturer's product record for that page",
+      checkedOn: "2026-12-06",
+      note: "HTTP 200 on 2026-12-06. Page title returned: \"Applicator Tips - Maarc Dental\". The page body prints only the product name and the breadcrumb Home / Clinical Range / Accessories / Applicator Tips; the SKU 9601/010 is printed in the manufacturer's own product record served for this exact page (maarcdental.com/wp-json/wc/store/v1/products?slug=applicator-tips returns name \"Applicator Tips\", sku \"9601/010\"). Naming discrepancy: the page prints no pack size and no gauge, so the row's \"Pack of 10\" and its 26G / 4.5 mm spec values are not re-asserted here.",
+    },
     specs: [{ label: "Gauge", value: "26" }, { label: "Compatible", value: "Dispensing Syringes" }, { label: "Total Length", value: "4.5mm" }, { label: "Head length", value: "2.5mm" }],
     price: 490,
     visual: "box",

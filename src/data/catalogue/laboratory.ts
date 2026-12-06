@@ -198,6 +198,12 @@ export const laboratory: Product[] = [
     subcategory: "Casting Wax",
     packaging: null,
     summary: "Casting Wax from Maarc. Thin Sheets: Ensures minimal casting defects.; Easy Burnout: Leaves no residue during casting..",
+    source: "https://maarcdental.com/product/casting-wax/",
+    verification: {
+      method: "manufacturer product page on maarcdental.com, found in the manufacturer's own product sitemap and matched on the SKU printed in the manufacturer's product record for that page",
+      checkedOn: "2026-12-06",
+      note: "HTTP 200 on 2026-12-06. Page title returned: \"Casting Wax - Maarc Dental\". SKU 2206/200 in the manufacturer's product record for this page. Page copy: thin wax sheets for the wax-up technique, \"Thickness : 0.3 to 0.6 mm. Size : 160 mm x 90 mm\", green, for cobalt-chrome cast partial denture patterns, packing 200 g. Naming discrepancy: the manufacturer titles the product \"Casting Wax\" and describes sheets in the body text, while the row reads \"Casting Wax Sheets (2206/200)\".",
+    },
     specs: [{ label: "Thin Sheets", value: "Ensures minimal casting defects." }, { label: "Easy Burnout", value: "Leaves no residue during casting." }, { label: "Precision Casting", value: "Reduces machining requirements." }, { label: "Smooth Adaptation", value: "Conforms well to molds for accurate castings." }, { label: "Thickness", value: "0.3 to 0.6 mm." }],
     price: 960,
     visual: "box",

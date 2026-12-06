@@ -115,6 +115,12 @@ export const endodontics: Product[] = [
     subcategory: "Irrigation solutions",
     packaging: null,
     summary: "Irrigation solutions from Maarc. Composition: 18% HEBP (1-Hydroxyethylidene-1,1-bisphosphonate); Function: Chelating agent for root canal irrigation.",
+    source: "https://maarcdental.com/product/twin-kleen-18-250ml/",
+    verification: {
+      method: "manufacturer product page on maarcdental.com, found in the manufacturer's own product sitemap and matched on the SKU printed in the manufacturer's product record for that page",
+      checkedOn: "2026-12-06",
+      note: "HTTP 200 on 2026-12-06. Page title returned: \"Twin Kleen 18% 250ml - Maarc Dental\". SKU 3032/250 in the manufacturer's product record for this page. Page copy: one-step root canal irrigation system, mild chelating agent HEBP with short-term compatibility with sodium hypochlorite, \"250ml x 1N\". Naming discrepancy: the manufacturer titles the product \"Twin Kleen 18% 250ml\" and the row reads \"Twin Kleen 18% Root Canal Irrigant (3032/250)\" - same SKU, different wording.",
+    },
     specs: [{ label: "Composition", value: "18% HEBP (1-Hydroxyethylidene-1,1-bisphosphonate)" }, { label: "Function", value: "Chelating agent for root canal irrigation" }, { label: "Compatibility", value: "Short-term compatible with Sodium Hypochlorite (NaOCl)" }, { label: "Action", value: "Prevents smear layer, reduces AHTD" }],
     price: 830,
     visual: "bottle",

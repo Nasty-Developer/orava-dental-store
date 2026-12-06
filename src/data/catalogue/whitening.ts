@@ -115,6 +115,12 @@ export const whitening: Product[] = [
     subcategory: "Whitening",
     packaging: null,
     summary: "Whitening from Maarc. Material: Gel; Packaging Type: Jar.",
+    source: "https://maarcdental.com/product/pro-paste-prophylaxis-paste/",
+    verification: {
+      method: "manufacturer product page on maarcdental.com, found in the manufacturer's own product sitemap and matched on the SKU printed in the manufacturer's product record for that page",
+      checkedOn: "2026-12-06",
+      note: "HTTP 200 on 2026-12-06. Page title returned: \"Pro-Paste (Prophylaxis Paste) - Maarc Dental\". SKU 9002/090 in the manufacturer's product record for this page. Page copy: pumice-based polishing paste for professional tooth cleaning and polishing, \"Thixotropic oil free\", \"Splatter free\", \"Fluoride free\"; the page also covers the Zirprophy zirconium-silicate paste, so both pastes are documented on one URL.",
+    },
     specs: [{ label: "Material", value: "Gel" }, { label: "Packaging Type", value: "Jar" }, { label: "Flavour", value: "Mint" }, { label: "Usage", value: "Root Canal Preparation" }, { label: "Weight", value: "90g" }],
     price: 130,
     visual: "tube",
