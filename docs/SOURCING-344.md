@@ -506,3 +506,90 @@ the page, which prints the 2 scoops 18 gm / 1 measure 36 ml quantities; the row'
 Fine grit" (Aster Compo) is not printed.
 
 State after this batch: **97 verified, 27 flagged, 220 not started.**
+
+### Xcem — 3 verified, 2 flagged
+
+Source of record: `xcem.co.in` only. The site's own page titles point at
+`xcemimplant.com`, but that host **cannot be opened**: its TLS certificate is issued
+to `CN = *.web-hosting.com` with no SAN for `xcemimplant.com`, so the connection fails
+with curl error 60 before any page is served. `xcem.co.in` is the same storefront on a
+working certificate. It is WooCommerce: `/wp-sitemap.xml` indexes
+`/wp-sitemap-posts-product-1.xml`, which lists **132 product URLs**, and the store API
+(`/wp-json/wc/store/v1/products`) returns the same 132 records, so the sitemap is a
+complete index here.
+
+| Row | SKU / block | Manufacturer URL |
+| --- | --- | --- |
+| `xcem-osspore-ptfe-membranes` | OSPTFEMEMB | https://xcem.co.in/shop/uncategorized/osspore-ptfe-membrane/ |
+| `xcem-osspore-collagen-membranes` | OSCOMEMB-1 ("OSSPORE Gingitex") | https://xcem.co.in/shop/dental-collagen-membrane-foams/osspore-dental-collagen-membrane-ham/ |
+| `xcem-osspore-perio-chip` | SKU printed as N/A; "Osspore Perio CHIP" block | https://xcem.co.in/shop/dental-gelatin-products/peroxchip-ribbon/ |
+
+All three returned HTTP 200 on 2026-12-07. Discrepancies recorded, rows unchanged:
+
+- PTFE membrane: the row says "three sizes: 10 x 15"; the page's only options are
+  granule size 100-500U / 500-1000U and pack size .5gm / 1gm, and its Description tab
+  is empty. No 10x15 membrane size is printed anywhere.
+- Collagen: the manufacturer calls the product **"OSSPORE Gingitex"**, not "Osspore
+  Collagen Membranes"; the four size options (10x15, 15x20, 20x32, 30x42) do match the
+  row's "four sizes", and the page also describes a second formulation (80% collagen +
+  10% potassium/calcium alginate + 10% TCP/HA) that the row omits.
+- Perio chip: the row matches the "Osspore Perio CHIP" block (pocket depth >= 5 mm,
+  5 mm x 5 mm chip, slow-release chlorhexidine gluconate + triclosan), but the page's
+  composition also lists Tricalcium Phosphate, which the row omits, and the page slug
+  and title call the item "Perox Chip and Ribbon". The two sibling pages — Osspore
+  Perox Chip M ("Perio CHIP PLUS", metronidazole) and Osspore Perox Chip MC
+  (minocycline) — were opened and rejected as different products.
+
+**Flagged (2), no source recorded:**
+
+- `xcem-caresept-enzymatic-disinfectant-11275` — no Caresept or enzymatic disinfectant
+  among the storefront's 132 products; `/?s=caresept&post_type=product` returns "No
+  products were found matching your selection."; the store API search returns 0.
+- `xcem-hexpron-water-line-disinfectant-hex200` — the same result for Hexpron: no
+  water-line disinfectant or descaler among the 132 products, site search and store API
+  both return nothing.
+
+Both notes record the TLS failure on `xcemimplant.com` and that the model codes
+(11275, HEX200) could not be matched anywhere on the manufacturer's storefront.
+
+### Current state (authoritative, after batch 5)
+
+| Brand slice | Rows | Verified | Flagged | Not started |
+| --- | --- | --- | --- | --- |
+| Waldent family | 38 | 34 | 4 | 0 |
+| GDC | 21 | 19 | 2 | 0 |
+| Woodpecker | 10 | 3 | 7 | 0 |
+| Oracraft | 8 | 7 | 1 | 0 |
+| Ammdent | 7 | 6 | 1 | 0 |
+| Labodent | 7 | 0 | 7 | 0 |
+| Jull-Dent | 6 | 6 | 0 | 0 |
+| Maarc | 6 | 6 | 0 | 0 |
+| Vishal Dentocare | 6 | 6 | 0 | 0 |
+| Samit Products | 5 | 0 | 5 | 0 |
+| Cotisen | 5 | 5 | 0 | 0 |
+| Prime Dental Products | 5 | 5 | 0 | 0 |
+| Xcem | 5 | 3 | 2 | 0 |
+| All other brands | 215 | 0 | 0 | 215 |
+| **Total** | **344** | **100** | **29** | **215** |
+
+Counts recomputed from `src/data/catalogue/*.ts`: 100 rows carry a `source` plus a
+`verification` block, 29 carry `verification.method: "unverified - no manufacturer
+page found"` with no `source`, and 215 have neither.
+
+### What this batch changes for the next one
+
+- A client-rendered on-site search is not an index, but a **sitemap is not proof of
+  absence** either: for Xcem the sitemap and the store API agreed on 132 products and
+  the site's own search confirmed the two missing disinfectants, which is why those two
+  flags rest on three independent checks rather than a sitemap-only guess (the
+  Jull-Dent lesson).
+- Prime Dental Products needs the "Product Catagory" block read on every page, because
+  the `<title>` is identical site-wide; a title match proves nothing on that domain.
+- Promisee/Cotisen publishes item codes and full packing data on the page, which makes
+  it a good source — and the pack-size mismatches on three Cotisen rows come from the
+  row's own supplier text, not the manufacturer, so they need an owner decision rather
+  than a silent edit.
+
+Checks: zero price lines changed (`git diff` for added `price:` lines = 0), zero
+deletions, `npx tsc --noEmit` clean before each push, and each commit confirmed on the
+remote with `git ls-remote origin refs/heads/main`.

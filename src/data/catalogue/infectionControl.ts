@@ -95,6 +95,11 @@ export const infectionControl: Product[] = [
     subcategory: "Disinfectant Solutions",
     packaging: null,
     summary: "Disinfectant Solutions from Xcem. Composition: Proteolytics Amylases; Non: Ionic Surfactants.",
+    verification: {
+      method: "unverified - no manufacturer page found",
+      checkedOn: "2026-12-07",
+      note: "FLAGGED: no manufacturer page documents this product. xcem.co.in, the only usable Xcem domain, publishes exactly 132 products - wp-sitemap-posts-product-1.xml lists 132 product URLs and the WooCommerce store API (/wp-json/wc/store/v1/products) returns 132 records across two pages - and none of them is a Caresept or any enzymatic disinfectant. The site's own search, /?s=caresept&post_type=product, answers HTTP 200 with \"No products were found matching your selection.\", and the store API search for \"caresept\" returns 0 records. xcemimplant.com, which the site's own page titles point at, cannot be used at all: its TLS certificate is issued to CN *.web-hosting.com with no SAN for xcemimplant.com, so the connection fails with curl error 60 before any page is served. Source left blank rather than guessed; the model code 11275 could not be matched anywhere on the manufacturer's storefront.",
+    },
     specs: [{ label: "Category", value: "Disinfectants" }, { label: "Type", value: "Enzymatic Disinfectant" }, { label: "Composition", value: "Proteolytics Amylases" }, { label: "Non", value: "Ionic Surfactants" }, { label: "Anti", value: "rust agents" }],
     price: 995,
     visual: "bottle",
@@ -115,6 +120,11 @@ export const infectionControl: Product[] = [
     subcategory: "Disinfectant Solutions",
     packaging: null,
     summary: "Disinfectant Solutions from Xcem. Form: Solution; Composition: Chloramine - T Phenylamine.",
+    verification: {
+      method: "unverified - no manufacturer page found",
+      checkedOn: "2026-12-07",
+      note: "FLAGGED: no manufacturer page documents this product. xcem.co.in, the only usable Xcem domain, publishes exactly 132 products - wp-sitemap-posts-product-1.xml lists 132 product URLs and the WooCommerce store API (/wp-json/wc/store/v1/products) returns 132 records across two pages - and none of them is a Hexpron or any water-line disinfectant or descaler. The site's own search, /?s=hexpron&post_type=product, answers HTTP 200 with \"No products were found matching your selection.\", and the store API search for \"hexpron\" returns 0 records. xcemimplant.com, which the site's own page titles point at, cannot be used at all: its TLS certificate is issued to CN *.web-hosting.com with no SAN for xcemimplant.com, so the connection fails with curl error 60 before any page is served. Source left blank rather than guessed; the model code HEX200 could not be matched anywhere on the manufacturer's storefront.",
+    },
     specs: [{ label: "Category", value: "Disinfectant and Descaler" }, { label: "Type", value: "Water Line Disinfectant" }, { label: "Form", value: "Solution" }, { label: "Composition", value: "Chloramine - T Phenylamine" }],
     price: 995,
     visual: "bottle",
