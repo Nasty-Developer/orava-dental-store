@@ -472,3 +472,37 @@ verification note and **the rows were left unchanged**:
   files it under Medical Plastic Trays.
 
 State after this batch: **92 verified, 27 flagged, 225 not started.**
+
+### Prime Dental Products — 5 of 5 verified
+
+Source of record: `prime-dental.in`, Prime Dental Products Pvt. Ltd. (footer on every
+page: "(c) Copyright 2026. All Rights Reserved. Prime Dental Products Pvt. Ltd.";
+sitemap 159 URLs). Two properties of this site matter and are recorded in every note:
+every page returns the **same `<title>` ":: Prime Dental ::"**, so each product was
+identified from its own **"Product Catagory" block** (the site's own spelling) rather
+than from the title; and `primedental.in` **without the hyphen is an unrelated
+Pondicherry dental clinic**, so only the hyphenated domain was cited.
+
+| Row | Product / code | Manufacturer URL |
+| --- | --- | --- |
+| `prime-dental-citra-wash` | Citra Wash 30 ml (no SKU printed) | https://prime-dental.in/citra-wash.aspx |
+| `prime-dental-algingum-alginate-impression-material` | Algin-Gum, ALG001, 500 g pouch | https://prime-dental.in/algin-gum.aspx |
+| `prime-dental-prime-chrome-alginate` | Prime Chrome, PCR001, 450 g pouch | https://prime-dental.in/prime-chrome.aspx |
+| `prime-dental-bite-registration-putty` | Ad Sil Acura Bite Registration Putty, 100 ml + 100 ml (no SKU printed) | https://prime-dental.in/bite-registration-putty.aspx |
+| `prime-dental-aster-compo-polishing-paste-for-composite-4gm` | Aster Compo 4 g syringe (no SKU printed) | https://prime-dental.in/aster-compo.aspx |
+
+All five returned HTTP 200 on 2026-12-07. Facts confirmed against the pages: Citra
+Wash is a "root canal irrigation solution based on 20% citric acid" for
+"dissolving/cleaning residues of calcium hydroxide"; Algin-Gum is dust-free alginate,
+pista green with mint aroma, 2 scoops 18 gm to 1 measure 36 ml, end of mix 40 s, final
+set 2 min; Prime Chrome is chromatic with lemon flavour, 2 scoops 18 gm to 1 measure
+36 ml, end of mix 40 s, final set 2.15 min; Ad Sil Acura Bite Registration Putty is
+addition-silicone, Shore A 87, 100 ml base + 100 ml catalyst, mixing 25 s, insertion
+45 s, final set 1 min 45 s; Aster Compo is a 4 g syringe of alumina-based composite
+polishing paste, non-splattering, thixotropic, mint fragrance. Differences recorded and
+left unchanged: the row's "Mixing Ratio 2:1" (Algin-Gum) is not printed as a ratio on
+the page, which prints the 2 scoops 18 gm / 1 measure 36 ml quantities; the row's
+"Color: Orange" (bite registration putty) is not printed at all; the row's "Texture:
+Fine grit" (Aster Compo) is not printed.
+
+State after this batch: **97 verified, 27 flagged, 220 not started.**

@@ -268,6 +268,12 @@ export const whitening: Product[] = [
     subcategory: "Composite Polishing Paste",
     packaging: "4gm",
     summary: "Composite Polishing Paste from Prime Dental Products, supplied as 4gm. Abrasive Type: Alumina-based; Consistency: Thixotropic.",
+    source: "https://prime-dental.in/aster-compo.aspx",
+    verification: {
+      method: "manufacturer product page re-opened; identity taken from the page's own 'Product Catagory' block because every page on this site returns the same <title>",
+      checkedOn: "2026-12-07",
+      note: "Prime Dental Products Pvt. Ltd. product page opened 2026-12-07: HTTP 200. Every page on this site returns the identical <title> \":: Prime Dental ::\", so identity was established from this page's own \"Product Catagory\" block, headed \"Aster Compo\", with Packaging \"4g Syringe\" and Overview \"Alumina based polishing paste for polishing dental composites. Non-splattering. Thixotropic nature. Mint fragrance.\" The product-information paragraph describes alumina-based abrasives for polishing/finishing composites and the thixotropic non-splattering behaviour. No SKU is printed, so identity rests on the product name in that block. The 4 g syringe, alumina base, thixotropic consistency and mint fragrance match the row. One difference recorded, not changed: the row's spec \"Texture: Fine grit\" is not printed on the page.",
+    },
     specs: [{ label: "Abrasive Type", value: "Alumina-based" }, { label: "Consistency", value: "Thixotropic" }, { label: "Formula", value: "Non-splattering" }, { label: "Texture", value: "Fine grit" }, { label: "Fragrance", value: "Mint-scented" }],
     price: 130,
     visual: "tube",

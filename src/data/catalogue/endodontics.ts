@@ -185,6 +185,12 @@ export const endodontics: Product[] = [
     subcategory: "Irrigation solutions",
     packaging: null,
     summary: "Irrigation solutions from Prime Dental Products. Active Ingredient: 20% Citric Acid; Solution Type: Slightly Thickened, Water-Soluble Solution.",
+    source: "https://prime-dental.in/citra-wash.aspx",
+    verification: {
+      method: "manufacturer product page re-opened; identity taken from the page's own 'Product Catagory' block because every page on this site returns the same <title>",
+      checkedOn: "2026-12-07",
+      note: "Prime Dental Products Pvt. Ltd. product page opened 2026-12-07: HTTP 200. The site returns the identical <title> \":: Prime Dental ::\" on every page, so identity was established from this page's own \"Product Catagory\" block, headed \"Citra Wash\", which prints Packing \"30ml Bottle\", Overview \"Cleansing/conditioning of prepared canals, and Dissolving/cleaning residues of calcium hydroxide. Removing smear layer.\" and Product information \"Root canal irrigation solution based on 20% citric acid.\" The footer reads \"(c) Copyright 2026. All Rights Reserved. Prime Dental Products Pvt. Ltd.\", confirming the manufacturer. This product carries no printed SKU, so identity rests on the product name in that block. It matches the row's 20% citric acid and calcium-hydroxide-residue indications. Cited domain is prime-dental.in (hyphenated); primedental.in without the hyphen is an unrelated Pondicherry dental clinic and was not used.",
+    },
     specs: [{ label: "Active Ingredient", value: "20% Citric Acid" }, { label: "Solution Type", value: "Slightly Thickened, Water-Soluble Solution" }, { label: "Indications", value: "Root Canal Cleanser and Conditioner, Dissolving/Cleaning Residues of Calcium Hydroxide" }],
     price: 200,
     visual: "bottle",
