@@ -248,6 +248,12 @@ export const imaging: Product[] = [
     subcategory: "X-Ray Film holders",
     packaging: null,
     summary: "X-Ray Film holders from Cotisen. Specification: 126 x 25 x 11mm; Material: High-quality, durable plastic (ABS).",
+    source: "https://www.promiseedental.com/others/x-ray_film_holder.html",
+    verification: {
+      method: "manufacturer product page located via the promiseedental.com sitemap, then re-opened and the item code matched",
+      checkedOn: "2026-12-07",
+      note: "Huanghua Promisee Dental Co., Ltd. product page opened 2026-12-07: HTTP 200, page title \"X-Ray Film Holder-Promisee Dental-One Stop Solution for Dental Products\", Item XH01, Specification 126x25x11mm, packing 4pcs/box, 200boxes/ctn, carton 430x330x310mm, 16KGS. The row's 126 x 25 x 11mm matches. Discrepancies recorded here and left unchanged on the row: the page states the holder is \"PA material\", while the row's material spec says \"High-quality, durable plastic (ABS)\"; and the row's \"Weight: 25 gm\" is not printed on the page (the only weight given is 16KGS per carton). URL taken from sitemap.xml (614 URLs); the on-site search renders client-side and returns no product links in the server HTML.",
+    },
     specs: [{ label: "Specification", value: "126 x 25 x 11mm" }, { label: "Material", value: "High-quality, durable plastic (ABS)" }, { label: "Design", value: "Ergonomic shape" }, { label: "Hygiene", value: "Easy to clean and sterilize" }, { label: "Weight", value: "25 gm" }],
     price: 65,
     visual: "box",

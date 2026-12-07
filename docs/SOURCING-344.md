@@ -426,3 +426,49 @@ deletions, `npx tsc --noEmit` clean before each of the four pushes, and each com
 confirmed on the remote with `git ls-remote origin refs/heads/main`:
 `a46e8b4` (Maarc), `0a09f1a` (Vishal Dentocare), `ff185b5` (Labodent), `ca8dedc`
 (Samit Products). This document update is the commit immediately after `ca8dedc`.
+
+## Batch 5 — 2026-12-07 (Cotisen, Prime Dental Products, Xcem)
+
+Scope: the next three live brands by product count after batch 4 — Cotisen (5),
+Prime Dental Products (5) and Xcem (5). 15 rows in total, each manufacturer page
+re-opened on 2026-12-07 rather than trusting an earlier run's notes.
+
+### Cotisen — 5 of 5 verified
+
+Source of record: `www.promiseedental.com`, Huanghua Promisee Dental Co., Ltd.
+(Kangtian Road, Longchuang Industrial Park, Huanghua City, Hebei, P.R. China). The
+company text on every product page states "Since established in 2008 … In 2011, the
+independent brand 'Cotisen' was established", so the Promisee page is the manufacturer
+page for a Cotisen row. Its `sitemap.xml` lists 614 URLs and was the index used: the
+on-site search `/results.html?searchCname=<term>` returns HTTP 200 but renders its
+results client-side, with no product links in the server HTML, so it cannot locate a
+page.
+
+| Row | Item code | Manufacturer URL |
+| --- | --- | --- |
+| `cotisen-micro-applicators-ultra-fine-black-pack-of-1` | MA01K | https://www.promiseedental.com/micro_applicator/micro_applicator_ultrathin_.html |
+| `cotisen-cotton-roll-clip-pack-of-5` | CDM | https://www.promiseedental.com/cotton_roll_dispenser/cotton_roll_clip.html |
+| `cotisen-alginate-mixing-spatula-plastic-pk-of-1` | SP01/SP02/SP03 | https://www.promiseedental.com/mixing_bowl/spatulal.html |
+| `cotisen-x-ray-film-holder` | XH01 | https://www.promiseedental.com/others/x-ray_film_holder.html |
+| `cotisen-disposable-plastic-instrument-trays-pack-of-100` | DPT01 | https://www.promiseedental.com/medical_plastic_trays/disposable_plastic_tray.html |
+
+All five returned HTTP 200 on 2026-12-07 and every item code matched the row. Five
+differences between the live row and the manufacturer page were recorded in the
+verification note and **the rows were left unchanged**:
+
+- MA01K: the row is packaged "Pack of 1"; the manufacturer packs 100 pcs/bag,
+  4 bags/box, 32 boxes/ctn. The row's spec "Length: Usually around 15-20 cm" also
+  contradicts the page's 50x112mm.
+- CDM: no contradiction; the page additionally states the clip is PP material, which
+  the row does not print.
+- SP01/02/03: the row's colour is "Multicolour" where the manufacturer names three
+  colours (pink, blue, white) across the three items; the row's "Autoclave: Upto 121C"
+  is not printed on the page (and is not contradicted).
+- XH01: the page states **PA material**; the row says **ABS**. The row's "25 gm"
+  weight is not printed (the page gives 16KGS per carton).
+- DPT01: the row is packaged "Pack of 100"; the manufacturer prints **400 pcs/ctn** and
+  no 100-piece pack at all. The row's colour "White" is one of six colours listed, and
+  the row's own spec block files the item under "Endodontics" where the manufacturer
+  files it under Medical Plastic Trays.
+
+State after this batch: **92 verified, 27 flagged, 225 not started.**

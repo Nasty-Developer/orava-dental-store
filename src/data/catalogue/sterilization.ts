@@ -16,6 +16,12 @@ export const sterilization: Product[] = [
     subcategory: "Sterilization",
     packaging: "Pack of 100",
     summary: "Sterilization from Cotisen, supplied as Pack of 100. Item: DPT01; Dimensions: 190 x 148 x 15 mm.",
+    source: "https://www.promiseedental.com/medical_plastic_trays/disposable_plastic_tray.html",
+    verification: {
+      method: "manufacturer product page located via the promiseedental.com sitemap, then re-opened and the item code matched",
+      checkedOn: "2026-12-07",
+      note: "Huanghua Promisee Dental Co., Ltd. product page opened 2026-12-07: HTTP 200, page title \"Disposable Plastic Tray-Promisee Dental-One Stop Solution for Dental Products\", Item DPT01, colours White/Blue/Orange/Purple/Green/Yellow, Specification 190x148x15mm, packing 400pcs/ctn, carton 310x210x195mm, 2.65KGS. The row's 190 x 148 x 15 mm and Item DPT01 match. Discrepancies recorded here and left unchanged on the row: the row is packaged as \"Pack of 100\" but the manufacturer prints 400pcs/ctn and no 100-piece pack at all; the row's colour \"White\" is one of the six colours the page lists; and the row's own spec block files this item under \"Endodontics\" where the manufacturer files it under Medical Plastic Trays. URL taken from sitemap.xml (614 URLs); the on-site search renders client-side and returns no product links in the server HTML.",
+    },
     specs: [{ label: "Category", value: "Endodontics" }, { label: "Item", value: "DPT01" }, { label: "Dimensions", value: "190 x 148 x 15 mm" }, { label: "Color", value: "White" }, { label: "Usage", value: "for placing Instruments, cotton rolls, burs" }],
     price: 645,
     visual: "machine",
